@@ -3,7 +3,7 @@
 A concept redesign of [ai-transformation.fyi](https://ai-transformation.fyi), Ciridae's public index of AI readiness scores for investor-backed companies.
 
 - **Live site:** https://ai-index-concept.vercel.app
-- **Launch film (83 s):** shared separately with this submission.
+- **Launch film (83 s):** https://drive.google.com/file/d/1qRnAyIdWyDMMDRiD_iyeVXMl_7sriPIc/view (download for full quality; the Drive player streams a lighter copy)
 - **Status:** concept work. Not an official Ciridae property and not affiliated with Ciridae. Index data is Ciridae's, taken from ai-transformation.fyi. Anything this project produced itself (public-company scores, the self-assessment, the profit estimate) is labelled as such wherever it appears.
 
 ---

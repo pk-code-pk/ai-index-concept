@@ -1,0 +1,593 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ciridae | AI Transformation Score</title>
+<meta name="description" content="Score your business on the two forces behind the Ciridae AI Score, then estimate what AI could do to your P&amp;L, balance sheet and operations.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600&display=swap" rel="stylesheet">
+<!-- HERO STYLE START (copied from ../index.html) -->
+<style>
+{{HERO_CSS}}
+</style>
+<!-- HERO STYLE END -->
+<style>
+  /* ---------- page below the hero ---------- */
+  :root { --accent: #4d8dff; --soft: rgba(255,255,255,.05); }
+  html { scroll-behavior: smooth; scroll-padding-top: 84px; }
+  html, body { height: auto; min-height: 100%; }
+  button, input { font-family: inherit; }
+  ::selection { background: var(--accent); color: #fff; }
+  :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 4px; }
+
+  nav { transition: background .3s, border-color .3s; border-bottom: 1px solid transparent; }
+  nav.scrolled { background: rgba(0,0,0,.72); -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px); border-bottom-color: var(--line); }
+  .left .sub { margin-top: 24px; max-width: 34ch; font-size: 17px; line-height: 1.45; color: var(--muted); }
+
+  .sec { border-top: 1px solid var(--line); }
+  .wrap { max-width: 1160px; margin: 0 auto; padding: 136px 40px; }
+  .eyebrow { font-size: 13px; font-weight: 600; letter-spacing: .16em; text-transform: uppercase; color: var(--muted); }
+  .eyebrow b { color: var(--accent); font-weight: 600; margin-right: 10px; }
+  h2 { font-weight: 500; font-size: clamp(34px, 3.7vw, 56px); line-height: 1.02; letter-spacing: -0.04em; margin-top: 20px; max-width: 17ch; }
+  .lede { margin-top: 22px; max-width: 46ch; font-size: 18px; line-height: 1.5; color: var(--muted); }
+  .fine { font-size: 14px; line-height: 1.55; color: var(--muted); }
+  .fine a, .lede a { color: var(--ink); text-decoration: underline; text-decoration-color: var(--line); text-underline-offset: 3px; }
+  .fine a:hover, .lede a:hover { text-decoration-color: var(--ink); }
+  .split { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: 88px; align-items: start; }
+
+  .btn { display: inline-block; font-size: 16px; font-weight: 500; text-decoration: none; padding: 13px 22px; border-radius: 999px; border: 1px solid #fff; background: #fff; color: #000; cursor: pointer; transition: transform .2s; }
+  .btn:hover { transform: translateY(-1px); }
+  .text-btn { background: none; border: 0; padding: 0; color: var(--muted); font-size: 14px; font-weight: 500; cursor: pointer; text-decoration: none; }
+  .text-btn:hover { color: var(--ink); }
+  .text-btn[disabled] { opacity: .35; cursor: default; }
+
+  /* ---------- assessment ---------- */
+  .formula { margin-top: 44px; padding-top: 22px; border-top: 1px solid var(--line); max-width: 46ch; }
+  .formula strong { display: block; font-size: 20px; font-weight: 500; letter-spacing: -0.02em; color: var(--ink); margin-bottom: 8px; }
+  .quiz-head { display: flex; justify-content: space-between; gap: 16px; font-size: 13px; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; color: var(--muted); }
+  .quiz-head span:last-child { color: var(--ink); text-align: right; }
+  .bar { height: 1px; background: var(--line); margin-top: 16px; }
+  .bar i { display: block; height: 1px; width: 0; background: var(--accent); transition: width .35s cubic-bezier(.16,1,.3,1); }
+  .q { font-size: clamp(22px, 2.1vw, 30px); font-weight: 500; line-height: 1.16; letter-spacing: -0.03em; margin-top: 36px; min-height: 3.5em; }
+  .opts { list-style: none; margin-top: 20px; border-top: 1px solid var(--line); }
+  .opts button { width: 100%; display: grid; grid-template-columns: 34px 1fr; gap: 6px; align-items: baseline; text-align: left; background: none; border: 0; border-bottom: 1px solid var(--line); color: #c4c9d4; font-size: 16px; line-height: 1.4; padding: 16px 4px; cursor: pointer; transition: color .15s, background .15s, padding .2s; }
+  .opts button em { font-style: normal; font-size: 13px; font-weight: 600; color: var(--muted); font-variant-numeric: tabular-nums; }
+  .opts button:hover { color: #fff; background: var(--soft); padding-left: 12px; }
+  .opts button[aria-pressed="true"] { color: #fff; }
+  .opts button[aria-pressed="true"] em { color: var(--accent); }
+  .quiz-foot { display: flex; justify-content: space-between; align-items: center; margin-top: 22px; min-height: 24px; }
+
+  /* ---------- score ---------- */
+  #score[hidden] { display: none; }
+  .score-top { display: grid; grid-template-columns: auto 1fr; gap: 56px; align-items: end; margin-top: 28px; }
+  .big { font-size: clamp(96px, 13vw, 190px); font-weight: 500; line-height: .82; letter-spacing: -0.06em; font-variant-numeric: tabular-nums; }
+  .big small { font-size: .2em; font-weight: 500; letter-spacing: -0.02em; color: var(--muted); margin-left: 6px; }
+  .verdict h3 { font-size: clamp(26px, 2.6vw, 38px); font-weight: 500; letter-spacing: -0.035em; line-height: 1.05; }
+  .verdict h3 span { color: var(--accent); }
+  .verdict p { margin-top: 12px; max-width: 48ch; font-size: 17px; line-height: 1.5; color: var(--muted); }
+  .stats { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); border-top: 1px solid var(--line); margin-top: 64px; }
+  .stat { padding: 22px 20px 0 0; }
+  .stat dt { font-size: 13px; font-weight: 500; color: var(--muted); }
+  .stat dd { font-size: clamp(26px, 2.5vw, 36px); font-weight: 500; letter-spacing: -0.035em; margin-top: 8px; font-variant-numeric: tabular-nums; }
+  .stat dd small { font-size: 14px; font-weight: 500; letter-spacing: 0; color: var(--muted); margin-left: 4px; }
+  .stat p { font-size: 13px; line-height: 1.45; color: var(--muted); margin-top: 6px; max-width: 26ch; }
+  .detail { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: 88px; margin-top: 88px; align-items: start; }
+  .quad { width: 100%; max-width: 420px; height: auto; display: block; overflow: visible; }
+  .quad text { font-family: "Inter Tight", system-ui, sans-serif; fill: var(--muted); font-size: 11px; font-weight: 500; }
+  .quad .ql { font-size: 12px; font-weight: 600; fill: #c4c9d4; }
+  .quad .ql.on { fill: var(--accent); }
+  .group-h { font-size: 13px; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; color: var(--muted); display: flex; justify-content: space-between; padding-bottom: 12px; border-bottom: 1px solid var(--line); }
+  .group-h span { color: var(--ink); font-variant-numeric: tabular-nums; }
+  .subs { list-style: none; margin-bottom: 40px; }
+  .subs li { display: grid; grid-template-columns: minmax(0, 1fr) 120px 34px; gap: 16px; align-items: center; font-size: 15px; padding: 12px 0; border-bottom: 1px solid var(--line); }
+  .subs .track { height: 2px; background: var(--line); }
+  .subs .track i { display: block; height: 2px; background: var(--ink); }
+  .subs .v { text-align: right; font-variant-numeric: tabular-nums; color: var(--muted); }
+  .reads { margin-top: 4px; }
+  .reads p { font-size: 15px; line-height: 1.5; color: #c4c9d4; padding: 12px 0; border-bottom: 1px solid var(--line); }
+  .reads p b { font-weight: 500; color: var(--muted); display: inline-block; min-width: 9.5em; }
+  .next { margin-top: 72px; }
+  .next .row2 { display: flex; gap: 24px; margin-top: 20px; }
+
+  /* ---------- estimator ---------- */
+  .est { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: 88px; margin-top: 72px; align-items: start; }
+  .fields { margin-bottom: 44px; }
+  .field { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 16px; align-items: center; padding: 13px 0; border-bottom: 1px solid var(--line); }
+  .field label { font-size: 15px; line-height: 1.35; }
+  .field label small { display: block; font-size: 13px; color: var(--muted); margin-top: 2px; }
+  .inp { display: flex; align-items: baseline; gap: 6px; color: var(--muted); font-size: 14px; }
+  .inp input { width: 92px; background: var(--soft); border: 1px solid transparent; border-radius: 8px; color: var(--ink); font-size: 16px; font-weight: 500; text-align: right; padding: 8px 10px; font-variant-numeric: tabular-nums; -moz-appearance: textfield; appearance: textfield; transition: border-color .15s; }
+  .inp input:hover { border-color: var(--line); }
+  .inp input:focus { outline: none; border-color: var(--accent); }
+  .inp input::-webkit-outer-spin-button, .inp input::-webkit-inner-spin-button { -webkit-appearance: none; margin: 0; }
+  .inp span { min-width: 2.2em; }
+  .group-h .tag, .tag { font-size: 11px; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; color: var(--accent); }
+  .out-group { margin-bottom: 48px; }
+  .out { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .out .stat { padding: 20px 20px 4px 0; }
+  .out .stat dd { font-size: clamp(28px, 2.8vw, 40px); }
+  .note { border-top: 1px solid var(--line); padding-top: 18px; }
+  details.calc { margin-top: 18px; }
+  details.calc summary { cursor: pointer; font-size: 14px; font-weight: 500; color: var(--ink); list-style: none; }
+  details.calc summary::-webkit-details-marker { display: none; }
+  details.calc summary::after { content: "+"; margin-left: 8px; color: var(--muted); }
+  details.calc[open] summary::after { content: "-"; }
+  details.calc ul { list-style: none; margin-top: 12px; }
+  details.calc li { font-size: 14px; line-height: 1.5; color: var(--muted); padding: 8px 0; border-bottom: 1px solid var(--line); }
+  details.calc li b { color: #c4c9d4; font-weight: 500; }
+  @media (min-width: 901px) and (min-height: 820px) { .sticky { position: sticky; top: 100px; } }
+
+  /* ---------- approach + cta ---------- */
+  .steps { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 48px; margin-top: 72px; border-top: 1px solid var(--line); }
+  .step { padding-top: 26px; }
+  .step .n { font-size: clamp(36px, 3.6vw, 52px); font-weight: 500; letter-spacing: -0.045em; line-height: 1; }
+  .step h3 { font-size: 13px; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: var(--muted); margin-top: 18px; }
+  .step p { font-size: 17px; line-height: 1.45; margin-top: 10px; color: #c4c9d4; max-width: 28ch; }
+  .approach-foot { margin-top: 64px; display: flex; justify-content: space-between; align-items: center; gap: 32px; flex-wrap: wrap; }
+  .approach-foot p { max-width: 62ch; }
+  .cta .wrap { padding-top: 168px; padding-bottom: 168px; }
+  .cta h2 { font-size: clamp(42px, 5.4vw, 84px); max-width: 13ch; line-height: .98; letter-spacing: -0.045em; }
+  .cta .btn { margin-top: 40px; }
+  footer { border-top: 1px solid var(--line); }
+  footer .wrap { padding-top: 28px; padding-bottom: 36px; }
+
+  @media (max-width: 900px) {
+    html { scroll-padding-top: 68px; }
+    .wrap { padding: 84px 16px; }
+    .split, .detail, .est { grid-template-columns: minmax(0, 1fr); gap: 48px; }
+    .est { margin-top: 48px; }
+    .q { min-height: 0; margin-top: 28px; }
+    .score-top { grid-template-columns: minmax(0, 1fr); gap: 28px; }
+    .stats { grid-template-columns: repeat(2, minmax(0, 1fr)); margin-top: 44px; }
+    .stats .stat { padding-bottom: 20px; border-bottom: 1px solid var(--line); }
+    .detail { margin-top: 56px; }
+    .subs li { grid-template-columns: minmax(0, 1fr) 64px 30px; gap: 12px; }
+    .reads p b { display: block; }
+    .steps { grid-template-columns: minmax(0, 1fr); gap: 0; margin-top: 48px; border-top: 0; }
+    .step { padding: 26px 0; border-top: 1px solid var(--line); }
+    .cta .wrap { padding-top: 104px; padding-bottom: 104px; }
+    .inp input { width: 84px; }
+    .stage { max-width: 300px; }
+    .hero { padding-top: 76px; }
+    .right { margin-top: 28px; }
+  }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+</style>
+</head>
+<body id="top">
+
+{{NAV}}
+
+{{HERO}}
+
+<button id="replay" hidden></button>
+
+<section class="sec" id="assess">
+  <div class="wrap split">
+    <div>
+      <p class="eyebrow"><b>01</b>Assessment</p>
+      <h2>Nine questions. Two forces. One score.</h2>
+      <p class="lede">The Ciridae AI Score rates a business on durability, whether its position survives what AI does to its industry, and opportunity, how much unrealized AI upside is still inside it. The <a href="https://ai-transformation.fyi/methodology" target="_blank" rel="noopener">AI Transformation Index</a> applies it to more than 5,600 private equity portfolio companies. Here you apply it to your own.</p>
+      <div class="formula fine">
+        <strong>AI Score = &radic;(Durability &times; Opportunity)</strong>
+        A geometric mean, so a business has to be strong on both to score well. Each question below is one of the nine published sub-components, and each answer is one of the published scoring anchors.
+      </div>
+    </div>
+    <div id="quiz" aria-live="polite">
+      <div class="quiz-head"><span id="qCount">Question 1 of 9</span><span id="qDim"></span></div>
+      <div class="bar"><i id="qBar"></i></div>
+      <p class="q" id="qText"></p>
+      <ol class="opts" id="qOpts"></ol>
+      <div class="quiz-foot">
+        <button class="text-btn" id="qBack" type="button" disabled>Back</button>
+        <span class="fine">Nothing you enter leaves this page.</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="score" hidden>
+  <div class="wrap">
+    <p class="eyebrow"><b>02</b>Your score</p>
+    <div class="score-top">
+      <div class="big"><span id="sScore">0</span><small>/ 100</small></div>
+      <div class="verdict">
+        <h3>You score as a <span id="sQuad"></span>.</h3>
+        <p id="sQuadText"></p>
+      </div>
+    </div>
+    <dl class="stats">
+      <div class="stat"><dt>Durability</dt><dd id="sD"></dd><p>Index median {{MED_D}}</p></div>
+      <div class="stat"><dt>Opportunity</dt><dd id="sO"></dd><p>Index median {{MED_O}}</p></div>
+      <div class="stat"><dt>Margin of safety</dt><dd id="sM"></dd><p>Durability minus opportunity</p></div>
+      <div class="stat"><dt>Against the index</dt><dd id="sP"></dd><p id="sPText"></p></div>
+    </dl>
+    <div class="detail">
+      <div>
+        <svg class="quad" id="quad" viewBox="0 0 340 330" role="img" aria-label="Your position on the durability and opportunity quadrant chart"></svg>
+        <p class="fine" style="margin-top:20px;max-width:44ch">Quadrants split at the index medians, calculated from the {{N}} companies listed on ai-transformation.fyi on {{DATE}}. Index scores are set by Ciridae analysts. Yours is self-assessed, so read the comparison as directional.</p>
+      </div>
+      <div>
+        <p class="group-h">Durability <span id="sD2"></span></p>
+        <ul class="subs" id="subsD"></ul>
+        <p class="group-h">Opportunity <span id="sO2"></span></p>
+        <ul class="subs" id="subsO"></ul>
+        <div class="reads" id="reads"></div>
+      </div>
+    </div>
+    <div class="next">
+      <a class="btn" href="https://ciridae.com/contact" target="_blank" rel="noopener">Talk to Ciridae about this score</a>
+      <div class="row2">
+        <button class="text-btn" id="copyBtn" type="button">Copy my results</button>
+        <button class="text-btn" id="retake" type="button">Retake</button>
+        <a class="text-btn" href="#impact">Estimate the impact</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="impact">
+  <div class="wrap">
+    <p class="eyebrow"><b>03</b>Financial impact</p>
+    <h2>What the opportunity is worth to you.</h2>
+    <p class="lede">Enter your own numbers. Every output is arithmetic on your inputs and the assumptions listed with them. It is an illustrative estimate, not a forecast.</p>
+    <div class="est">
+      <form id="estForm" onsubmit="return false" novalidate>
+        <p class="group-h">Your business <span class="tag">Example values</span></p>
+        <div class="fields">
+          <div class="field"><label for="iRev">Annual revenue</label><div class="inp">$<input id="iRev" type="number" inputmode="decimal" min="0" step="1" value="150"><span>M</span></div></div>
+          <div class="field"><label for="iMargin">EBITDA margin</label><div class="inp"><input id="iMargin" type="number" inputmode="decimal" min="0" max="100" step="0.5" value="12"><span>%</span></div></div>
+          <div class="field"><label for="iHead">Headcount</label><div class="inp"><input id="iHead" type="number" inputmode="numeric" min="0" step="1" value="600"><span></span></div></div>
+          <div class="field"><label for="iCost">Loaded cost per employee</label><div class="inp">$<input id="iCost" type="number" inputmode="decimal" min="0" step="1" value="85"><span>K</span></div></div>
+        </div>
+        <p class="group-h">Assumptions <span class="tag">Illustrative, editable</span></p>
+        <div class="fields">
+          <div class="field"><label for="aApp">Share of work AI can touch<small id="aAppHint">Index anchor for mixed physical and cognitive work: 25 to 50%</small></label><div class="inp"><input id="aApp" type="number" inputmode="decimal" min="0" max="100" step="1" value="30"><span>%</span></div></div>
+          <div class="field"><label for="aImp">Improvement on that work<small id="aImpHint">Time or cost saved on the tasks AI touches</small></label><div class="inp"><input id="aImp" type="number" inputmode="decimal" min="0" max="100" step="1" value="30"><span>%</span></div></div>
+          <div class="field"><label for="aReal">Realized in year one<small>Share of that saving you actually capture</small></label><div class="inp"><input id="aReal" type="number" inputmode="decimal" min="0" max="100" step="1" value="25"><span>%</span></div></div>
+          <div class="field"><label for="aGrow">Added organic growth<small>Points of revenue growth from freed capacity</small></label><div class="inp"><input id="aGrow" type="number" inputmode="decimal" min="0" max="100" step="0.5" value="3"><span>pts</span></div></div>
+          <div class="field"><label for="aCm">Margin on added revenue<small>Contribution margin on that growth</small></label><div class="inp"><input id="aCm" type="number" inputmode="decimal" min="0" max="100" step="1" value="30"><span>%</span></div></div>
+          <div class="field"><label for="aDso">Receivable days removed<small>From faster, cleaner invoicing</small></label><div class="inp"><input id="aDso" type="number" inputmode="decimal" min="0" max="365" step="1" value="5"><span>days</span></div></div>
+          <div class="field"><label for="aMult">Valuation multiple<small>Enterprise value to EBITDA</small></label><div class="inp"><input id="aMult" type="number" inputmode="decimal" min="0" step="0.5" value="10"><span>x</span></div></div>
+        </div>
+      </form>
+      <div class="sticky" aria-live="polite">
+        <div class="out-group">
+          <p class="group-h">P&amp;L, year one <span class="tag">Estimate</span></p>
+          <dl class="out">
+            <div class="stat"><dt>EBITDA uplift</dt><dd id="oEbitda"></dd><p id="oEbitdaPct"></p></div>
+            <div class="stat"><dt>EBITDA margin</dt><dd id="oMargin"></dd><p id="oMarginFrom"></p></div>
+            <div class="stat"><dt>Added revenue</dt><dd id="oRev"></dd></div>
+            <div class="stat"><dt>Labor capacity freed</dt><dd id="oCap"></dd></div>
+          </dl>
+        </div>
+        <div class="out-group">
+          <p class="group-h">Balance sheet and value <span class="tag">Estimate</span></p>
+          <dl class="out">
+            <div class="stat"><dt>Cash released from receivables</dt><dd id="oCash"></dd></div>
+            <div class="stat"><dt>Implied enterprise value</dt><dd id="oEv"></dd></div>
+          </dl>
+        </div>
+        <div class="out-group">
+          <p class="group-h">Operations <span class="tag">Estimate</span></p>
+          <dl class="out">
+            <div class="stat"><dt>Capacity freed</dt><dd id="oFte"></dd><p id="oFtePct"></p></div>
+            <div class="stat"><dt>Revenue per employee</dt><dd id="oRpe"></dd><p id="oRpeFrom"></p></div>
+          </dl>
+        </div>
+        <div class="note">
+          <p class="fine" id="claim">For reference, Ciridae reports that the businesses it works with move organic growth from mid-single digits to 15%+ and add 20%+ incremental EBITDA in year one. Those figures are self-reported by Ciridae and are not used in this estimate.</p>
+          <details class="calc">
+            <summary>How this is calculated</summary>
+            <ul>
+              <li><b>Labor capacity freed</b> = headcount &times; loaded cost &times; share of work AI can touch &times; improvement &times; realized in year one</li>
+              <li><b>Added revenue</b> = revenue &times; added organic growth</li>
+              <li><b>EBITDA uplift</b> = labor capacity freed + added revenue &times; margin on added revenue</li>
+              <li><b>EBITDA margin</b> = (current EBITDA + uplift) &divide; (revenue + added revenue)</li>
+              <li><b>Cash released</b> = revenue &divide; 365 &times; receivable days removed. One-time, and based on current revenue.</li>
+              <li><b>Implied enterprise value</b> = EBITDA uplift &times; valuation multiple</li>
+              <li><b>Capacity freed</b> = headcount &times; share of work AI can touch &times; improvement &times; realized in year one, in full-time equivalents. It is capacity to redeploy or absorb growth, not a headcount plan.</li>
+              <li><b>Revenue per employee</b> = (revenue + added revenue) &divide; headcount, with headcount held flat</li>
+              <li>Excluded: the cost of building and running the systems, one-time change costs, pricing effects and taxes. Defaults are round example values, not benchmarks.</li>
+            </ul>
+          </details>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="approach">
+  <div class="wrap">
+    <p class="eyebrow"><b>04</b>Closing the gap</p>
+    <h2>A score is a diagnosis. The operating system is the fix.</h2>
+    <p class="lede">Ciridae builds operating systems for field service, distribution and construction businesses: your knowledge, data and operations turned into software, with AI running the work and your team in control. It starts with one workflow.</p>
+    <div class="steps">
+      <div class="step"><p class="n">3 days</p><h3>The bootcamp</h3><p>A prototype on your data, built on site with your team and tested on the work you actually do.</p></div>
+      <div class="step"><p class="n">3 weeks</p><h3>The first workflow</h3><p>A working workflow, connected to your systems and in daily use by your team.</p></div>
+      <div class="step"><p class="n">3 months</p><h3>The business</h3><p>Your full operating system, connected across the business and built around how you work.</p></div>
+    </div>
+    <div class="approach-foot">
+      <p class="fine">Timeline as described by Ciridae on <a href="https://www.ciridae.com/" target="_blank" rel="noopener">ciridae.com</a>. Each new workflow builds on the data, integrations and rules already in place, from estimate to schedule to field record to invoice.</p>
+      <a class="text-btn" href="https://ciridae.com/contact" target="_blank" rel="noopener" style="color:var(--ink)">Discuss a bootcamp</a>
+    </div>
+  </div>
+</section>
+
+<section class="sec cta" id="contact">
+  <div class="wrap">
+    <p class="eyebrow"><b>05</b>Next step</p>
+    <h2>Bring your score. Start with one workflow.</h2>
+    <p class="lede">Tell Ciridae where work gets stuck. The first conversation is about your business, not a demo.</p>
+    <a class="btn" href="https://ciridae.com/contact" target="_blank" rel="noopener">Talk to Ciridae</a>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <p class="fine">Concept page, not an official Ciridae property. Scoring framework and index figures from <a href="https://ai-transformation.fyi/methodology" target="_blank" rel="noopener">ai-transformation.fyi</a>. This page stores nothing and sends nothing.</p>
+  </div>
+</footer>
+
+<!-- HERO SCRIPT START -->
+<script type="module">
+{{HERO_SCRIPT}}
+</script>
+<!-- HERO SCRIPT END -->
+
+<script>
+(() => {
+  "use strict";
+  const $ = id => document.getElementById(id);
+
+  // ---------- index reference data (from ai-transformation.fyi/companies) ----------
+  const MED_D = {{MED_D}}, MED_O = {{MED_O}}, N_INDEX = {{N_RAW}};
+  const HIST = {{HIST}};   // companies per whole-number AI score, 0 to 100
+
+  // ---------- assessment: the nine published sub-components ----------
+  // Answer values are the index's own anchor midpoints on its 1 to 10 scale.
+  const V = [1.5, 3.5, 5.5, 7.5, 9.5];
+  const QS = [
+    { code: "D1", dim: "D", name: "Market Substitutability",
+      q: "Could a customer get most of what they pay you for by prompting an AI tool directly?",
+      a: ["Yes. What we sell is mostly digital or knowledge output.",
+          "Mostly. Some process complexity or customization remains.",
+          "Partly. Some of it needs domain, process or physical execution.",
+          "Rarely. The core outcome needs significant non-digital execution.",
+          "No. Someone has to show up, build it or deliver it, or it is safety-critical or regulated."] },
+    { code: "D2", dim: "D", name: "Profit Pool Migration",
+      q: "In five years, will your customers still pay you, or a platform that absorbed what you do?",
+      a: ["A platform. Our layer becomes a feature.",
+          "Value is shifting to adjacent layers, with some defensibility left.",
+          "Some migration, but our core economics hold.",
+          "Us. We keep most of the value and AI strengthens the position.",
+          "Us. We remain the primary point of value capture."] },
+    { code: "D3", dim: "D", name: "Barrier to Entry",
+      q: "Could a well-funded AI startup replicate your business within two years?",
+      a: ["Yes. It could enter the market tomorrow.",
+          "Probably. Some regulatory or trust friction, not enough to deter it.",
+          "It would be slowed, not blocked, by regulation or certification.",
+          "Unlikely. Significant regulatory, safety or capital requirements.",
+          "No. Regulated, safety-critical and capital-intensive, with several layers of protection."] },
+    { code: "D4", dim: "D", name: "Disintermediation Exposure",
+      q: "If an AI agent booked, arranged or coordinated on your customer's behalf, would you still be in the loop?",
+      a: ["No. We are a middle layer an agent can skip.",
+          "Barely. Our role is mostly coordination that agents could route around.",
+          "Partly. There is bypass risk, but we own meaningful control points.",
+          "Yes. We control critical workflow steps or data flows.",
+          "Yes. We are the system of record, the infrastructure or an unavoidable control point."] },
+    { code: "D5", dim: "D", name: "Switching Costs",
+      q: "If a competitor launched tomorrow with superior AI, how long before your customers switch?",
+      a: ["Almost immediately. Leaving costs them nothing.",
+          "Under six months. Some brand preference, little penalty.",
+          "A while. Workflow integration or contracts slow churn but do not stop it.",
+          "More than two years. Deep integration, data dependencies and retraining.",
+          "Nearly unthinkable. We are embedded in their records, ecosystem and compliance."] },
+    { code: "O1", dim: "O", name: "AI Applicability",
+      q: "Across a typical employee's day, what share of the work is processing information, deciding from data or producing knowledge work?",
+      a: ["Under 10%. The work is overwhelmingly physical.",
+          "10 to 25%. Mostly physical, with cognitive support functions.",
+          "25 to 50%. A real mix of cognitive and physical work.",
+          "50 to 75%. Mostly cognitive, with some physical elements.",
+          "Over 75%. Almost entirely information work."] },
+    { code: "O2", dim: "O", name: "Improvement Magnitude",
+      q: "For the work AI can touch, how large is the step-change still ahead of you?",
+      a: ["Incremental. 5 to 10% faster or cheaper.",
+          "Modest. 10 to 25% better, helpful but not a step-change.",
+          "Substantial. 25 to 50%, enough that the P&L looks different.",
+          "Major. 50 to 75%, or 3 to 5x in key workflows.",
+          "An order of magnitude. Hours become minutes."] },
+    { code: "O3", dim: "O", name: "Transformation Upside",
+      q: "Does AI let you do something you could not do before, or the same things cheaper?",
+      a: ["Just cheaper. Output stays physically constrained.",
+          "Mostly cheaper, with slight expansion into adjacent work.",
+          "One new dimension: a segment, a capability, or 2 to 3x throughput.",
+          "Several new segments or offerings, or 3 to 5x throughput.",
+          "It redefines the business: a new model and a far larger market."] },
+    { code: "O4", dim: "O", name: "Domain Intelligence",
+      q: "Could a general-purpose AI model with public data do 80% of your core analytical work?",
+      a: ["Yes. Nothing specialized differentiates performance here.",
+          "Mostly. Our domain knowledge is shallow or widely available.",
+          "No. It rests on specialized judgment that takes years to develop.",
+          "No. Deep expertise in complex, high-stakes decisions such as pricing and estimating.",
+          "No. The business is a domain intelligence engine built on decades of knowledge."] },
+  ];
+  const QUADS = {
+    Star:        "Strong moat with high AI leverage. The index describes these businesses as positioned to compound their advantages, which makes speed the variable that matters.",
+    Fortress:    "A defensible core business with more limited upside from AI adoption. The work is to find the cognitive workflows that are worth compressing and leave the rest alone.",
+    "Hail Mary": "Significant transformation potential, and a narrowing window to act. Businesses here have the most to gain from rebuilding around AI and the least time to do it.",
+    Cooked:      "By the index's definition, exposed to structural headwinds with few obvious paths to reinvention. A self-assessment this low is a reason to pressure-test the answers with someone outside the business.",
+  };
+
+  const answers = new Array(QS.length).fill(null);
+  let cur = 0, result = null;
+
+  function renderQ() {
+    const Q = QS[cur];
+    $("qCount").textContent = `Question ${cur + 1} of ${QS.length}`;
+    $("qDim").textContent = `${Q.dim === "D" ? "Durability" : "Opportunity"} / ${Q.name}`;
+    $("qBar").style.width = `${(answers.filter(a => a !== null).length / QS.length) * 100}%`;
+    $("qText").textContent = Q.q;
+    $("qBack").disabled = cur === 0;
+    const list = $("qOpts"); list.textContent = "";
+    Q.a.forEach((text, i) => {
+      const li = document.createElement("li"), b = document.createElement("button"), n = document.createElement("em"), t = document.createElement("span");
+      b.type = "button"; b.setAttribute("aria-pressed", String(answers[cur] === i));
+      n.textContent = `0${i + 1}`; t.textContent = text; b.append(n, t);
+      b.addEventListener("click", () => choose(i));
+      li.append(b); list.append(li);
+    });
+  }
+
+  function choose(i) {
+    answers[cur] = i;
+    [...$("qOpts").querySelectorAll("button")].forEach((b, k) => b.setAttribute("aria-pressed", String(k === i)));
+    $("qBar").style.width = `${(answers.filter(a => a !== null).length / QS.length) * 100}%`;
+    const at = cur;
+    setTimeout(() => {
+      if (cur !== at) return;
+      if (cur < QS.length - 1) { cur++; renderQ(); }
+      else if (answers.every(a => a !== null)) showScore(true);
+    }, 220);
+  }
+
+  $("qBack").addEventListener("click", () => { if (cur > 0) { cur--; renderQ(); } });
+  $("retake").addEventListener("click", () => {
+    answers.fill(null); cur = 0; result = null; renderQ(); $("score").hidden = true;
+    $("assess").scrollIntoView();
+  });
+
+  // ---------- scoring: same formulas as the published methodology ----------
+  function compute() {
+    const val = code => V[answers[QS.findIndex(q => q.code === code)]];
+    const d = QS.filter(q => q.dim === "D").map(q => val(q.code)), o = QS.filter(q => q.dim === "O").map(q => val(q.code));
+    const D = 0.20 * d.reduce((s, x) => s + x, 0) * 10;       // D = 0.20 x (D1..D5), each on a 100 scale
+    const O = 0.25 * o.reduce((s, x) => s + x, 0) * 10;       // O = 0.25 x (O1..O4)
+    const score = Math.sqrt(D * O);                            // AI Score = sqrt(D x O)
+    const quad = D >= MED_D ? (O >= MED_O ? "Star" : "Fortress") : (O >= MED_O ? "Hail Mary" : "Cooked");
+    const whole = Math.floor(score), below = HIST.slice(0, whole).reduce((s, x) => s + x, 0) + (HIST[whole] || 0) * (score - whole);
+    return { D, O, score, margin: D - O, quad, pct: Math.round(below / N_INDEX * 100) };
+  }
+
+  const f1 = x => x.toFixed(1);
+  function subRows(dim, el) {
+    el.textContent = "";
+    QS.forEach((q, i) => {
+      if (q.dim !== dim) return;
+      const v = V[answers[i]], li = document.createElement("li");
+      li.innerHTML = `<span></span><span class="track"><i style="width:${v * 10}%"></i></span><span class="v">${f1(v)}</span>`;
+      li.firstChild.textContent = q.name; el.append(li);
+    });
+  }
+
+  function drawQuad(r) {
+    const x0 = 34, y0 = 10, w = 296, h = 276, X = v => x0 + v / 100 * w, Y = v => y0 + h - v / 100 * h;
+    const lab = (name, x, y, anchor) => `<text class="ql${r.quad === name ? " on" : ""}" x="${x}" y="${y}" text-anchor="${anchor}">${name}</text>`;
+    $("quad").innerHTML =
+      `<rect x="${x0}" y="${y0}" width="${w}" height="${h}" fill="none" stroke="rgba(255,255,255,.14)"/>` +
+      `<line x1="${X(MED_O)}" y1="${y0}" x2="${X(MED_O)}" y2="${y0 + h}" stroke="rgba(255,255,255,.14)" stroke-dasharray="3 4"/>` +
+      `<line x1="${x0}" y1="${Y(MED_D)}" x2="${x0 + w}" y2="${Y(MED_D)}" stroke="rgba(255,255,255,.14)" stroke-dasharray="3 4"/>` +
+      lab("Fortress", x0 + 12, y0 + 22, "start") + lab("Star", x0 + w - 12, y0 + 22, "end") +
+      lab("Cooked", x0 + 12, y0 + h - 12, "start") + lab("Hail Mary", x0 + w - 12, y0 + h - 12, "end") +
+      `<text x="${x0 + w / 2}" y="${y0 + h + 28}" text-anchor="middle">Opportunity</text>` +
+      `<text transform="translate(14 ${y0 + h / 2}) rotate(-90)" text-anchor="middle">Durability</text>` +
+      `<text x="${x0}" y="${y0 + h + 14}" text-anchor="start">0</text><text x="${x0 + w}" y="${y0 + h + 14}" text-anchor="end">100</text>` +
+      `<circle cx="${X(r.O)}" cy="${Y(r.D)}" r="13" fill="rgba(77,141,255,.18)"/><circle cx="${X(r.O)}" cy="${Y(r.D)}" r="5" fill="#4d8dff"/>`;
+  }
+
+  function showScore(scroll) {
+    const r = result = compute();
+    $("sScore").textContent = f1(r.score);
+    $("sQuad").textContent = r.quad; $("sQuadText").textContent = QUADS[r.quad];
+    $("sD").textContent = f1(r.D); $("sO").textContent = f1(r.O); $("sD2").textContent = f1(r.D); $("sO2").textContent = f1(r.O);
+    $("sM").textContent = (r.margin > 0 ? "+" : "") + f1(r.margin);
+    $("sP").innerHTML = `${r.pct}<small>%</small>`;
+    $("sPText").textContent = `of ${N_INDEX.toLocaleString("en-US")} indexed companies score lower`;
+    subRows("D", $("subsD")); subRows("O", $("subsO"));
+    drawQuad(r);
+    const pick = (dim, best) => QS.map((q, i) => ({ q, v: V[answers[i]] })).filter(x => x.q.dim === dim).sort((a, b) => best ? b.v - a.v : a.v - b.v)[0];
+    const weak = pick("D", false), up = pick("O", true);
+    $("reads").innerHTML = `<p><b>Thinnest wall</b><span></span></p><p><b>Largest upside</b><span></span></p>`;
+    const spans = $("reads").querySelectorAll("span");
+    spans[0].textContent = `${weak.q.name}, ${f1(weak.v)} of 10`;
+    spans[1].textContent = `${up.q.name}, ${f1(up.v)} of 10`;
+    $("score").hidden = false;
+    prefillFromAnswers();
+    if (scroll) $("score").scrollIntoView();
+  }
+
+  $("copyBtn").addEventListener("click", async () => {
+    if (!result) return;
+    const lines = [`Ciridae AI Score (self-assessed): ${f1(result.score)} / 100, ${result.quad}`,
+      `Durability ${f1(result.D)}, Opportunity ${f1(result.O)}, Margin of safety ${f1(result.margin)}`,
+      ...QS.map((q, i) => `${q.code} ${q.name}: ${f1(V[answers[i]])}`)].join("\n");
+    let ok = false;
+    try { await navigator.clipboard.writeText(lines); ok = true; } catch (e) { ok = false; }
+    $("copyBtn").textContent = ok ? "Copied" : "Copy not available in this browser";
+    setTimeout(() => { $("copyBtn").textContent = "Copy my results"; }, 2200);
+  });
+
+  // ---------- estimator ----------
+  const IDS = ["iRev", "iMargin", "iHead", "iCost", "aApp", "aImp", "aReal", "aGrow", "aCm", "aDso", "aMult"];
+  const touched = new Set();
+  const num = (id, max) => { const v = parseFloat($(id).value); return Number.isFinite(v) ? Math.min(Math.max(v, 0), max === undefined ? Infinity : max) : 0; };
+  const money = x => { const a = Math.abs(x), s = x < 0 ? "-" : "";
+    if (a >= 1e9) return `${s}$${(a / 1e9).toFixed(a >= 1e10 ? 1 : 2)}B`;
+    if (a >= 1e6) return `${s}$${(a / 1e6).toFixed(a >= 1e8 ? 0 : 1)}M`;
+    if (a >= 1e3) return `${s}$${Math.round(a / 1e3)}K`;
+    return `${s}$${Math.round(a)}`; };
+  const pc = x => `${x.toFixed(1)}%`;
+
+  function estimate() {
+    const rev = num("iRev") * 1e6, margin = num("iMargin", 100) / 100, head = num("iHead"), cost = num("iCost") * 1e3;
+    const app = num("aApp", 100) / 100, imp = num("aImp", 100) / 100, real = num("aReal", 100) / 100;
+    const grow = num("aGrow", 100) / 100, cm = num("aCm", 100) / 100, dso = num("aDso", 365), mult = num("aMult");
+    const freedShare = app * imp * real;                 // share of labor hours freed
+    const capacity = head * cost * freedShare;           // value of that capacity
+    const addRev = rev * grow;
+    const uplift = capacity + addRev * cm;
+    const ebitda = rev * margin;
+    const newMargin = rev + addRev > 0 ? (ebitda + uplift) / (rev + addRev) : 0;
+    const cash = rev / 365 * dso;
+    $("oEbitda").textContent = money(uplift);
+    $("oEbitdaPct").textContent = ebitda > 0 ? `${(uplift / ebitda * 100).toFixed(0)}% on current EBITDA of ${money(ebitda)}` : "Enter revenue and margin";
+    $("oMargin").textContent = pc(newMargin * 100);
+    $("oMarginFrom").textContent = `from ${pc(margin * 100)} today`;
+    $("oRev").textContent = money(addRev);
+    $("oCap").textContent = money(capacity);
+    $("oCash").textContent = money(cash);
+    $("oEv").textContent = money(uplift * mult);
+    $("oFte").innerHTML = `${(head * freedShare).toFixed(head * freedShare >= 100 ? 0 : 1)}<small>FTE</small>`;
+    $("oFtePct").textContent = `${pc(freedShare * 100)} of labor hours`;
+    $("oRpe").textContent = head > 0 ? money((rev + addRev) / head) : "$0";
+    $("oRpeFrom").textContent = head > 0 ? `from ${money(rev / head)} today` : "";
+  }
+
+  // O1 and O2 answers map to the midpoint of the range each published anchor states.
+  const O1_MID = [5, 17.5, 37.5, 62.5, 85], O2_MID = [7.5, 17.5, 37.5, 62.5, 85];
+  function prefillFromAnswers() {
+    const a1 = answers[QS.findIndex(q => q.code === "O1")], a2 = answers[QS.findIndex(q => q.code === "O2")];
+    if (a1 !== null && !touched.has("aApp")) { $("aApp").value = O1_MID[a1]; $("aAppHint").textContent = "Set from your assessment answer"; }
+    if (a2 !== null && !touched.has("aImp")) { $("aImp").value = O2_MID[a2]; $("aImpHint").textContent = "Set from your assessment answer"; }
+    estimate();
+  }
+
+  IDS.forEach(id => $(id).addEventListener("input", () => {
+    touched.add(id);
+    if (id === "aApp") $("aAppHint").textContent = "Your own figure";
+    if (id === "aImp") $("aImpHint").textContent = "Your own figure";
+    estimate();
+  }));
+
+  // ---------- nav ----------
+  const nav = document.querySelector("nav");
+  const onScroll = () => nav.classList.toggle("scrolled", scrollY > 40);
+  addEventListener("scroll", onScroll, { passive: true }); onScroll();
+
+  renderQ(); estimate();
+})();
+</script>
+</body>
+</html>

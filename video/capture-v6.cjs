@@ -1,0 +1,220 @@
+// v6 capture: every clip is frame-stepped at exactly 30 fps with a virtual clock, deviceScaleFactor 2.
+// The page's JS time (performance.now, Date.now, requestAnimationFrame, timers of 8 ms and up) and its CSS
+// animations advance by exactly 1000/30 ms per screenshot, so no frame is ever duplicated or dropped.
+// usage: node film-v6.cjs <chrome-headless-shell> metal [hero,scroll,like,profit,quiz,chart]
+const { chromium } = require('playwright-core');
+const fs = require('fs'); const path = require('path'); const { execFileSync } = require('child_process');
+const W = 1920, H = 1080, DT = 1000 / 30;
+const OUT = path.join(process.env.HOME, 'ciridae-hero/video/public');
+const FR = '/tmp/cir-work/frames6';
+const ONLY = process.argv[4] ? process.argv[4].split(',') : null;
+const want = n => !ONLY || ONLY.includes(n);
+const FF = '/opt/homebrew/bin/ffmpeg';
+const URL0 = 'http://localhost:5177/';
+const HI = { x: 300, y: 0, width: 1400, height: 1080 };
+
+const CLOCK = freezeLong => {
+  if (window.__step) return;
+  let vt = performance.now(); const d0 = Date.now() - vt;
+  const rST = window.setTimeout.bind(window), rCT = window.clearTimeout.bind(window), rCI = window.clearInterval.bind(window);
+  let raf = new Map(), rid = 1; const timers = new Map(); let tid = 1e7;
+  performance.now = () => vt; Date.now = () => Math.round(d0 + vt);
+  window.requestAnimationFrame = cb => { raf.set(rid, cb); return rid++ };
+  window.cancelAnimationFrame = i => { raf.delete(i) };
+  window.setTimeout = (fn, ms = 0, ...a) => { if (!(ms >= 8)) return rST(fn, ms, ...a); const id = tid++; timers.set(id, { t: vt + ms, fn, a }); return id };
+  window.clearTimeout = i => { if (timers.has(i)) timers.delete(i); else rCT(i) };
+  window.setInterval = (fn, ms = 0, ...a) => { const every = Math.max(4, ms); const id = tid++; timers.set(id, { t: freezeLong && every >= 2000 ? Infinity : vt + every, fn, a, every }); return id };
+  window.clearInterval = i => { if (timers.has(i)) timers.delete(i); else rCI(i) };
+  // libraries that start animations at an explicit time read our clock, so map that onto the stepped animation time
+  try {
+    const tl = Object.getOwnPropertyDescriptor(AnimationTimeline.prototype, 'currentTime'); if (tl) Object.defineProperty(AnimationTimeline.prototype, 'currentTime', { configurable: true, get() { return this === document.timeline ? vt : tl.get.call(this) } });
+    const st = Object.getOwnPropertyDescriptor(Animation.prototype, 'startTime'); if (st) Object.defineProperty(Animation.prototype, 'startTime', { configurable: true, get() { return st.get.call(this) }, set(v) { if (v == null || this.timeline !== document.timeline) st.set.call(this, v); else { try { this.currentTime = Math.max(0, vt - Number(v)) } catch (e) {} } } });
+  } catch (e) {}
+  // animations inside shadow roots (the rolling numbers) are not listed by document.getAnimations, so track them
+  const made = new Set(); const ea = Element.prototype.animate;
+  Element.prototype.animate = function (...args) { const an = ea.apply(this, args); made.add(an); return an };
+  window.__step = ms => {
+    vt += ms;
+    for (let guard = 0; guard < 40; guard++) {
+      const due = [...timers].filter(([, t]) => t.t <= vt).sort((a, b) => a[1].t - b[1].t); if (!due.length) break;
+      for (const [id, t] of due) { if (!timers.has(id)) continue; if (t.every) t.t += t.every; else timers.delete(id); try { if (typeof t.fn === 'function') t.fn(...t.a) } catch (e) {} }
+    }
+    const q = raf; raf = new Map(); for (const cb of q.values()) { try { cb(vt) } catch (e) {} }
+    const all = new Set(document.getAnimations()); for (const a of made) { if (a.playState === 'finished' || a.playState === 'idle') made.delete(a); else all.add(a) }
+    for (const a of all) {
+      if (a.timeline !== document.timeline || a.playState === 'finished' || a.playState === 'idle') continue;
+      try { const t = (typeof a.currentTime === 'number' ? a.currentTime : 0) + ms; const end = a.effect ? a.effect.getComputedTiming().endTime : Infinity; if (isFinite(end) && t >= end) a.finish(); else a.currentTime = t } catch (e) {}
+    }
+  };
+};
+const CURSOR = () => {
+  addEventListener('DOMContentLoaded', () => {
+    const c = document.createElement('div'); c.id = '__cur';
+    // macOS style arrow, hotspot at the tip
+    c.innerHTML = '<svg width="30" height="42" viewBox="0 0 20 28" style="display:block;overflow:visible;transform-origin:0 0"><path d="M1.2 1.2 L1.2 21.6 L6.3 16.9 L9.7 24.9 L13.2 23.4 L9.8 15.6 L16.7 15.6 Z" fill="#fff" stroke="#111" stroke-width="1.5" stroke-linejoin="round"/></svg>';
+    c.style.cssText = 'position:fixed;left:0;top:0;z-index:2147483647;pointer-events:none;transform:translate(-200px,-200px);filter:drop-shadow(0 2px 3px rgba(0,0,0,.45))';
+    document.documentElement.append(c);
+    const s = c.firstChild;
+    addEventListener('mousemove', e => { c.style.transform = `translate(${e.clientX - 2}px,${e.clientY - 2}px)` }, true);
+    addEventListener('mousedown', () => { s.style.transform = 'scale(.86)' }, true);
+    addEventListener('mouseup', () => { s.style.transform = 'scale(1)' }, true);
+  });
+};
+
+(async () => {
+  const gl = process.argv[3] === 'metal' ? ['--use-angle=metal', '--enable-gpu', '--ignore-gpu-blocklist'] : ['--use-angle=swiftshader', '--enable-unsafe-swiftshader'];
+  const b = await chromium.launch({ executablePath: process.argv[2], args: gl });
+  fs.mkdirSync(FR, { recursive: true }); fs.mkdirSync(OUT, { recursive: true });
+  const report = { clips: {}, rects: {} };
+  const ease = k => k < .5 ? 4 * k * k * k : 1 - Math.pow(-2 * k + 2, 3) / 2;
+  const trap = t => { const a = 0.2; return t < a ? t * t / (2 * a * (1 - a)) : t > 1 - a ? 1 - (1 - t) * (1 - t) / (2 * a * (1 - a)) : (t - a / 2) / (1 - a) };
+
+  // one page per clip: a fresh context keeps each capture independent; the dev server stays warm across them
+  const session = async (freezeLong, withCursor) => {
+    const ctx = await b.newContext({ viewport: { width: W, height: H }, deviceScaleFactor: 2 });
+    const p = await ctx.newPage(); const cdp = await ctx.newCDPSession(p);
+    await p.addInitScript(CLOCK, freezeLong); if (withCursor) await p.addInitScript(CURSOR);
+    await cdp.send('Animation.enable'); await cdp.send('Animation.setPlaybackRate', { playbackRate: 0.0001 });
+    const s = { ctx, p, mx: -60, my: H + 40, plan: null, f: 0, dir: null, clip: null };
+    s.step = async (n = 1) => { for (let i = 0; i < n; i++) await p.evaluate(ms => new Promise(res => { window.__step(ms); setTimeout(res, 0) }), DT) };
+    s.begin = (name, clip) => { s.dir = path.join(FR, name); fs.rmSync(s.dir, { recursive: true, force: true }); fs.mkdirSync(s.dir, { recursive: true }); s.f = 0; s.clip = clip; s.name = name; s.t0 = Date.now() };
+    // one output frame: advance pointer travel, run this frame's actions, step the clock, screenshot
+    s.frame = async (acts = {}) => {
+      if (s.plan) { const { x0, y0, x1, y1, f0, f1 } = s.plan; const k = Math.min(1, (s.f - f0) / Math.max(1, f1 - f0)); const e = ease(k); s.mx = x0 + (x1 - x0) * e; s.my = y0 + (y1 - y0) * e; await p.mouse.move(s.mx, s.my); if (k >= 1) s.plan = null }
+      if (acts[s.f]) await acts[s.f]();
+      await s.step();
+      await p.screenshot({ path: path.join(s.dir, String(s.f).padStart(5, '0') + '.jpg'), type: 'jpeg', quality: 92, ...(s.clip ? { clip: s.clip } : {}) });
+      s.f++;
+    };
+    s.run = async (n, acts) => { for (let i = 0; i < n; i++) await s.frame(acts) };
+    s.end = () => { report.clips[s.name] = { frames: s.f, msPerFrame: Math.round((Date.now() - s.t0) / Math.max(1, s.f)), dir: s.dir } };
+    s.box = async sel => { const l = p.locator(sel).first(); await l.waitFor({ state: 'visible', timeout: 8000 }); return l.boundingBox() };
+    s.glide = async (target, frames, fx = 0.5) => { const r = typeof target === 'string' ? await s.box(target) : null; const x = r ? r.x + r.width * fx : target[0], y = r ? r.y + r.height / 2 : target[1]; s.plan = { x0: s.mx, y0: s.my, x1: x, y1: y, f0: s.f, f1: s.f + frames } };
+    s.down = () => p.mouse.down(); s.up = () => p.mouse.up();
+    s.scrollTo = y => p.evaluate(y => scrollTo({ top: y, behavior: 'instant' }), y);
+    s.topOf = id => p.evaluate(id => { const el = document.getElementById(id); return el ? el.getBoundingClientRect().top + scrollY - 90 : null }, id);
+    s.rect = sel => p.evaluate(sel => { const el = document.querySelector(sel); if (!el) return null; const r = el.getBoundingClientRect(); return [r.x, r.y, r.width, r.height].map(Math.round) }, sel);
+    // settle without recording: virtual time still has to move for anything to happen
+    s.settle = async (frames, realMs = 0) => { for (let i = 0; i < frames; i++) { await s.step(); if (realMs) await p.waitForTimeout(realMs) } };
+    return s;
+  };
+
+  // warm pass with a plain page so the dev server has compiled every lazy route
+  { const ctx = await b.newContext({ viewport: { width: W, height: H } }); const p = await ctx.newPage();
+    await p.goto(URL0); await p.waitForTimeout(5000);
+    for (const h of ['#/result?c=planet-dds', '#/like?v=field-services', '#/result?v=field-services&rev=40&head=220', '#/assess', '#/chart']) { await p.evaluate(h => { location.hash = h }, h); await p.waitForTimeout(2500) }
+    for (const l of ['layout-sector', 'layout-firm', 'layout-score', 'layout-map']) { await p.locator('[data-testid=' + l + ']').first().click().catch(() => {}); await p.waitForTimeout(1500) }
+    await ctx.close(); }
+
+  // hero: the landing page loading from black, clock running from the first script; placeholder frozen on one name
+  if (want('hero')) {
+    const s = await session(true, false); s.begin('hero', null);
+    await s.p.goto(URL0, { waitUntil: 'load' });
+    await s.run(150);
+    s.end(); await s.ctx.close();
+  }
+
+  // scroll: the Planet DDS result, a hold on the score, down to the first rating rows, a rest, on to the quadrant map
+  if (want('scroll')) {
+    const s = await session(false, false);
+    await s.p.goto(URL0 + '#/result?c=planet-dds', { waitUntil: 'load' }); await s.settle(150, 20);
+    for (const id of ['ratings', 'context', 'worth', 'handoff']) { await s.p.evaluate(id => { const el = document.getElementById(id); if (el) el.scrollIntoView({ behavior: 'instant' }) }, id); await s.settle(40, 15) }
+    await s.scrollTo(0); await s.settle(60, 15);
+    report.rects.result = { score: await s.rect('[data-testid=result-score]'), name: await s.rect('[data-testid=result-name]') };
+    const yr = (await s.topOf('ratings')) + 150, yc = await s.topOf('context'); report.rects.scrollY = { yr, yc };
+    s.begin('scroll', HI);
+    const seg = [[0, 50, 0, 0], [50, 150, 0, yr], [150, 172, yr, yr], [172, 318, yr, yc], [318, 380, yc, yc]];
+    for (let i = 0; i < 380; i++) { const [f0, f1, a, bb] = seg.find(g => i >= g[0] && i < g[1]); await s.scrollTo(Math.round(a + (bb - a) * trap((i - f0) / (f1 - f0)))); await s.frame() }
+    s.end(); await s.ctx.close();
+  }
+
+  // like: the lookalike form filled and submitted (the result arrives on frame 121), then down to the three companies
+  if (want('like')) {
+    const s = await session(false, true);
+    await s.p.goto(URL0 + '#/like?v=field-services', { waitUntil: 'load' }); await s.settle(120, 20);
+    await s.p.mouse.move(1500, 900); s.mx = 1500; s.my = 900;
+    s.begin('like', HI);
+    const type = ch => () => s.p.keyboard.type(ch);
+    await s.run(121, {
+      2: () => s.glide('[data-testid=like-rev]', 20), 24: s.down, 26: s.up, 32: type('4'), 38: type('0'),
+      44: () => s.glide('[data-testid=like-head]', 18), 64: s.down, 66: s.up, 72: type('2'), 78: type('2'), 84: type('0'),
+      94: () => s.glide('[data-testid=like-submit]', 20), 117: s.down, 119: s.up,
+    });
+    await s.run(4); await s.glide([W - 6, 700], 24); await s.run(75);
+    const y = await s.topOf('comparables'); const yy = y !== null ? y : 520; report.rects.likeY = yy;
+    for (let i = 0; i < 60; i++) { await s.scrollTo(Math.round(yy * trap((i + 1) / 60))); await s.frame() }
+    await s.run(2); report.rects.rows = await s.p.evaluate(() => [...document.querySelectorAll('[data-testid=comparable-row]')].map(el => { const r = el.getBoundingClientRect(); return [r.x, r.y, r.width, r.height].map(Math.round) })); report.rects.compHead = await s.rect('#comparables');
+    await s.run(110);
+    s.end(); await s.ctx.close();
+  }
+
+  // profit: the estimate on the lookalike result, already on its heading; the two other tabs are opened in turn
+  if (want('profit')) {
+    const s = await session(false, true);
+    await s.p.goto(URL0 + '#/result?v=field-services&rev=40&head=220', { waitUntil: 'load' }); await s.settle(150, 20);
+    const y = (await s.topOf('worth')) + 40; await s.scrollTo(y); await s.settle(60, 15);
+    report.rects.worth = { uplift: await s.rect('[data-testid=out-uplift]'), section: await s.rect('#worth'), cash: await s.rect('[data-testid=tab-cash]') };
+    await s.p.mouse.move(1500, 960); s.mx = 1500; s.my = 960;
+    s.begin('profit', HI);
+    await s.run(190, {
+      58: () => s.glide('[data-testid=tab-cash]', 22), 82: s.down, 84: s.up,
+      112: () => s.glide('[data-testid=tab-ops]', 18), 138: s.down, 140: s.up,
+      150: () => s.glide([1500, 960], 26),
+    });
+    s.end(); await s.ctx.close();
+  }
+
+  // quiz: question 1 answered (click on frame 16), then the last question, and the result arriving on frame 93
+  if (want('quiz')) {
+    const s = await session(false, true);
+    await s.p.goto(URL0 + '#/assess', { waitUntil: 'load' }); await s.settle(120, 20);
+    const picks = [3, 2, 3, 1, 3, 2, 3, 2, 3];
+    const opt = i => s.p.locator('[data-testid=assess-option]').nth(picks[i]);
+    const obox = async i => { const o = opt(i); await o.waitFor({ state: 'visible', timeout: 8000 }); return o.boundingBox() };
+    let r = await obox(0); await s.p.mouse.move(r.x + r.width * 0.75, r.y + r.height + 150); s.mx = r.x + r.width * 0.75; s.my = r.y + r.height + 150;
+    s.begin('quiz', HI);
+    // choosing an answer moves on to the next question by itself
+    await s.run(45, { 0: () => s.glide([r.x + r.width * 0.4, r.y + r.height / 2], 13), 16: s.down, 18: s.up });
+    // not recorded: answer questions 2 to 8
+    const qn = async () => { const t = await s.p.locator('[data-testid=assess-count]').first().innerText().catch(() => ''); const m = t.match(/(\d+) of/); return m ? +m[1] : 0 };
+    for (let i = 1; i < 8; i++) {
+      await s.settle(50, 12); if (await qn() > i + 1) continue; r = await obox(i); await s.p.mouse.move(r.x + r.width * 0.4, r.y + r.height / 2); await s.p.mouse.down(); await s.p.mouse.up(); await s.settle(12, 10);
+      await s.settle(40, 12); const nx = s.p.locator('[data-testid=assess-next]').first(); if (await qn() === i + 1 && await nx.isEnabled().catch(() => false)) { const nb = await nx.boundingBox(); await s.p.mouse.move(nb.x + nb.width / 2, nb.y + nb.height / 2); await s.p.mouse.down(); await s.p.mouse.up() }
+    }
+    await s.settle(60, 12); r = await obox(8);
+    await s.p.mouse.move(r.x + r.width * 0.7, r.y + r.height + 120); s.mx = r.x + r.width * 0.7; s.my = r.y + r.height + 120;
+    // part B starts on output frame 45
+    await s.run(48, { 45: () => s.glide([r.x + r.width * 0.4, r.y + r.height / 2], 12), 60: s.down, 62: s.up, 66: () => s.glide('[data-testid=assess-next]', 14), 88: s.down, 90: s.up });
+    await s.run(4); await s.glide([W - 6, 640], 24); await s.run(70);
+    report.rects.quiz = { score: await s.rect('[data-testid=result-score]'), context: await s.topOf('context') };
+    const yq = Math.min(await s.topOf('context') ?? 600, 900);
+    for (let i = 0; i < 60; i++) { await s.scrollTo(Math.round(yq * trap((i + 1) / 60))); await s.frame() }
+    await s.run(30);
+    s.end(); await s.ctx.close();
+  }
+
+  // chart: every company as a dot; the pointer clicks a view on each bar line (frames 61, 121, 181, 241)
+  if (want('chart')) {
+    const s = await session(false, true);
+    await s.p.goto(URL0 + '#/chart', { waitUntil: 'load' }); await s.settle(200, 20);
+    await s.scrollTo(170); await s.settle(60, 15);
+    report.rects.chart = { field: await s.rect('[data-testid=company-field]'), tabMap: await s.rect('[data-testid=layout-map]'), tabScore: await s.rect('[data-testid=layout-score]'), filter: await s.rect('[data-testid=filter-bar]'), stat: await s.rect('[data-testid=quadrant-filter]') };
+    await s.p.mouse.move(1640, 330); s.mx = 1640; s.my = 330;
+    s.begin('chart', { x: 160, y: 0, width: 1600, height: 1080 });
+    await s.run(310, {
+      34: () => s.glide('[data-testid=layout-sector]', 22), 59: s.down, 61: s.up,
+      98: () => s.glide('[data-testid=layout-firm]', 18), 119: s.down, 121: s.up,
+      158: () => s.glide('[data-testid=layout-score]', 18), 179: s.down, 181: s.up,
+      218: () => s.glide('[data-testid=layout-map]', 18), 239: s.down, 241: s.up,
+      248: () => s.glide([1640, 330], 24),
+    });
+    s.end(); await s.ctx.close();
+  }
+  await b.close();
+
+  // assemble after the browser is closed, one ffmpeg at a time
+  for (const [name, c] of Object.entries(report.clips)) execFileSync(FF, ['-y', '-loglevel', 'error', '-framerate', '30', '-i', path.join(c.dir, '%05d.jpg'), '-c:v', 'libx264', '-preset', 'fast', '-crf', '16', '-g', '6', '-pix_fmt', 'yuv420p', '-movflags', '+faststart', path.join(OUT, 'v6_' + name + '.mp4')]);
+  fs.writeFileSync(path.join(FR, 'report-' + (ONLY ? ONLY.join('-') : 'all') + '.json'), JSON.stringify(report, null, 1));
+  for (const n in report.clips) { const { dir, ...r } = report.clips[n]; console.log('clip', n, JSON.stringify(r)) }
+  console.log('rects', JSON.stringify(report.rects));
+})().catch(e => { console.error('FAILED', e.message.slice(0, 900)); process.exit(1) });

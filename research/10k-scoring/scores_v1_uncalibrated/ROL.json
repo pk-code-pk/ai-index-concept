@@ -1,0 +1,53 @@
+{
+  "ticker": "ROL",
+  "subscores": {
+    "D1": {
+      "score": 8,
+      "rationale": "Pest control is hands-on work done at customer properties, so AI cannot replace the technician visit that customers pay for.",
+      "quote": "Pest control generally consists of assessing a customer's property for conditions that invite pests, tackling current infestations, and stopping the life cycle to prevent future invaders."
+    },
+    "D2": {
+      "score": 7,
+      "rationale": "Value stays with the local operator and its scheduling system, though AI tools from outside vendors could take some routing and customer contact value.",
+      "quote": "The majority of our business runs on our proprietary Branch Operating Support System (“BOSS”), which offers a back-end interface to facilitate service tracking and payment processing for technicians."
+    },
+    "D3": {
+      "score": 5,
+      "rationale": "The filing itself says entry barriers are low, though brand, route density and scale give Rollins some real protection.",
+      "quote": "We operate in a highly competitive environment with fragmented markets and low barriers to entry."
+    },
+    "D4": {
+      "score": 8,
+      "rationale": "Rollins serves homes and businesses directly through its own technicians and franchises, so few middlemen could sit between it and the customer.",
+      "quote": "We focus on creating the best customer experience that will enable a loyal customer base and in turn reduce the amount of churn across our customer base."
+    },
+    "D5": {
+      "score": 7,
+      "rationale": "About 75% of revenue is recurring service under scheduled agreements, and customer relationships often last for several years.",
+      "quote": "Recurring services, which make up the majority of our business, include ongoing pest prevention treatment under a scheduled service agreement and relationships often extend over multi-year periods."
+    },
+    "O1": {
+      "score": 4,
+      "rationale": "Rollins says it is already adding AI to services and operations, but the core work is still physical treatment, so unrealized gain is limited to routing, scheduling and admin.",
+      "quote": "We are increasingly incorporating AI capabilities into the development of technologies and our business operations, our services, and other operational and administrative processes."
+    },
+    "O2": {
+      "score": 4,
+      "rationale": "About 17,560 branch employees mostly do field work, so AI could save time in routes and back office but cannot compress the core job much.",
+      "quote": "As of December 31, 2025, the Company had 21,946 employees. Approximately 19,700 of our employees were located in the United States, with approximately 17,560 employees at U.S. branch offices. Of the U.S. employees, less than 2% are represented by a labor union or covered by a collective bargaining agreement."
+    },
+    "O3": {
+      "score": 4,
+      "rationale": "Management says everything can be improved, and AI could support upselling ancillary services and smarter routes, but the core service stays physical.",
+      "quote": "We approach our operations from the perspective that everything we do can be improved upon. We are constantly striving to improve our service levels by optimizing our business model and modernizing our business."
+    },
+    "O4": {
+      "score": 5,
+      "rationale": "Technicians judge infestations across two million customers, which is some volume of expert judgment, but much of it follows set treatment procedures.",
+      "quote": "in-depth reviews by our tenured Entomology Department to confirm they meet our strict requirements."
+    }
+  },
+  "summary": "Hands-on service at customer sites, scheduled recurring contracts and dense routes protect Rollins from AI substitution, although entry barriers are low. AI helps most in route planning, scheduling, technician support and cross-selling ancillary services.",
+  "confidence": "high",
+  "confidence_reason": "The real risk factors cover competition, labor, AI, cybersecurity and regulation; only D2 and O4 rest on inference from the business description."
+}

@@ -1,0 +1,53 @@
+{
+  "ticker": "FIX",
+  "subscores": {
+    "D1": {
+      "score": 9,
+      "rationale": "Building and servicing HVAC, plumbing and electrical systems in real buildings is skilled physical work that AI cannot do.",
+      "quote": "We build, install, maintain, repair and replace mechanical, electrical and plumbing (“MEP”) systems through our 50 operating units with 190 locations in 142 cities throughout the United States."
+    },
+    "D2": {
+      "score": 7,
+      "rationale": "Value stays with the contractor that installs and services the systems, though equipment makers and design software owners could capture more.",
+      "quote": "Approximately 92.7% of our revenue is earned on a project basis for installation of systems in newly constructed or existing facilities."
+    },
+    "D3": {
+      "score": 6,
+      "rationale": "Licensing, surety bonding capacity and skilled labor limit entry, but the filing says thousands of small local contractors compete and much work is bid on price.",
+      "quote": "A significant portion of our business depends on our ability to provide surety bonds."
+    },
+    "D4": {
+      "score": 8,
+      "rationale": "Comfort Systems contracts directly with building owners and developers on design and build projects, so few intermediaries sit between it and customers.",
+      "quote": "Companies that specialize in “design and build” projects use a consultative approach with customers and tend to develop long-term relationships with building owners and developers, general contractors, architects, consulting engineers and property managers."
+    },
+    "D5": {
+      "score": 5,
+      "rationale": "Design and build work builds long-term relationships, but most revenue is one-off projects, some of it competitively bid.",
+      "quote": "Management and a dedicated sales force are responsible for developing and maintaining successful long-term relationships with key customers."
+    },
+    "O1": {
+      "score": 5,
+      "rationale": "Field work is physical, but design, estimating, project planning and coordination are information-heavy tasks where AI applies.",
+      "quote": "We are improving productivity by increasing use of innovative techniques in prefabrication, project design and planning, as well as in coordination and production methods."
+    },
+    "O2": {
+      "score": 4,
+      "rationale": "Most of the 22,700 employees are craft workers and technicians, so AI mainly speeds estimating, design and project management.",
+      "quote": "Employees —As of December 31, 2025, we had approximately 22,700 employees as compared to approximately 18,300 employees as of December 31, 2024."
+    },
+    "O3": {
+      "score": 6,
+      "rationale": "The filing says skilled labor is scarce, so AI that raises the output of each worker could unlock growth the company cannot staff for today.",
+      "quote": "We believe that skilled labor forces in the building and services trades have become increasingly scarce and valuable, and we are increasingly focused on growing and improving our skilled labor force"
+    },
+    "O4": {
+      "score": 5,
+      "rationale": "Qualifying, estimating and pricing hundreds of projects a year is judgment work at some volume, though much of it is done locally.",
+      "quote": "We are continually improving the “job loop” at our locations—qualifying, estimating, pricing, and executing projects effectively and efficiently."
+    }
+  },
+  "summary": "Skilled physical installation work, licensing, scarce craft labor and direct owner relationships protect Comfort Systems from AI substitution. AI could most help estimating, design, project coordination and making scarce field labor more productive.",
+  "confidence": "medium",
+  "confidence_reason": "Risk factors add bid pricing, cost overruns, customer concentration (12.8%) and labor detail, but say little about AI, so Opportunity scores rest on workforce and project descriptions."
+}

@@ -3,6 +3,9 @@ dist
 .env*
 .vercel
 .DS_Store
-app/data-raw
-video/out
-video/public
+*.m4a
+*.mp3
+*.wav
+*.raw
+video/refs/
+video/out/**/*.mp4

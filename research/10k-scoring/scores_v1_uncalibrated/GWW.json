@@ -1,0 +1,53 @@
+{
+  "ticker": "GWW",
+  "subscores": {
+    "D1": {
+      "score": 6,
+      "rationale": "Grainger stocks physical products and offers on-site help, but MRO items are standard goods that AI-driven online buying could shift to other sellers.",
+      "quote": "Branches serve the immediate needs of customers by allowing them to directly pick up items and leverage branch staff for their technical product expertise and search-and-select support."
+    },
+    "D2": {
+      "score": 6,
+      "rationale": "Grainger's supply chain and broad in-stock range anchor its profit, though value could drift to platforms that control product search and purchasing.",
+      "quote": "In the large and fragmented MRO industry, Grainger holds an advantaged position with its supply chain infrastructure and a broad in-stock product offering"
+    },
+    "D3": {
+      "score": 7,
+      "rationale": "More than 1.5 million products stocked in distribution centers and branches, from over 5,000 suppliers, is a scale a new entrant could not copy quickly.",
+      "quote": "More than 5,000 primary suppliers worldwide provide Grainger businesses with more than 1.5 million products stocked in Distribution Centers (DCs) and branches globally."
+    },
+    "D4": {
+      "score": 5,
+      "rationale": "The filing lists suppliers selling direct, retailers and internet-based businesses as competitors, so buyers have several ways around Grainger.",
+      "quote": "Grainger faces competition from a variety of competitors, including manufacturers (including some of its own suppliers) that sell directly to certain segments of the market, wholesale distributors, retailers and internet-based businesses."
+    },
+    "D5": {
+      "score": 6,
+      "rationale": "Large customers connect purchasing systems directly to Grainger, and KeepStock serves them on site, but smaller customers switch easily.",
+      "quote": "C ustomers in this segment utilize sophisticated electronic purchasing platforms that communicate directly with Grainger's systems through eProcurement technology."
+    },
+    "O1": {
+      "score": 6,
+      "rationale": "Grainger's online platforms already use analytics to match customers to millions of products, and AI fits search, pricing and catalog work well.",
+      "quote": "MonotaRO and Zoro offer an innovative customer experience by allowing customers to quickly find competitively priced products through intuitive business-focused eCommerce platforms with intelligent analytic capabilities."
+    },
+    "O2": {
+      "score": 4,
+      "rationale": "Distribution centers are already automated, with roughly 25,000 team members worldwide, so AI mainly adds to search, service and back office.",
+      "quote": "Automation in the DCs allows orders to ship complete with next-day delivery and also replenish branches that provide same-day availability to customers."
+    },
+    "O3": {
+      "score": 6,
+      "rationale": "Management already considers practical applications of AI as part of productivity initiatives, so there is room to apply it more widely.",
+      "quote": "practical applications of artificial intelligence (AI) and other similar"
+    },
+    "O4": {
+      "score": 5,
+      "rationale": "Sales and service reps help customers pick products and cut costs across 2 million items, which is expert but partly catalog-driven work.",
+      "quote": "Sales and service representatives drive relationships with customers by helping select the right products and reducing costs by utilizing Grainger as a consistent source of supply."
+    }
+  },
+  "summary": "Physical stock, a large distribution network and on-site inventory service protect Grainger, though MRO products are standard goods that rivals and online buyers can substitute. AI could most help product search, pricing, catalog data and customer service.",
+  "confidence": "medium",
+  "confidence_reason": "The filing mentions AI only briefly and says little about contract terms, so D5 and the Opportunity scores rest on descriptions of channels and operations."
+}

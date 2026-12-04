@@ -1,0 +1,53 @@
+{
+  "ticker": "EME",
+  "subscores": {
+    "D1": {
+      "score": 8,
+      "rationale": "About 44,000 skilled trades people install and maintain electrical and mechanical systems on site, work AI cannot do.",
+      "quote": "At December 31, 2025, we employed approximately 44,000 people, all of whom were located within the United States."
+    },
+    "D2": {
+      "score": 8,
+      "rationale": "AI growth is a demand tailwind because data centers and factories need electrical and cooling systems that EMCOR builds.",
+      "quote": "has benefited from the expansion of data centers to power AI and cloud computing, the re-shoring of the supply chain, the need for additional high-tech manufacturing facilities, and the energy transition/expansion throughout the United States."
+    },
+    "D3": {
+      "score": 5,
+      "rationale": "The risk factors say relatively few barriers keep new firms out, and some rivals have lower overhead, so bonding and scale help only on the largest projects.",
+      "quote": "relatively few barriers exist to prevent entry into most of the industries in which we operate. As a result, any organization that has adequate financial resources, and access to technical expertise, may become a competitor."
+    },
+    "D4": {
+      "score": 7,
+      "rationale": "EMCOR builds the physical systems itself, often as a subcontractor, so no AI platform can sit between it and the owner of the work.",
+      "quote": "We also provide our construction services indirectly by acting as a subcontractor to general contractors, systems suppliers, construction managers, developers, property managers, and other subcontractors."
+    },
+    "D5": {
+      "score": 4,
+      "rationale": "Customers can terminate or not renew contracts at any time and building services lost some rebids, so lock in is weak.",
+      "quote": "Although we provide services to a diverse portfolio of end markets and have long-standing relationships with many of our significant customers, our customers may unilaterally reduce, fail to renew, or terminate their contracts with us at any time."
+    },
+    "O1": {
+      "score": 3,
+      "rationale": "Most of the work is field labor, so AI mainly helps in design, prefabrication, estimating and project management.",
+      "quote": "technical expertise including prefabrication, VDC, and BIM capabilities, and safety record, among other factors, give us an advantage over many of our competitors"
+    },
+    "O2": {
+      "score": 3,
+      "rationale": "With 62% of employees in trade unions doing on site work, AI can improve productivity only around the edges of the labor.",
+      "quote": "Approximately 62% of our employees are represented by various unions pursuant to approximately 450 collective bargaining agreements between our individual subsidiaries or trade associations and local unions"
+    },
+    "O3": {
+      "score": 4,
+      "rationale": "Building services could gain from data analytics and automation in maintenance, but construction remains a physical delivery business.",
+      "quote": "The key competitive factors in the building services industry include: (a) availability of qualified personnel and managers; (b) service quality and technical expertise; (c) the use of technology tools and data analytics;"
+    },
+    "O4": {
+      "score": 5,
+      "rationale": "Executing complex projects depends on judgment from skilled labor and managers, which AI could support but not replace.",
+      "quote": "Our ability to execute complex projects for our customers, and to perform all of our services with the excellence that makes us an industry leader, depends on our success in attracting and retaining skilled labor in a competitive market."
+    }
+  },
+  "summary": "Physical, licensed and unionized field work, plus AI driven demand for data center power and cooling, protect EMCOR. AI could help most in design, estimating, prefabrication and building services analytics, though the on site labor stays human.",
+  "confidence": "medium",
+  "confidence_reason": "The real risk factors give clear evidence on competition and contract terms, but only the first 30,000 characters are included and AI use inside operations is not discussed, so Opportunity scores are thinner."
+}

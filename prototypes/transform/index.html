@@ -1,0 +1,1468 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ciridae | AI Transformation Score</title>
+<meta name="description" content="Score your business on the two forces behind the Ciridae AI Score, then estimate what AI could do to your P&amp;L, balance sheet and operations.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600&display=swap" rel="stylesheet">
+<!-- HERO STYLE START (copied from ../index.html) -->
+<style>
+  @property --a { syntax: "<angle>"; inherits: true; initial-value: 0deg; }
+  :root { --bg: #000000; --ink: #ffffff; --muted: #8d95a5; --line: rgba(255,255,255,.14); }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { height: 100%; }
+  body { background: var(--bg); color: var(--ink); font-family: "Inter Tight", system-ui, -apple-system, sans-serif; -webkit-font-smoothing: antialiased; overflow-x: hidden; }
+
+  nav { position: fixed; inset: 0 0 auto 0; z-index: 10; display: flex; align-items: center; justify-content: space-between; padding: 22px 40px; }
+  .brand { display: flex; align-items: center; gap: 10px; font-weight: 600; font-size: 18px; letter-spacing: -0.02em; color: var(--ink); text-decoration: none; }
+  .brand svg { width: 24px; height: auto; }
+  .links { display: flex; gap: 8px; align-items: center; }
+  .links a { color: var(--ink); text-decoration: none; font-size: 14px; font-weight: 500; padding: 8px 14px; border-radius: 999px; border: 1px solid var(--line); transition: background .2s; }
+  .links a:hover { background: var(--line); }
+  .links a.solid { background: #fff; color: var(--bg); border-color: #fff; }
+
+  .hero { position: relative; min-height: 100vh; overflow: clip; display: grid; grid-template-columns: 1fr minmax(340px, 1.15fr) 1fr; align-items: center; padding: 0 40px; }
+  .left, .right { position: relative; z-index: 2; }
+  .left h1 { font-weight: 500; font-size: clamp(42px, 4.6vw, 76px); line-height: .98; letter-spacing: -0.045em; }
+  .ctas { display: flex; gap: 12px; margin-top: 32px; flex-wrap: wrap; }
+  .ctas a { font-size: 16px; font-weight: 500; text-decoration: none; padding: 13px 22px; border-radius: 999px; border: 1px solid var(--line); color: var(--ink); transition: transform .2s; }
+  .ctas a:hover { transform: translateY(-1px); }
+  .ctas a.solid { background: #fff; color: var(--bg); border-color: #fff; }
+  .right { justify-self: end; }
+  .right p { font-size: 14px; font-weight: 600; letter-spacing: .16em; text-transform: uppercase; line-height: 2.6; }
+
+  .stage { position: relative; width: 100%; max-width: 680px; aspect-ratio: 1; justify-self: center; display: grid; place-items: center; cursor: pointer; }
+  .stage > * { grid-area: 1 / 1; }
+  .box { position: relative; width: 60%; aspect-ratio: 1000 / 770; }
+  .box > * { position: absolute; inset: 0; }
+
+  /* shader glow: canvas is 2x the stage, centered on the logo */
+  #glow { position: absolute; left: 50%; top: 50%; translate: -50% -50%; width: 200%; aspect-ratio: 1; pointer-events: none; }
+
+  body.light { --bg: #f6f7f9; --ink: #0b0c10; --muted: #5b606b; --line: rgba(11,12,16,.12); }
+  body.light .solid { background: #0b0c10 !important; color: #fff !important; border-color: #0b0c10 !important; }
+  body.light .brand svg g { fill: #0b0c10; }
+.light-pillar-container {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+}
+
+.light-pillar-canvas {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+  .stage { z-index: 1; }
+  #fx.fx-bg { position: absolute; top: 0; bottom: 0; left: 30%; width: 100%; z-index: 0; -webkit-mask-image: linear-gradient(to right, transparent, #000 22%); mask-image: linear-gradient(to right, transparent, #000 22%); }   /* pillar sits right of the logo, not behind it */
+  #fx.fx-logo { position: absolute; inset: 0; z-index: 1; }
+  .replay { display: none; }
+  @media (max-width: 900px) { #fx.fx-bg { opacity: .4; left: 45%; } }   /* phone: pillar sits behind text, keep it faint */
+  /* text that crosses the pillar stays readable */
+  .right p { text-shadow: 0 0 14px rgba(0,0,0,.75), 0 0 3px rgba(0,0,0,.6); }
+  .links a:not(.solid) { background: rgba(0,0,0,.38); -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px); }
+  #mark { display: none; }
+  #three { position: absolute; left: 50%; top: 50%; translate: -50% -50%; width: 150%; aspect-ratio: 1; z-index: 2; cursor: grab; touch-action: none; }
+  #three:active { cursor: grabbing; }
+  @media (max-width: 900px) { #three { touch-action: pan-y; } }   /* phone: page still scrolls over the logo, sideways drag spins it */
+  .mark { overflow: visible; }
+  .mark .piece { fill: #fff; opacity: 0; }
+
+  .reveal { opacity: 0; transform: translateY(14px); }
+  .replay { position: fixed; right: 24px; bottom: 22px; z-index: 10; font: 500 13px "Inter Tight", system-ui, sans-serif; color: var(--muted); background: none; border: 1px solid var(--line); border-radius: 999px; padding: 7px 14px; cursor: pointer; }
+  .replay:hover { color: #fff; }
+
+  @media (max-width: 900px) {
+    nav { padding: 16px; }
+    .links a:not(.solid) { display: none; }
+    .hero { grid-template-columns: 1fr; padding: 88px 16px 48px; gap: 8px; }
+    .stage { order: -1; max-width: 440px; }
+    .right { justify-self: start; }
+    .right p { font-size: 12px; line-height: 2.2; }
+  }
+</style>
+<!-- HERO STYLE END -->
+<style>
+  /* ---------- page below the hero ---------- */
+  :root { --accent: #4d8dff; --soft: rgba(255,255,255,.05); }
+  html { scroll-behavior: smooth; scroll-padding-top: 84px; }
+  html, body { height: auto; min-height: 100%; }
+  button, input { font-family: inherit; }
+  ::selection { background: var(--accent); color: #fff; }
+  :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 4px; }
+
+  nav { transition: background .3s, border-color .3s; border-bottom: 1px solid transparent; }
+  nav.scrolled { background: rgba(0,0,0,.72); -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px); border-bottom-color: var(--line); }
+  .left .sub { margin-top: 24px; max-width: 34ch; font-size: 17px; line-height: 1.45; color: var(--muted); }
+
+  .sec { border-top: 1px solid var(--line); }
+  .wrap { max-width: 1160px; margin: 0 auto; padding: 136px 40px; }
+  .eyebrow { font-size: 13px; font-weight: 600; letter-spacing: .16em; text-transform: uppercase; color: var(--muted); }
+  .eyebrow b { color: var(--accent); font-weight: 600; margin-right: 10px; }
+  h2 { font-weight: 500; font-size: clamp(34px, 3.7vw, 56px); line-height: 1.02; letter-spacing: -0.04em; margin-top: 20px; max-width: 17ch; }
+  .lede { margin-top: 22px; max-width: 46ch; font-size: 18px; line-height: 1.5; color: var(--muted); }
+  .fine { font-size: 14px; line-height: 1.55; color: var(--muted); }
+  .fine a, .lede a { color: var(--ink); text-decoration: underline; text-decoration-color: var(--line); text-underline-offset: 3px; }
+  .fine a:hover, .lede a:hover { text-decoration-color: var(--ink); }
+  .split { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: 88px; align-items: start; }
+
+  .btn { display: inline-block; font-size: 16px; font-weight: 500; text-decoration: none; padding: 13px 22px; border-radius: 999px; border: 1px solid #fff; background: #fff; color: #000; cursor: pointer; transition: transform .2s; }
+  .btn:hover { transform: translateY(-1px); }
+  .text-btn { background: none; border: 0; padding: 0; color: var(--muted); font-size: 14px; font-weight: 500; cursor: pointer; text-decoration: none; }
+  .text-btn:hover { color: var(--ink); }
+  .text-btn[disabled] { opacity: .35; cursor: default; }
+
+  /* ---------- assessment ---------- */
+  .formula { margin-top: 44px; padding-top: 22px; border-top: 1px solid var(--line); max-width: 46ch; }
+  .formula strong { display: block; font-size: 20px; font-weight: 500; letter-spacing: -0.02em; color: var(--ink); margin-bottom: 8px; }
+  .quiz-head { display: flex; justify-content: space-between; gap: 16px; font-size: 13px; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; color: var(--muted); }
+  .quiz-head span:last-child { color: var(--ink); text-align: right; }
+  .bar { height: 1px; background: var(--line); margin-top: 16px; }
+  .bar i { display: block; height: 1px; width: 0; background: var(--accent); transition: width .35s cubic-bezier(.16,1,.3,1); }
+  .q { font-size: clamp(22px, 2.1vw, 30px); font-weight: 500; line-height: 1.16; letter-spacing: -0.03em; margin-top: 36px; min-height: 3.5em; }
+  .opts { list-style: none; margin-top: 20px; border-top: 1px solid var(--line); }
+  .opts button { width: 100%; display: grid; grid-template-columns: 34px 1fr; gap: 6px; align-items: baseline; text-align: left; background: none; border: 0; border-bottom: 1px solid var(--line); color: #c4c9d4; font-size: 16px; line-height: 1.4; padding: 16px 4px; cursor: pointer; transition: color .15s, background .15s, padding .2s; }
+  .opts button em { font-style: normal; font-size: 13px; font-weight: 600; color: var(--muted); font-variant-numeric: tabular-nums; }
+  .opts button:hover { color: #fff; background: var(--soft); padding-left: 12px; }
+  .opts button[aria-pressed="true"] { color: #fff; }
+  .opts button[aria-pressed="true"] em { color: var(--accent); }
+  .quiz-foot { display: flex; justify-content: space-between; align-items: center; margin-top: 22px; min-height: 24px; }
+
+  /* ---------- score ---------- */
+  #score[hidden] { display: none; }
+  .score-top { display: grid; grid-template-columns: auto 1fr; gap: 56px; align-items: end; margin-top: 28px; }
+  .big { font-size: clamp(96px, 13vw, 190px); font-weight: 500; line-height: .82; letter-spacing: -0.06em; font-variant-numeric: tabular-nums; }
+  .big small { font-size: .2em; font-weight: 500; letter-spacing: -0.02em; color: var(--muted); margin-left: 6px; }
+  .verdict h3 { font-size: clamp(26px, 2.6vw, 38px); font-weight: 500; letter-spacing: -0.035em; line-height: 1.05; }
+  .verdict h3 span { color: var(--accent); }
+  .verdict p { margin-top: 12px; max-width: 48ch; font-size: 17px; line-height: 1.5; color: var(--muted); }
+  .stats { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); border-top: 1px solid var(--line); margin-top: 64px; }
+  .stat { padding: 22px 20px 0 0; }
+  .stat dt { font-size: 13px; font-weight: 500; color: var(--muted); }
+  .stat dd { font-size: clamp(26px, 2.5vw, 36px); font-weight: 500; letter-spacing: -0.035em; margin-top: 8px; font-variant-numeric: tabular-nums; }
+  .stat dd small { font-size: 14px; font-weight: 500; letter-spacing: 0; color: var(--muted); margin-left: 4px; }
+  .stat p { font-size: 13px; line-height: 1.45; color: var(--muted); margin-top: 6px; max-width: 26ch; }
+  .detail { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: 88px; margin-top: 88px; align-items: start; }
+  .quad { width: 100%; max-width: 420px; height: auto; display: block; overflow: visible; }
+  .quad text { font-family: "Inter Tight", system-ui, sans-serif; fill: var(--muted); font-size: 11px; font-weight: 500; }
+  .quad .ql { font-size: 12px; font-weight: 600; fill: #c4c9d4; }
+  .quad .ql.on { fill: var(--accent); }
+  .group-h { font-size: 13px; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; color: var(--muted); display: flex; justify-content: space-between; padding-bottom: 12px; border-bottom: 1px solid var(--line); }
+  .group-h span { color: var(--ink); font-variant-numeric: tabular-nums; }
+  .subs { list-style: none; margin-bottom: 40px; }
+  .subs li { display: grid; grid-template-columns: minmax(0, 1fr) 120px 34px; gap: 16px; align-items: center; font-size: 15px; padding: 12px 0; border-bottom: 1px solid var(--line); }
+  .subs .track { height: 2px; background: var(--line); }
+  .subs .track i { display: block; height: 2px; background: var(--ink); }
+  .subs .v { text-align: right; font-variant-numeric: tabular-nums; color: var(--muted); }
+  .reads { margin-top: 4px; }
+  .reads p { font-size: 15px; line-height: 1.5; color: #c4c9d4; padding: 12px 0; border-bottom: 1px solid var(--line); }
+  .reads p b { font-weight: 500; color: var(--muted); display: inline-block; min-width: 9.5em; }
+  .next { margin-top: 72px; }
+  .next .row2 { display: flex; gap: 24px; margin-top: 20px; }
+
+  /* ---------- estimator ---------- */
+  .est { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: 88px; margin-top: 72px; align-items: start; }
+  .fields { margin-bottom: 44px; }
+  .field { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 16px; align-items: center; padding: 13px 0; border-bottom: 1px solid var(--line); }
+  .field label { font-size: 15px; line-height: 1.35; }
+  .field label small { display: block; font-size: 13px; color: var(--muted); margin-top: 2px; }
+  .inp { display: flex; align-items: baseline; gap: 6px; color: var(--muted); font-size: 14px; }
+  .inp input { width: 92px; background: var(--soft); border: 1px solid transparent; border-radius: 8px; color: var(--ink); font-size: 16px; font-weight: 500; text-align: right; padding: 8px 10px; font-variant-numeric: tabular-nums; -moz-appearance: textfield; appearance: textfield; transition: border-color .15s; }
+  .inp input:hover { border-color: var(--line); }
+  .inp input:focus { outline: none; border-color: var(--accent); }
+  .inp input::-webkit-outer-spin-button, .inp input::-webkit-inner-spin-button { -webkit-appearance: none; margin: 0; }
+  .inp span { min-width: 2.2em; }
+  .group-h .tag, .tag { font-size: 11px; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; color: var(--accent); }
+  .out-group { margin-bottom: 48px; }
+  .out { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .out .stat { padding: 20px 20px 4px 0; }
+  .out .stat dd { font-size: clamp(28px, 2.8vw, 40px); }
+  .note { border-top: 1px solid var(--line); padding-top: 18px; }
+  details.calc { margin-top: 18px; }
+  details.calc summary { cursor: pointer; font-size: 14px; font-weight: 500; color: var(--ink); list-style: none; }
+  details.calc summary::-webkit-details-marker { display: none; }
+  details.calc summary::after { content: "+"; margin-left: 8px; color: var(--muted); }
+  details.calc[open] summary::after { content: "-"; }
+  details.calc ul { list-style: none; margin-top: 12px; }
+  details.calc li { font-size: 14px; line-height: 1.5; color: var(--muted); padding: 8px 0; border-bottom: 1px solid var(--line); }
+  details.calc li b { color: #c4c9d4; font-weight: 500; }
+  @media (min-width: 901px) and (min-height: 820px) { .sticky { position: sticky; top: 100px; } }
+
+  /* ---------- approach + cta ---------- */
+  .steps { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 48px; margin-top: 72px; border-top: 1px solid var(--line); }
+  .step { padding-top: 26px; }
+  .step .n { font-size: clamp(36px, 3.6vw, 52px); font-weight: 500; letter-spacing: -0.045em; line-height: 1; }
+  .step h3 { font-size: 13px; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: var(--muted); margin-top: 18px; }
+  .step p { font-size: 17px; line-height: 1.45; margin-top: 10px; color: #c4c9d4; max-width: 28ch; }
+  .approach-foot { margin-top: 64px; display: flex; justify-content: space-between; align-items: center; gap: 32px; flex-wrap: wrap; }
+  .approach-foot p { max-width: 62ch; }
+  .cta .wrap { padding-top: 168px; padding-bottom: 168px; }
+  .cta h2 { font-size: clamp(42px, 5.4vw, 84px); max-width: 13ch; line-height: .98; letter-spacing: -0.045em; }
+  .cta .btn { margin-top: 40px; }
+  footer { border-top: 1px solid var(--line); }
+  footer .wrap { padding-top: 28px; padding-bottom: 36px; }
+
+  @media (max-width: 900px) {
+    html { scroll-padding-top: 68px; }
+    .wrap { padding: 84px 16px; }
+    .split, .detail, .est { grid-template-columns: minmax(0, 1fr); gap: 48px; }
+    .est { margin-top: 48px; }
+    .q { min-height: 0; margin-top: 28px; }
+    .score-top { grid-template-columns: minmax(0, 1fr); gap: 28px; }
+    .stats { grid-template-columns: repeat(2, minmax(0, 1fr)); margin-top: 44px; }
+    .stats .stat { padding-bottom: 20px; border-bottom: 1px solid var(--line); }
+    .detail { margin-top: 56px; }
+    .subs li { grid-template-columns: minmax(0, 1fr) 64px 30px; gap: 12px; }
+    .reads p b { display: block; }
+    .steps { grid-template-columns: minmax(0, 1fr); gap: 0; margin-top: 48px; border-top: 0; }
+    .step { padding: 26px 0; border-top: 1px solid var(--line); }
+    .cta .wrap { padding-top: 104px; padding-bottom: 104px; }
+    .inp input { width: 84px; }
+    .stage { max-width: 300px; }
+    .hero { padding-top: 76px; }
+    .right { margin-top: 28px; }
+  }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+</style>
+</head>
+<body id="top">
+
+<nav class="reveal" data-d="0">
+  <a class="brand" href="#top">
+    <svg viewBox="0 0 1000 770" aria-hidden="true"><g fill="#fff"><path d="M337.064 478.422C337.521 478.308 337.998 478.25 338.474 478.288C339.237 478.307 339.98 478.517 340.685 478.917L420.331 524.896C469.349 553.174 529.706 553.137 578.686 524.802L657.798 479.012C658.594 478.559 659.46 478.351 660.296 478.38C660.297 478.378 660.299 478.375 660.301 478.373C660.398 478.378 660.496 478.386 660.593 478.396C662.094 478.522 663.507 479.349 664.335 480.746C665.23 482.289 665.154 484.081 664.315 485.529C664.313 485.534 664.276 485.607 664.239 485.644C663.858 486.31 663.305 486.863 662.581 487.282L582.974 533.338C534.109 561.597 503.996 613.808 504.015 670.249V761.809C504.015 762.799 503.73 763.714 503.216 764.477C502.358 765.734 500.928 766.572 499.289 766.572C498.412 766.572 497.612 766.343 496.926 765.943C496.106 765.467 495.439 764.781 495.039 763.942C494.696 763.314 494.524 762.571 494.524 761.809L494.486 669.944C494.486 613.446 464.317 561.273 415.394 533.033L335.921 487.168C335.082 486.692 334.435 485.987 334.053 485.186C333.348 483.796 333.329 482.099 334.168 480.651C334.835 479.508 335.902 478.746 337.064 478.422Z"/><path d="M343.036 481.151C342.559 481.112 342.083 481.17 341.625 481.284C340.463 481.608 339.395 482.37 338.728 483.513C337.89 484.962 337.909 486.657 338.614 488.048C337.852 488.048 337.089 487.839 336.403 487.439C336.327 487.401 336.251 487.343 336.174 487.305C336.136 487.286 336.098 487.267 336.06 487.229C255.005 440.449 210.626 414.625 180.018 422.819C149.41 431.031 125.873 471.771 79.0088 552.908C79.0088 552.908 78.9326 553.041 78.9135 553.098C78.0178 554.623 76.4169 555.48 74.7779 555.48C73.9774 555.48 73.1579 555.27 72.3956 554.832C70.8709 553.956 70.0133 552.355 70.0133 550.716C70.0133 549.897 70.2229 549.078 70.6613 548.334C70.6803 548.277 70.7184 548.201 70.7566 548.163C70.8137 548.049 70.8518 547.972 70.909 547.877C117.659 466.912 141.12 426.21 132.925 395.646C124.711 365.006 83.9259 341.454 2.64206 294.54C1.11739 293.663 0.259766 292.063 0.259766 290.424C0.259766 289.605 0.469407 288.785 0.888691 288.023C2.22277 285.755 5.1387 284.974 7.40664 286.289C7.48288 286.327 7.55911 286.384 7.63534 286.422L7.74969 286.48C88.8048 333.279 129.532 356.755 160.121 348.542C190.729 340.348 214.285 299.609 261.13 218.472C261.13 218.472 261.207 218.339 261.245 218.281C262.56 216.014 265.476 215.233 267.744 216.547C269.268 217.424 270.126 219.025 270.126 220.663C270.126 221.483 269.916 222.302 269.497 223.045C269.459 223.102 269.421 223.16 269.383 223.217C269.325 223.331 269.287 223.407 269.23 223.484C222.48 304.468 199.019 345.169 207.214 375.734C215.428 406.374 259.903 432.274 341.168 479.188C342.006 479.664 342.635 480.35 343.036 481.151Z"/><path d="M731.76 216.459C734.028 215.145 736.943 215.926 738.258 218.213C738.296 218.27 738.335 218.327 738.373 218.384C785.218 299.539 808.774 340.26 839.382 348.473C869.989 356.666 910.755 333.152 991.943 286.296C991.944 286.277 991.982 286.277 992.02 286.258C992.039 286.239 992.078 286.22 992.097 286.201C994.365 284.887 997.28 285.668 998.614 287.954C999.034 288.697 999.243 289.517 999.243 290.336H999.224C999.224 291.975 998.366 293.576 996.842 294.452C996.804 294.471 996.784 294.49 996.746 294.509C996.727 294.528 996.708 294.528 996.689 294.547C915.52 341.403 874.754 364.955 866.559 395.558C858.364 426.141 881.825 466.844 928.575 547.809C928.632 547.885 928.67 547.98 928.708 548.056H928.728C928.766 548.113 928.803 548.17 928.822 548.228C929.261 548.99 929.471 549.809 929.471 550.609C929.471 552.248 928.613 553.849 927.088 554.744C926.326 555.163 925.506 555.373 924.706 555.373C923.067 555.373 921.466 554.516 920.57 552.991C920.532 552.934 920.513 552.876 920.475 552.819C873.629 471.683 850.092 430.944 819.466 422.75C788.858 414.537 744.684 440.038 663.495 486.895C663.476 486.914 663.457 486.914 663.438 486.933C663.4 486.952 663.381 486.971 663.343 486.971C662.523 487.447 661.608 487.657 660.731 487.6C660.733 487.598 660.734 487.596 660.735 487.595L660.443 487.574C658.989 487.428 657.634 486.589 656.848 485.231C656.409 484.469 656.199 483.65 656.199 482.85C656.218 481.956 656.446 481.101 656.92 480.34L657.077 480.101C657.461 479.555 657.961 479.086 658.578 478.72C658.616 478.701 658.654 478.7 658.673 478.682C658.673 478.663 658.711 478.663 658.73 478.644C739.919 431.787 784.075 406.266 792.289 375.664C800.484 345.081 777.022 304.379 730.272 223.414C730.215 223.319 730.177 223.243 730.12 223.167C730.12 223.167 730.044 223.034 730.006 222.977C729.568 222.214 729.377 221.395 729.377 220.595C729.377 218.937 730.235 217.336 731.76 216.459Z"/><path d="M696.243 195.315C696.243 197.944 694.108 200.078 691.478 200.078C597.635 200.078 550.523 200.078 528.091 222.506C505.659 244.934 505.659 292.019 505.659 385.865C505.659 388.495 503.525 390.629 500.895 390.629C498.265 390.629 496.13 388.495 496.13 385.865C496.13 292.019 496.13 244.934 473.718 222.506C451.286 200.078 404.174 200.078 310.311 200.078C307.681 200.078 305.547 197.944 305.547 195.315C305.547 192.685 307.681 190.551 310.311 190.551C404.174 190.551 451.286 190.551 473.718 168.123C496.13 145.695 496.13 98.61 496.13 4.76377C496.13 2.13417 498.265 0 500.895 0C503.525 0 505.659 2.13417 505.659 4.76377C505.659 98.61 505.659 145.695 528.091 168.123C550.523 190.551 597.635 190.551 691.478 190.551C694.108 190.551 696.243 192.685 696.243 195.315Z"/></g></svg>
+    Ciridae
+  </a>
+  <div class="links">
+    <a href="#assess">Assessment</a><a href="#impact">Impact</a><a href="#approach">Approach</a>
+    <a href="https://ciridae.com/contact" target="_blank" rel="noopener" class="solid">Talk to Ciridae</a>
+  </div>
+</nav>
+
+<main class="hero">
+  <div id="fx" class="fx-bg"></div>
+  <section class="left">
+    <h1 class="reveal" data-d="1">Find your AI<br>transformation<br>score.</h1>
+    <p class="sub reveal" data-d="2">Nine questions on the framework Ciridae uses to score private equity portfolio companies. Then see what closing the gap could be worth.</p>
+    <div class="ctas reveal" data-d="3">
+      <a href="#assess" class="solid">Start the assessment</a>
+      <a href="#impact">Estimate the impact</a>
+    </div>
+  </section>
+
+  <section class="stage" id="stage">
+    <canvas id="three"></canvas>
+    <div class="box">
+      <svg class="mark" id="mark" viewBox="0 0 1000 770" role="img" aria-label="Ciridae logo"><path class="piece" data-id="center" d="M337.064 478.422C337.521 478.308 337.998 478.25 338.474 478.288C339.237 478.307 339.98 478.517 340.685 478.917L420.331 524.896C469.349 553.174 529.706 553.137 578.686 524.802L657.798 479.012C658.594 478.559 659.46 478.351 660.296 478.38C660.297 478.378 660.299 478.375 660.301 478.373C660.398 478.378 660.496 478.386 660.593 478.396C662.094 478.522 663.507 479.349 664.335 480.746C665.23 482.289 665.154 484.081 664.315 485.529C664.313 485.534 664.276 485.607 664.239 485.644C663.858 486.31 663.305 486.863 662.581 487.282L582.974 533.338C534.109 561.597 503.996 613.808 504.015 670.249V761.809C504.015 762.799 503.73 763.714 503.216 764.477C502.358 765.734 500.928 766.572 499.289 766.572C498.412 766.572 497.612 766.343 496.926 765.943C496.106 765.467 495.439 764.781 495.039 763.942C494.696 763.314 494.524 762.571 494.524 761.809L494.486 669.944C494.486 613.446 464.317 561.273 415.394 533.033L335.921 487.168C335.082 486.692 334.435 485.987 334.053 485.186C333.348 483.796 333.329 482.099 334.168 480.651C334.835 479.508 335.902 478.746 337.064 478.422Z"/><path class="piece" data-id="top-left" d="M343.036 481.151C342.559 481.112 342.083 481.17 341.625 481.284C340.463 481.608 339.395 482.37 338.728 483.513C337.89 484.962 337.909 486.657 338.614 488.048C337.852 488.048 337.089 487.839 336.403 487.439C336.327 487.401 336.251 487.343 336.174 487.305C336.136 487.286 336.098 487.267 336.06 487.229C255.005 440.449 210.626 414.625 180.018 422.819C149.41 431.031 125.873 471.771 79.0088 552.908C79.0088 552.908 78.9326 553.041 78.9135 553.098C78.0178 554.623 76.4169 555.48 74.7779 555.48C73.9774 555.48 73.1579 555.27 72.3956 554.832C70.8709 553.956 70.0133 552.355 70.0133 550.716C70.0133 549.897 70.2229 549.078 70.6613 548.334C70.6803 548.277 70.7184 548.201 70.7566 548.163C70.8137 548.049 70.8518 547.972 70.909 547.877C117.659 466.912 141.12 426.21 132.925 395.646C124.711 365.006 83.9259 341.454 2.64206 294.54C1.11739 293.663 0.259766 292.063 0.259766 290.424C0.259766 289.605 0.469407 288.785 0.888691 288.023C2.22277 285.755 5.1387 284.974 7.40664 286.289C7.48288 286.327 7.55911 286.384 7.63534 286.422L7.74969 286.48C88.8048 333.279 129.532 356.755 160.121 348.542C190.729 340.348 214.285 299.609 261.13 218.472C261.13 218.472 261.207 218.339 261.245 218.281C262.56 216.014 265.476 215.233 267.744 216.547C269.268 217.424 270.126 219.025 270.126 220.663C270.126 221.483 269.916 222.302 269.497 223.045C269.459 223.102 269.421 223.16 269.383 223.217C269.325 223.331 269.287 223.407 269.23 223.484C222.48 304.468 199.019 345.169 207.214 375.734C215.428 406.374 259.903 432.274 341.168 479.188C342.006 479.664 342.635 480.35 343.036 481.151Z"/><path class="piece" data-id="top-right" d="M731.76 216.459C734.028 215.145 736.943 215.926 738.258 218.213C738.296 218.27 738.335 218.327 738.373 218.384C785.218 299.539 808.774 340.26 839.382 348.473C869.989 356.666 910.755 333.152 991.943 286.296C991.944 286.277 991.982 286.277 992.02 286.258C992.039 286.239 992.078 286.22 992.097 286.201C994.365 284.887 997.28 285.668 998.614 287.954C999.034 288.697 999.243 289.517 999.243 290.336H999.224C999.224 291.975 998.366 293.576 996.842 294.452C996.804 294.471 996.784 294.49 996.746 294.509C996.727 294.528 996.708 294.528 996.689 294.547C915.52 341.403 874.754 364.955 866.559 395.558C858.364 426.141 881.825 466.844 928.575 547.809C928.632 547.885 928.67 547.98 928.708 548.056H928.728C928.766 548.113 928.803 548.17 928.822 548.228C929.261 548.99 929.471 549.809 929.471 550.609C929.471 552.248 928.613 553.849 927.088 554.744C926.326 555.163 925.506 555.373 924.706 555.373C923.067 555.373 921.466 554.516 920.57 552.991C920.532 552.934 920.513 552.876 920.475 552.819C873.629 471.683 850.092 430.944 819.466 422.75C788.858 414.537 744.684 440.038 663.495 486.895C663.476 486.914 663.457 486.914 663.438 486.933C663.4 486.952 663.381 486.971 663.343 486.971C662.523 487.447 661.608 487.657 660.731 487.6C660.733 487.598 660.734 487.596 660.735 487.595L660.443 487.574C658.989 487.428 657.634 486.589 656.848 485.231C656.409 484.469 656.199 483.65 656.199 482.85C656.218 481.956 656.446 481.101 656.92 480.34L657.077 480.101C657.461 479.555 657.961 479.086 658.578 478.72C658.616 478.701 658.654 478.7 658.673 478.682C658.673 478.663 658.711 478.663 658.73 478.644C739.919 431.787 784.075 406.266 792.289 375.664C800.484 345.081 777.022 304.379 730.272 223.414C730.215 223.319 730.177 223.243 730.12 223.167C730.12 223.167 730.044 223.034 730.006 222.977C729.568 222.214 729.377 221.395 729.377 220.595C729.377 218.937 730.235 217.336 731.76 216.459Z"/><path class="piece" data-id="top" d="M696.243 195.315C696.243 197.944 694.108 200.078 691.478 200.078C597.635 200.078 550.523 200.078 528.091 222.506C505.659 244.934 505.659 292.019 505.659 385.865C505.659 388.495 503.525 390.629 500.895 390.629C498.265 390.629 496.13 388.495 496.13 385.865C496.13 292.019 496.13 244.934 473.718 222.506C451.286 200.078 404.174 200.078 310.311 200.078C307.681 200.078 305.547 197.944 305.547 195.315C305.547 192.685 307.681 190.551 310.311 190.551C404.174 190.551 451.286 190.551 473.718 168.123C496.13 145.695 496.13 98.61 496.13 4.76377C496.13 2.13417 498.265 0 500.895 0C503.525 0 505.659 2.13417 505.659 4.76377C505.659 98.61 505.659 145.695 528.091 168.123C550.523 190.551 597.635 190.551 691.478 190.551C694.108 190.551 696.243 192.685 696.243 195.315Z"/></svg>
+    </div>
+  </section>
+
+  <section class="right">
+    <p class="reveal" data-d="3">Field services</p>
+    <p class="reveal" data-d="4">Industrial distribution</p>
+    <p class="reveal" data-d="5">Construction</p>
+  </section>
+</main>
+
+<button id="replay" hidden></button>
+
+<section class="sec" id="assess">
+  <div class="wrap split">
+    <div>
+      <p class="eyebrow"><b>01</b>Assessment</p>
+      <h2>Nine questions. Two forces. One score.</h2>
+      <p class="lede">The Ciridae AI Score rates a business on durability, whether its position survives what AI does to its industry, and opportunity, how much unrealized AI upside is still inside it. The <a href="https://ai-transformation.fyi/methodology" target="_blank" rel="noopener">AI Transformation Index</a> applies it to more than 5,600 private equity portfolio companies. Here you apply it to your own.</p>
+      <div class="formula fine">
+        <strong>AI Score = &radic;(Durability &times; Opportunity)</strong>
+        A geometric mean, so a business has to be strong on both to score well. Each question below is one of the nine published sub-components, and each answer is one of the published scoring anchors.
+      </div>
+    </div>
+    <div id="quiz" aria-live="polite">
+      <div class="quiz-head"><span id="qCount">Question 1 of 9</span><span id="qDim"></span></div>
+      <div class="bar"><i id="qBar"></i></div>
+      <p class="q" id="qText"></p>
+      <ol class="opts" id="qOpts"></ol>
+      <div class="quiz-foot">
+        <button class="text-btn" id="qBack" type="button" disabled>Back</button>
+        <span class="fine">Nothing you enter leaves this page.</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="score" hidden>
+  <div class="wrap">
+    <p class="eyebrow"><b>02</b>Your score</p>
+    <div class="score-top">
+      <div class="big"><span id="sScore">0</span><small>/ 100</small></div>
+      <div class="verdict">
+        <h3>You score as a <span id="sQuad"></span>.</h3>
+        <p id="sQuadText"></p>
+      </div>
+    </div>
+    <dl class="stats">
+      <div class="stat"><dt>Durability</dt><dd id="sD"></dd><p>Index median 66</p></div>
+      <div class="stat"><dt>Opportunity</dt><dd id="sO"></dd><p>Index median 52.5</p></div>
+      <div class="stat"><dt>Margin of safety</dt><dd id="sM"></dd><p>Durability minus opportunity</p></div>
+      <div class="stat"><dt>Against the index</dt><dd id="sP"></dd><p id="sPText"></p></div>
+    </dl>
+    <div class="detail">
+      <div>
+        <svg class="quad" id="quad" viewBox="0 0 340 330" role="img" aria-label="Your position on the durability and opportunity quadrant chart"></svg>
+        <p class="fine" style="margin-top:20px;max-width:44ch">Quadrants split at the index medians, calculated from the 5,947 companies listed on ai-transformation.fyi on December 2, 2026. Index scores are set by Ciridae analysts. Yours is self-assessed, so read the comparison as directional.</p>
+      </div>
+      <div>
+        <p class="group-h">Durability <span id="sD2"></span></p>
+        <ul class="subs" id="subsD"></ul>
+        <p class="group-h">Opportunity <span id="sO2"></span></p>
+        <ul class="subs" id="subsO"></ul>
+        <div class="reads" id="reads"></div>
+      </div>
+    </div>
+    <div class="next">
+      <a class="btn" href="https://ciridae.com/contact" target="_blank" rel="noopener">Talk to Ciridae about this score</a>
+      <div class="row2">
+        <button class="text-btn" id="copyBtn" type="button">Copy my results</button>
+        <button class="text-btn" id="retake" type="button">Retake</button>
+        <a class="text-btn" href="#impact">Estimate the impact</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="impact">
+  <div class="wrap">
+    <p class="eyebrow"><b>03</b>Financial impact</p>
+    <h2>What the opportunity is worth to you.</h2>
+    <p class="lede">Enter your own numbers. Every output is arithmetic on your inputs and the assumptions listed with them. It is an illustrative estimate, not a forecast.</p>
+    <div class="est">
+      <form id="estForm" onsubmit="return false" novalidate>
+        <p class="group-h">Your business <span class="tag">Example values</span></p>
+        <div class="fields">
+          <div class="field"><label for="iRev">Annual revenue</label><div class="inp">$<input id="iRev" type="number" inputmode="decimal" min="0" step="1" value="150"><span>M</span></div></div>
+          <div class="field"><label for="iMargin">EBITDA margin</label><div class="inp"><input id="iMargin" type="number" inputmode="decimal" min="0" max="100" step="0.5" value="12"><span>%</span></div></div>
+          <div class="field"><label for="iHead">Headcount</label><div class="inp"><input id="iHead" type="number" inputmode="numeric" min="0" step="1" value="600"><span></span></div></div>
+          <div class="field"><label for="iCost">Loaded cost per employee</label><div class="inp">$<input id="iCost" type="number" inputmode="decimal" min="0" step="1" value="85"><span>K</span></div></div>
+        </div>
+        <p class="group-h">Assumptions <span class="tag">Illustrative, editable</span></p>
+        <div class="fields">
+          <div class="field"><label for="aApp">Share of work AI can touch<small id="aAppHint">Index anchor for mixed physical and cognitive work: 25 to 50%</small></label><div class="inp"><input id="aApp" type="number" inputmode="decimal" min="0" max="100" step="1" value="30"><span>%</span></div></div>
+          <div class="field"><label for="aImp">Improvement on that work<small id="aImpHint">Time or cost saved on the tasks AI touches</small></label><div class="inp"><input id="aImp" type="number" inputmode="decimal" min="0" max="100" step="1" value="30"><span>%</span></div></div>
+          <div class="field"><label for="aReal">Realized in year one<small>Share of that saving you actually capture</small></label><div class="inp"><input id="aReal" type="number" inputmode="decimal" min="0" max="100" step="1" value="25"><span>%</span></div></div>
+          <div class="field"><label for="aGrow">Added organic growth<small>Points of revenue growth from freed capacity</small></label><div class="inp"><input id="aGrow" type="number" inputmode="decimal" min="0" max="100" step="0.5" value="3"><span>pts</span></div></div>
+          <div class="field"><label for="aCm">Margin on added revenue<small>Contribution margin on that growth</small></label><div class="inp"><input id="aCm" type="number" inputmode="decimal" min="0" max="100" step="1" value="30"><span>%</span></div></div>
+          <div class="field"><label for="aDso">Receivable days removed<small>From faster, cleaner invoicing</small></label><div class="inp"><input id="aDso" type="number" inputmode="decimal" min="0" max="365" step="1" value="5"><span>days</span></div></div>
+          <div class="field"><label for="aMult">Valuation multiple<small>Enterprise value to EBITDA</small></label><div class="inp"><input id="aMult" type="number" inputmode="decimal" min="0" step="0.5" value="10"><span>x</span></div></div>
+        </div>
+      </form>
+      <div class="sticky" aria-live="polite">
+        <div class="out-group">
+          <p class="group-h">P&amp;L, year one <span class="tag">Estimate</span></p>
+          <dl class="out">
+            <div class="stat"><dt>EBITDA uplift</dt><dd id="oEbitda"></dd><p id="oEbitdaPct"></p></div>
+            <div class="stat"><dt>EBITDA margin</dt><dd id="oMargin"></dd><p id="oMarginFrom"></p></div>
+            <div class="stat"><dt>Added revenue</dt><dd id="oRev"></dd></div>
+            <div class="stat"><dt>Labor capacity freed</dt><dd id="oCap"></dd></div>
+          </dl>
+        </div>
+        <div class="out-group">
+          <p class="group-h">Balance sheet and value <span class="tag">Estimate</span></p>
+          <dl class="out">
+            <div class="stat"><dt>Cash released from receivables</dt><dd id="oCash"></dd></div>
+            <div class="stat"><dt>Implied enterprise value</dt><dd id="oEv"></dd></div>
+          </dl>
+        </div>
+        <div class="out-group">
+          <p class="group-h">Operations <span class="tag">Estimate</span></p>
+          <dl class="out">
+            <div class="stat"><dt>Capacity freed</dt><dd id="oFte"></dd><p id="oFtePct"></p></div>
+            <div class="stat"><dt>Revenue per employee</dt><dd id="oRpe"></dd><p id="oRpeFrom"></p></div>
+          </dl>
+        </div>
+        <div class="note">
+          <p class="fine" id="claim">For reference, Ciridae reports that the businesses it works with move organic growth from mid-single digits to 15%+ and add 20%+ incremental EBITDA in year one. Those figures are self-reported by Ciridae and are not used in this estimate.</p>
+          <details class="calc">
+            <summary>How this is calculated</summary>
+            <ul>
+              <li><b>Labor capacity freed</b> = headcount &times; loaded cost &times; share of work AI can touch &times; improvement &times; realized in year one</li>
+              <li><b>Added revenue</b> = revenue &times; added organic growth</li>
+              <li><b>EBITDA uplift</b> = labor capacity freed + added revenue &times; margin on added revenue</li>
+              <li><b>EBITDA margin</b> = (current EBITDA + uplift) &divide; (revenue + added revenue)</li>
+              <li><b>Cash released</b> = revenue &divide; 365 &times; receivable days removed. One-time, and based on current revenue.</li>
+              <li><b>Implied enterprise value</b> = EBITDA uplift &times; valuation multiple</li>
+              <li><b>Capacity freed</b> = headcount &times; share of work AI can touch &times; improvement &times; realized in year one, in full-time equivalents. It is capacity to redeploy or absorb growth, not a headcount plan.</li>
+              <li><b>Revenue per employee</b> = (revenue + added revenue) &divide; headcount, with headcount held flat</li>
+              <li>Excluded: the cost of building and running the systems, one-time change costs, pricing effects and taxes. Defaults are round example values, not benchmarks.</li>
+            </ul>
+          </details>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="approach">
+  <div class="wrap">
+    <p class="eyebrow"><b>04</b>Closing the gap</p>
+    <h2>A score is a diagnosis. The operating system is the fix.</h2>
+    <p class="lede">Ciridae builds operating systems for field service, distribution and construction businesses: your knowledge, data and operations turned into software, with AI running the work and your team in control. It starts with one workflow.</p>
+    <div class="steps">
+      <div class="step"><p class="n">3 days</p><h3>The bootcamp</h3><p>A prototype on your data, built on site with your team and tested on the work you actually do.</p></div>
+      <div class="step"><p class="n">3 weeks</p><h3>The first workflow</h3><p>A working workflow, connected to your systems and in daily use by your team.</p></div>
+      <div class="step"><p class="n">3 months</p><h3>The business</h3><p>Your full operating system, connected across the business and built around how you work.</p></div>
+    </div>
+    <div class="approach-foot">
+      <p class="fine">Timeline as described by Ciridae on <a href="https://www.ciridae.com/" target="_blank" rel="noopener">ciridae.com</a>. Each new workflow builds on the data, integrations and rules already in place, from estimate to schedule to field record to invoice.</p>
+      <a class="text-btn" href="https://ciridae.com/contact" target="_blank" rel="noopener" style="color:var(--ink)">Discuss a bootcamp</a>
+    </div>
+  </div>
+</section>
+
+<section class="sec cta" id="contact">
+  <div class="wrap">
+    <p class="eyebrow"><b>05</b>Next step</p>
+    <h2>Bring your score. Start with one workflow.</h2>
+    <p class="lede">Tell Ciridae where work gets stuck. The first conversation is about your business, not a demo.</p>
+    <a class="btn" href="https://ciridae.com/contact" target="_blank" rel="noopener">Talk to Ciridae</a>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <p class="fine">Concept page, not an official Ciridae property. Scoring framework and index figures from <a href="https://ai-transformation.fyi/methodology" target="_blank" rel="noopener">ai-transformation.fyi</a>. This page stores nothing and sends nothing.</p>
+  </div>
+</footer>
+
+<!-- HERO SCRIPT START -->
+<script type="module">
+// LightPillar from React Bits (reactbits.dev), run here without a build step.
+
+
+import React, { useEffect, useRef, useState } from 'https://esm.sh/react@18.3.1';
+
+
+
+const VERTEX = `#version 300 es
+in vec2 aPosition;
+void main() {
+  gl_Position = vec4(aPosition, 0.0, 1.0);
+}`;
+
+const MARCH = `#version 300 es
+precision highp float;
+uniform float uTime;
+uniform vec2 uResolution;
+uniform vec2 uTarget;
+uniform vec2 uRot;
+uniform vec2 uPillarRot;
+uniform vec2 uWave;
+uniform float uShift;
+uniform float uPillarWidth;
+uniform float uPillarHeight;
+uniform int uDetail;
+uniform vec3 uTopColor;
+uniform vec3 uBottomColor;
+uniform float uGlowAmount;
+uniform float uWidthNorm;
+out vec4 outColor;
+
+void main() {
+  vec2 vUv = gl_FragCoord.xy / uTarget;
+  vec2 uv = (vUv * 2.0 - 1.0) * vec2(uResolution.x / uResolution.y, 1.0);
+  uv.x -= uShift;
+  uv = vec2(uPillarRot.x * uv.x - uPillarRot.y * uv.y, uPillarRot.y * uv.x + uPillarRot.x * uv.y);
+
+  vec3 ro = vec3(0.0, 0.0, -10.0);
+  vec3 rd = normalize(vec3(uv, 1.0));
+  vec3 origin = vec3(uRot.x * ro.x - uRot.y * ro.z, ro.y, uRot.y * ro.x + uRot.x * ro.z);
+  vec3 dir = vec3(uRot.x * rd.x - uRot.y * rd.z, rd.y, uRot.y * rd.x + uRot.x * rd.z);
+
+  float glow = 0.0;
+  float lift = 0.0;
+  float t = 0.1;
+  for (int i = 0; i < 80; i++) {
+    vec3 p = origin + dir * t;
+    vec3 q = p;
+    q.y = p.y * uPillarHeight + uTime;
+
+    float freq = 1.0;
+    float amp = 1.0;
+    for (int j = 0; j < 6; j++) {
+      if (j >= uDetail) break;
+      q.xz = vec2(uWave.y * q.x - uWave.x * q.z, uWave.x * q.x + uWave.y * q.z);
+      q += cos(q.zxy * freq - uTime * float(j) * 2.0) * amp;
+      freq *= 2.0;
+      amp *= 0.5;
+    }
+
+    float d = length(cos(q.xz)) - 0.2;
+    float bound = length(p.xz) - uPillarWidth;
+    float h = max(4.0 - abs(d - bound), 0.0);
+    d = max(d, bound) + h * h * 0.015625;
+    d = abs(d) * 0.15 + 0.01;
+
+    float weight = 1.0 / d;
+    glow += weight;
+    lift += clamp((15.0 - p.y) / 30.0, 0.0, 1.0) * weight;
+
+    t += d;
+    if (t > 50.0) break;
+  }
+
+  vec3 col = tanh((uBottomColor * glow + (uTopColor - uBottomColor) * lift) * uGlowAmount / uWidthNorm);
+  float peak = max(col.r, max(col.g, col.b));
+  outColor = vec4(col, smoothstep(0.62, 1.0, peak));
+}`;
+
+const COMPOSITE = `#version 300 es
+precision highp float;
+uniform sampler2D uField;
+uniform vec2 uFieldSize;
+uniform vec2 uView;
+uniform vec2 uAspect;
+uniform vec2 uPillarRot;
+uniform float uShift;
+uniform float uIntensity;
+uniform float uNoiseIntensity;
+uniform float uLightMode;
+uniform float uNeutral;
+uniform float uBloom;
+uniform float uFade;
+uniform float uReveal;
+uniform float uFlare;
+uniform vec4 uPulses[3];
+out vec4 outColor;
+
+vec3 tap(vec2 uv) {
+  return textureLod(uField, uv, 0.0).rgb;
+}
+
+vec3 bicubic(vec2 uv) {
+  vec2 position = uv * uFieldSize;
+  vec2 center = floor(position - 0.5) + 0.5;
+  vec2 f = position - center;
+  vec2 w0 = f * (-0.5 + f * (1.0 - 0.5 * f));
+  vec2 w1 = 1.0 + f * f * (-2.5 + 1.5 * f);
+  vec2 w2 = f * (0.5 + f * (2.0 - 1.5 * f));
+  vec2 w3 = f * f * (-0.5 + 0.5 * f);
+  vec2 w12 = w1 + w2;
+  vec2 t0 = (center - 1.0) / uFieldSize;
+  vec2 t3 = (center + 2.0) / uFieldSize;
+  vec2 t12 = (center + w2 / w12) / uFieldSize;
+  vec3 result = vec3(0.0);
+  result += tap(vec2(t0.x, t0.y)) * w0.x * w0.y;
+  result += tap(vec2(t12.x, t0.y)) * w12.x * w0.y;
+  result += tap(vec2(t3.x, t0.y)) * w3.x * w0.y;
+  result += tap(vec2(t0.x, t12.y)) * w0.x * w12.y;
+  result += tap(vec2(t12.x, t12.y)) * w12.x * w12.y;
+  result += tap(vec2(t3.x, t12.y)) * w3.x * w12.y;
+  result += tap(vec2(t0.x, t3.y)) * w0.x * w3.y;
+  result += tap(vec2(t12.x, t3.y)) * w12.x * w3.y;
+  result += tap(vec2(t3.x, t3.y)) * w3.x * w3.y;
+  return max(result, 0.0);
+}
+
+float smootherstep01(float t) {
+  t = clamp(t, 0.0, 1.0);
+  return t * t * t * (t * (t * 6.0 - 15.0) + 10.0);
+}
+
+void main() {
+  vec2 uv = gl_FragCoord.xy / uView;
+  vec3 col = bicubic(uv);
+
+  if (uBloom > 0.0) {
+    vec4 l3 = textureLod(uField, uv, 3.0);
+    vec4 l4 = textureLod(uField, uv, 4.0);
+    vec4 l5 = textureLod(uField, uv, 5.0);
+    vec4 l6 = textureLod(uField, uv, 6.0);
+    float halo = l3.a * 0.3 + l4.a * 0.3 + l5.a * 0.25 + l6.a * 0.15;
+    vec3 tint = l4.rgb + l5.rgb;
+    tint /= max(max(tint.r, max(tint.g, tint.b)), 0.001);
+    vec3 glow = clamp(tint * halo * uBloom * 1.1, 0.0, 1.0);
+    col = 1.0 - (1.0 - clamp(col, 0.0, 1.0)) * (1.0 - glow);
+  }
+
+  vec2 p = (uv * 2.0 - 1.0) * uAspect;
+  p.x -= uShift;
+  float axis = uPillarRot.y * p.x + uPillarRot.x * p.y;
+
+  float boost = 0.0;
+  for (int i = 0; i < 3; i++) {
+    vec4 pulse = uPulses[i];
+    if (pulse.y <= 0.0) continue;
+    float offset = (axis - pulse.x) / 0.24;
+    boost += exp(-offset * offset) * pulse.y;
+  }
+  float head = (axis - uReveal + 0.35) / 0.3;
+  boost += exp(-head * head) * uFlare;
+  float lum = max(col.r, max(col.g, col.b));
+  col += mix(col, vec3(lum), 0.45) * boost * 1.8;
+
+  col -= fract(sin(dot(gl_FragCoord.xy, vec2(12.9898, 78.233))) * 43758.5453) / 15.0 * uNoiseIntensity;
+  vec3 result = clamp(col * uIntensity, 0.0, 1.0);
+
+  float mask = smoothstep(uReveal, uReveal - 0.9, axis);
+  float edge = uFade * 0.5;
+  if (edge > 0.0) {
+    mask *= smootherstep01(uv.x / edge) * smootherstep01((1.0 - uv.x) / edge);
+    mask *= smootherstep01(uv.y / edge) * smootherstep01((1.0 - uv.y) / edge);
+  }
+
+  if (uLightMode > 0.5) {
+    float energy = max(result.r, max(result.g, result.b));
+    vec3 hue = result / max(energy, 0.001);
+    float coverage = smoothstep(0.025, 0.95, energy);
+    hue = pow(clamp(hue, 0.0, 1.0), vec3(1.25));
+    vec3 tinted = mix(vec3(1.0), hue, coverage * 0.94 * mask);
+    vec3 ink = vec3(1.0) - pow(result, vec3(1.6)) * 0.85 * mask;
+    result = mix(tinted, ink, uNeutral);
+  } else {
+    result *= mask;
+  }
+  outColor = vec4(result, 1.0);
+}`;
+
+const QUALITY = { low: 0.35, medium: 0.5, high: 0.6 };
+const INTRO_SECONDS = 2.1;
+const PULSE_LIFE = 1.4;
+const MIN_SCALE = 0.25;
+
+const clamp = (value, min, max) => Math.min(max, Math.max(min, value));
+const easeOut = t => 1 - Math.pow(1 - t, 3);
+const ease = t => t * t * t * (t * (t * 6 - 15) + 10);
+
+const compile = (gl, type, source) => {
+  const shader = gl.createShader(type);
+  if (!shader) return null;
+  gl.shaderSource(shader, source);
+  gl.compileShader(shader);
+  if (gl.getShaderParameter(shader, gl.COMPILE_STATUS)) return shader;
+  gl.deleteShader(shader);
+  return null;
+};
+
+const link = (gl, fragmentSource) => {
+  const vertex = compile(gl, gl.VERTEX_SHADER, VERTEX);
+  const fragment = compile(gl, gl.FRAGMENT_SHADER, fragmentSource);
+  const program = gl.createProgram();
+  if (!vertex || !fragment || !program) return null;
+  gl.attachShader(program, vertex);
+  gl.attachShader(program, fragment);
+  gl.bindAttribLocation(program, 0, 'aPosition');
+  gl.linkProgram(program);
+  gl.deleteShader(vertex);
+  gl.deleteShader(fragment);
+  if (!gl.getProgramParameter(program, gl.LINK_STATUS)) {
+    gl.deleteProgram(program);
+    return null;
+  }
+  const uniforms = {};
+  const count = gl.getProgramParameter(program, gl.ACTIVE_UNIFORMS);
+  for (let i = 0; i < count; i++) {
+    const info = gl.getActiveUniform(program, i);
+    if (info) uniforms[info.name.replace(/\[0\]$/, '')] = gl.getUniformLocation(program, info.name);
+  }
+  return { program, uniforms };
+};
+
+const LightPillar = ({
+  topColor = '#5227FF',
+  bottomColor = '#FF9FFC',
+  intensity = 1.0,
+  rotationSpeed = 0.3,
+  flow = 1,
+  interactive = true,
+  clickPulse = true,
+  glowAmount = 0.002,
+  bloom = 0.5,
+  pillarWidth = 3.0,
+  pillarHeight = 0.4,
+  pillarRotation = 25,
+  twist = 0.4,
+  detail = 4,
+  noiseIntensity = 0.5,
+  fade = 0,
+  intro = true,
+  mixBlendMode = 'screen',
+  quality = 'high',
+  resolution,
+  lightMode = false,
+  paused = false,
+  className = '',
+  style
+}) => {
+  const containerRef = useRef(null);
+  const canvasRef = useRef(null);
+  const wakeRef = useRef(null);
+  const settingsRef = useRef(null);
+  const [generation, setGeneration] = useState(0);
+  settingsRef.current = {
+    topColor: String(topColor),
+    bottomColor: String(bottomColor),
+    intensity: Math.max(0, intensity),
+    rotationSpeed,
+    flow,
+    interactive,
+    clickPulse,
+    glowAmount: Math.max(0, glowAmount),
+    bloom: Math.max(0, bloom),
+    pillarWidth: Math.max(0.05, pillarWidth),
+    pillarHeight,
+    pillarRotation,
+    twist,
+    detail: Math.round(clamp(detail, 1, 6)),
+    noiseIntensity: Math.max(0, noiseIntensity),
+    fade: clamp(fade, 0, 1),
+    intro,
+    scale: clamp(resolution ?? QUALITY[quality] ?? QUALITY.high, MIN_SCALE, 2),
+    lightMode,
+    paused
+  };
+
+  useEffect(() => {
+    const container = containerRef.current;
+    const canvas = canvasRef.current;
+    const gl = canvas?.getContext('webgl2', {
+      preserveDrawingBuffer: true,   // lets the 3D logo read the pillar as a texture (for glass)
+      alpha: true,
+      premultipliedAlpha: true,
+      antialias: false,
+      depth: false,
+      stencil: false,
+      powerPreference: 'high-performance'
+    });
+    if (!container || !canvas || !gl) return undefined;
+
+    const floatTargets = !!gl.getExtension('EXT_color_buffer_float');
+    const marchProgram = link(gl, MARCH);
+    const compositeProgram = link(gl, COMPOSITE);
+    if (!marchProgram || !compositeProgram) return undefined;
+
+    const onContextLost = event => {
+      event.preventDefault();
+    };
+    const onContextRestored = () => setGeneration(value => value + 1);
+    canvas.addEventListener('webglcontextlost', onContextLost);
+    canvas.addEventListener('webglcontextrestored', onContextRestored);
+
+    const buffer = gl.createBuffer();
+    const vao = gl.createVertexArray();
+    gl.bindVertexArray(vao);
+    gl.bindBuffer(gl.ARRAY_BUFFER, buffer);
+    gl.bufferData(gl.ARRAY_BUFFER, new Float32Array([-1, -1, 3, -1, -1, 3]), gl.STATIC_DRAW);
+    gl.enableVertexAttribArray(0);
+    gl.vertexAttribPointer(0, 2, gl.FLOAT, false, 0, 0);
+
+    let texture = null;
+    const framebuffer = gl.createFramebuffer();
+    const target = { width: 0, height: 0 };
+    const sizeTarget = (width, height) => {
+      if (target.width === width && target.height === height) return;
+      target.width = width;
+      target.height = height;
+      if (texture) gl.deleteTexture(texture);
+      texture = gl.createTexture();
+      gl.bindTexture(gl.TEXTURE_2D, texture);
+      const levels = Math.floor(Math.log2(Math.max(width, height))) + 1;
+      gl.texStorage2D(gl.TEXTURE_2D, levels, floatTargets ? gl.RGBA16F : gl.RGBA8, width, height);
+      gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MIN_FILTER, gl.LINEAR_MIPMAP_LINEAR);
+      gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MAG_FILTER, gl.LINEAR);
+      gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_S, gl.CLAMP_TO_EDGE);
+      gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_T, gl.CLAMP_TO_EDGE);
+      gl.bindFramebuffer(gl.FRAMEBUFFER, framebuffer);
+      gl.framebufferTexture2D(gl.FRAMEBUFFER, gl.COLOR_ATTACHMENT0, gl.TEXTURE_2D, texture, 0);
+    };
+
+    const probe = document.createElement('canvas').getContext('2d', { willReadFrequently: true });
+    const colorCache = new Map();
+    const toRgb = value => {
+      if (colorCache.has(value)) return colorCache.get(value);
+      let rgb = [1, 1, 1];
+      if (probe) {
+        probe.clearRect(0, 0, 1, 1);
+        probe.fillStyle = '#ffffff';
+        probe.fillStyle = value;
+        probe.fillRect(0, 0, 1, 1);
+        const [r, g, b] = probe.getImageData(0, 0, 1, 1).data;
+        rgb = [r / 255, g / 255, b / 255];
+      }
+      colorCache.set(value, rgb);
+      return rgb;
+    };
+
+    const reduce = window.matchMedia?.('(prefers-reduced-motion: reduce)').matches ?? false;
+    const view = { width: 1, height: 1, ratio: 1 };
+    const pointer = { x: 0, y: 0, inside: false };
+    const pulses = [];
+    const pulseData = new Float32Array(12);
+    const state = {
+      clock: 0,
+      intro: settingsRef.current.intro && !reduce ? 0 : 1,
+      touch: 0,
+      spin: 0,
+      lean: 0,
+      shift: 0,
+      governor: 1,
+      slow: 0,
+      quick: 0
+    };
+    let raf = 0;
+    let last = 0;
+    let visible = true;
+
+    const axisAt = (x, y, angle) => {
+      const aspect = view.width / view.height;
+      const px = ((x / view.width) * 2 - 1) * aspect - state.shift;
+      const py = 1 - (y / view.height) * 2;
+      return Math.sin(angle) * px + Math.cos(angle) * py;
+    };
+
+    const render = () => {
+      const s = settingsRef.current;
+      const scale = Math.max(MIN_SCALE, s.scale * state.governor);
+      const fieldWidth = Math.max(1, Math.round(view.width * scale));
+      const fieldHeight = Math.max(1, Math.round(view.height * scale));
+      sizeTarget(fieldWidth, fieldHeight);
+
+      const grow = ease(state.intro);
+      const rise = easeOut(state.intro);
+      const tilt = ((s.pillarRotation + state.lean) * Math.PI) / 180;
+      const angle = state.clock * 0.3 + state.spin;
+      const width = s.pillarWidth * (0.3 + 0.7 * grow);
+
+      gl.bindVertexArray(vao);
+      const m = marchProgram.uniforms;
+      gl.bindFramebuffer(gl.FRAMEBUFFER, framebuffer);
+      gl.viewport(0, 0, target.width, target.height);
+      gl.useProgram(marchProgram.program);
+      gl.uniform1f(m.uTime, state.clock * s.flow);
+      gl.uniform2f(m.uResolution, view.width, view.height);
+      gl.uniform2f(m.uTarget, target.width, target.height);
+      gl.uniform2f(m.uRot, Math.cos(angle), Math.sin(angle));
+      gl.uniform2f(m.uPillarRot, Math.cos(tilt), Math.sin(tilt));
+      gl.uniform2f(m.uWave, Math.sin(s.twist), Math.cos(s.twist));
+      gl.uniform1f(m.uShift, state.shift);
+      gl.uniform1f(m.uPillarWidth, width);
+      gl.uniform1f(m.uPillarHeight, s.pillarHeight);
+      gl.uniform1i(m.uDetail, s.detail);
+      gl.uniform3fv(m.uTopColor, toRgb(s.topColor));
+      gl.uniform3fv(m.uBottomColor, toRgb(s.bottomColor));
+      gl.uniform1f(m.uGlowAmount, s.glowAmount);
+      gl.uniform1f(m.uWidthNorm, width / 3);
+      gl.drawArrays(gl.TRIANGLES, 0, 3);
+      gl.bindTexture(gl.TEXTURE_2D, texture);
+      if (s.bloom > 0) gl.generateMipmap(gl.TEXTURE_2D);
+
+      pulseData.fill(0);
+      pulses.forEach((pulse, index) => {
+        pulseData.set([pulse.axis + pulse.age * 1.7, Math.exp(-pulse.age / (PULSE_LIFE * 0.45)), 0, 0], index * 4);
+      });
+
+      const c = compositeProgram.uniforms;
+      gl.bindFramebuffer(gl.FRAMEBUFFER, null);
+      gl.viewport(0, 0, canvas.width, canvas.height);
+      gl.useProgram(compositeProgram.program);
+      gl.activeTexture(gl.TEXTURE0);
+      gl.bindTexture(gl.TEXTURE_2D, texture);
+      gl.uniform1i(c.uField, 0);
+      gl.uniform2f(c.uFieldSize, target.width, target.height);
+      gl.uniform2f(c.uView, canvas.width, canvas.height);
+      gl.uniform2f(c.uAspect, view.width / view.height, 1);
+      gl.uniform2f(c.uPillarRot, Math.cos(tilt), Math.sin(tilt));
+      gl.uniform1f(c.uShift, state.shift);
+      gl.uniform1f(c.uIntensity, s.intensity * (0.15 + 0.85 * rise) * (1 + 0.12 * state.touch));
+      gl.uniform1f(c.uNoiseIntensity, s.noiseIntensity);
+      gl.uniform1f(c.uLightMode, s.lightMode ? 1 : 0);
+      const chroma = rgb => Math.max(...rgb) - Math.min(...rgb);
+      const vivid = Math.max(chroma(toRgb(s.topColor)), chroma(toRgb(s.bottomColor)));
+      gl.uniform1f(c.uNeutral, 1 - clamp((vivid - 0.08) / 0.12, 0, 1));
+      gl.uniform1f(c.uBloom, s.bloom);
+      gl.uniform1f(c.uFade, s.fade);
+      const span = view.width / view.height + 1.2;
+      gl.uniform1f(c.uReveal, state.intro >= 1 ? 1e4 : -span + rise * (span * 2 + 1.2));
+      gl.uniform1f(c.uFlare, state.intro >= 1 ? 0 : (1 - rise) * 1.3 * Math.min(1, state.intro * 8));
+      gl.uniform4fv(c.uPulses, pulseData);
+      gl.drawArrays(gl.TRIANGLES, 0, 3);
+    };
+
+    const tune = dt => {
+      if (dt > 1 / 40) {
+        state.slow += 1;
+        state.quick = 0;
+      } else if (dt < 1 / 55) {
+        state.quick += 1;
+        state.slow = 0;
+      }
+      if (state.slow > 20) {
+        state.governor = Math.max(0.5, state.governor * 0.85);
+        state.slow = 0;
+      } else if (state.quick > 180 && state.governor < 1) {
+        state.governor = Math.min(1, state.governor * 1.1);
+        state.quick = 0;
+      }
+    };
+
+    const frame = now => {
+      raf = 0;
+      if (!visible || document.hidden) return;
+      const s = settingsRef.current;
+      const dt = last ? Math.min(0.05, (now - last) / 1000) : 1 / 60;
+      if (last) tune((now - last) / 1000);
+      last = now;
+      const running = !s.paused && !reduce && s.rotationSpeed !== 0;
+      if (running) state.clock += dt * 0.96 * s.rotationSpeed;
+      if (!s.intro || reduce) state.intro = 1;
+      else if (state.intro < 1) state.intro = Math.min(1, state.intro + dt / INTRO_SECONDS);
+
+      const engaged = s.interactive && pointer.inside && !reduce;
+      const aim = engaged ? pointer.x / view.width - 0.5 : 0;
+      const follow = 1 - Math.exp(-dt * 2.4);
+      state.spin += (aim * 1.4 - state.spin) * follow;
+      state.lean += (aim * 9 - state.lean) * follow;
+      state.shift += (aim * 0.35 * (view.width / view.height) - state.shift) * follow;
+      state.touch += ((engaged ? 1 : 0) - state.touch) * (1 - Math.exp(-dt * 3));
+
+      for (let i = pulses.length - 1; i >= 0; i--) {
+        pulses[i].age += dt;
+        if (pulses[i].age > PULSE_LIFE * 2.2) pulses.splice(i, 1);
+      }
+
+      render();
+
+      const settling =
+        state.intro < 1 ||
+        pulses.length > 0 ||
+        Math.abs(aim * 1.4 - state.spin) > 0.0005 ||
+        Math.abs((engaged ? 1 : 0) - state.touch) > 0.002;
+      if (running || settling) raf = requestAnimationFrame(frame);
+      else last = 0;
+    };
+
+    const wake = () => {
+      if (!raf && visible && !document.hidden) raf = requestAnimationFrame(frame);
+    };
+
+    const resize = () => {
+      const width = Math.max(1, container.clientWidth);
+      const height = Math.max(1, container.clientHeight);
+      const ratio = Math.min(window.devicePixelRatio || 1, 2);
+      view.width = width;
+      view.height = height;
+      view.ratio = ratio;
+      canvas.width = Math.max(1, Math.round(width * ratio));
+      canvas.height = Math.max(1, Math.round(height * ratio));
+      render();
+      wake();
+    };
+
+    const locate = event => {
+      const rect = container.getBoundingClientRect();
+      const x = event.clientX - rect.left;
+      const y = event.clientY - rect.top;
+      return { x, y, inside: x >= 0 && y >= 0 && x <= rect.width && y <= rect.height };
+    };
+
+    const onPointerMove = event => {
+      const point = locate(event);
+      pointer.x = point.x;
+      pointer.y = point.y;
+      pointer.inside = point.inside;
+      wake();
+    };
+
+    const onPointerDown = event => {
+      const s = settingsRef.current;
+      if (!s.clickPulse || reduce) return;
+      const point = locate(event);
+      if (!point.inside) return;
+      const tilt = ((s.pillarRotation + state.lean) * Math.PI) / 180;
+      pulses.push({ axis: axisAt(point.x, point.y, tilt), age: 0 });
+      if (pulses.length > 3) pulses.shift();
+      wake();
+    };
+
+    const onPointerLeave = () => {
+      pointer.inside = false;
+      wake();
+    };
+
+    const onVisibility = () => {
+      last = 0;
+      wake();
+    };
+
+    const resizeObserver = new ResizeObserver(resize);
+    resizeObserver.observe(container);
+    const intersection = new IntersectionObserver(entries => {
+      visible = entries.some(entry => entry.isIntersecting);
+      if (visible) {
+        last = 0;
+        wake();
+      }
+    });
+    intersection.observe(container);
+    window.addEventListener('pointermove', onPointerMove, { passive: true });
+    window.addEventListener('pointerdown', onPointerDown, { passive: true });
+    document.documentElement.addEventListener('pointerleave', onPointerLeave);
+    document.addEventListener('visibilitychange', onVisibility);
+    resize();
+
+    wakeRef.current = () => {
+      if (!raf) render();
+      wake();
+    };
+
+    return () => {
+      cancelAnimationFrame(raf);
+      wakeRef.current = null;
+      canvas.removeEventListener('webglcontextlost', onContextLost);
+      canvas.removeEventListener('webglcontextrestored', onContextRestored);
+      resizeObserver.disconnect();
+      intersection.disconnect();
+      window.removeEventListener('pointermove', onPointerMove);
+      window.removeEventListener('pointerdown', onPointerDown);
+      document.documentElement.removeEventListener('pointerleave', onPointerLeave);
+      document.removeEventListener('visibilitychange', onVisibility);
+      if (texture) gl.deleteTexture(texture);
+      gl.deleteFramebuffer(framebuffer);
+      gl.deleteProgram(marchProgram.program);
+      gl.deleteProgram(compositeProgram.program);
+      gl.deleteBuffer(buffer);
+      gl.deleteVertexArray(vao);
+      if (!canvas.isConnected && !gl.isContextLost()) gl.getExtension('WEBGL_lose_context')?.loseContext();
+    };
+  }, [generation]);
+
+  useEffect(() => {
+    wakeRef.current?.();
+  });
+
+  return React.createElement('div', {
+    ref: containerRef,
+    className: `light-pillar-container${className ? ` ${className}` : ''}`,
+    style: { mixBlendMode, ...style }
+  }, React.createElement('canvas', { ref: canvasRef, className: 'light-pillar-canvas', 'aria-hidden': 'true' }));
+};
+
+
+
+import { createRoot } from 'https://esm.sh/react-dom@18.3.1/client';
+const P = {"top": "M696.243 195.315C696.243 197.944 694.108 200.078 691.478 200.078C597.635 200.078 550.523 200.078 528.091 222.506C505.659 244.934 505.659 292.019 505.659 385.865C505.659 388.495 503.525 390.629 500.895 390.629C498.265 390.629 496.13 388.495 496.13 385.865C496.13 292.019 496.13 244.934 473.718 222.506C451.286 200.078 404.174 200.078 310.311 200.078C307.681 200.078 305.547 197.944 305.547 195.315C305.547 192.685 307.681 190.551 310.311 190.551C404.174 190.551 451.286 190.551 473.718 168.123C496.13 145.695 496.13 98.61 496.13 4.76377C496.13 2.13417 498.265 0 500.895 0C503.525 0 505.659 2.13417 505.659 4.76377C505.659 98.61 505.659 145.695 528.091 168.123C550.523 190.551 597.635 190.551 691.478 190.551C694.108 190.551 696.243 192.685 696.243 195.315Z", "top-left": "M343.036 481.151C342.559 481.112 342.083 481.17 341.625 481.284C340.463 481.608 339.395 482.37 338.728 483.513C337.89 484.962 337.909 486.657 338.614 488.048C337.852 488.048 337.089 487.839 336.403 487.439C336.327 487.401 336.251 487.343 336.174 487.305C336.136 487.286 336.098 487.267 336.06 487.229C255.005 440.449 210.626 414.625 180.018 422.819C149.41 431.031 125.873 471.771 79.0088 552.908C79.0088 552.908 78.9326 553.041 78.9135 553.098C78.0178 554.623 76.4169 555.48 74.7779 555.48C73.9774 555.48 73.1579 555.27 72.3956 554.832C70.8709 553.956 70.0133 552.355 70.0133 550.716C70.0133 549.897 70.2229 549.078 70.6613 548.334C70.6803 548.277 70.7184 548.201 70.7566 548.163C70.8137 548.049 70.8518 547.972 70.909 547.877C117.659 466.912 141.12 426.21 132.925 395.646C124.711 365.006 83.9259 341.454 2.64206 294.54C1.11739 293.663 0.259766 292.063 0.259766 290.424C0.259766 289.605 0.469407 288.785 0.888691 288.023C2.22277 285.755 5.1387 284.974 7.40664 286.289C7.48288 286.327 7.55911 286.384 7.63534 286.422L7.74969 286.48C88.8048 333.279 129.532 356.755 160.121 348.542C190.729 340.348 214.285 299.609 261.13 218.472C261.13 218.472 261.207 218.339 261.245 218.281C262.56 216.014 265.476 215.233 267.744 216.547C269.268 217.424 270.126 219.025 270.126 220.663C270.126 221.483 269.916 222.302 269.497 223.045C269.459 223.102 269.421 223.16 269.383 223.217C269.325 223.331 269.287 223.407 269.23 223.484C222.48 304.468 199.019 345.169 207.214 375.734C215.428 406.374 259.903 432.274 341.168 479.188C342.006 479.664 342.635 480.35 343.036 481.151Z", "top-right": "M731.76 216.459C734.028 215.145 736.943 215.926 738.258 218.213C738.296 218.27 738.335 218.327 738.373 218.384C785.218 299.539 808.774 340.26 839.382 348.473C869.989 356.666 910.755 333.152 991.943 286.296C991.944 286.277 991.982 286.277 992.02 286.258C992.039 286.239 992.078 286.22 992.097 286.201C994.365 284.887 997.28 285.668 998.614 287.954C999.034 288.697 999.243 289.517 999.243 290.336H999.224C999.224 291.975 998.366 293.576 996.842 294.452C996.804 294.471 996.784 294.49 996.746 294.509C996.727 294.528 996.708 294.528 996.689 294.547C915.52 341.403 874.754 364.955 866.559 395.558C858.364 426.141 881.825 466.844 928.575 547.809C928.632 547.885 928.67 547.98 928.708 548.056H928.728C928.766 548.113 928.803 548.17 928.822 548.228C929.261 548.99 929.471 549.809 929.471 550.609C929.471 552.248 928.613 553.849 927.088 554.744C926.326 555.163 925.506 555.373 924.706 555.373C923.067 555.373 921.466 554.516 920.57 552.991C920.532 552.934 920.513 552.876 920.475 552.819C873.629 471.683 850.092 430.944 819.466 422.75C788.858 414.537 744.684 440.038 663.495 486.895C663.476 486.914 663.457 486.914 663.438 486.933C663.4 486.952 663.381 486.971 663.343 486.971C662.523 487.447 661.608 487.657 660.731 487.6C660.733 487.598 660.734 487.596 660.735 487.595L660.443 487.574C658.989 487.428 657.634 486.589 656.848 485.231C656.409 484.469 656.199 483.65 656.199 482.85C656.218 481.956 656.446 481.101 656.92 480.34L657.077 480.101C657.461 479.555 657.961 479.086 658.578 478.72C658.616 478.701 658.654 478.7 658.673 478.682C658.673 478.663 658.711 478.663 658.73 478.644C739.919 431.787 784.075 406.266 792.289 375.664C800.484 345.081 777.022 304.379 730.272 223.414C730.215 223.319 730.177 223.243 730.12 223.167C730.12 223.167 730.044 223.034 730.006 222.977C729.568 222.214 729.377 221.395 729.377 220.595C729.377 218.937 730.235 217.336 731.76 216.459Z", "center": "M337.064 478.422C337.521 478.308 337.998 478.25 338.474 478.288C339.237 478.307 339.98 478.517 340.685 478.917L420.331 524.896C469.349 553.174 529.706 553.137 578.686 524.802L657.798 479.012C658.594 478.559 659.46 478.351 660.296 478.38C660.297 478.378 660.299 478.375 660.301 478.373C660.398 478.378 660.496 478.386 660.593 478.396C662.094 478.522 663.507 479.349 664.335 480.746C665.23 482.289 665.154 484.081 664.315 485.529C664.313 485.534 664.276 485.607 664.239 485.644C663.858 486.31 663.305 486.863 662.581 487.282L582.974 533.338C534.109 561.597 503.996 613.808 504.015 670.249V761.809C504.015 762.799 503.73 763.714 503.216 764.477C502.358 765.734 500.928 766.572 499.289 766.572C498.412 766.572 497.612 766.343 496.926 765.943C496.106 765.467 495.439 764.781 495.039 763.942C494.696 763.314 494.524 762.571 494.524 761.809L494.486 669.944C494.486 613.446 464.317 561.273 415.394 533.033L335.921 487.168C335.082 486.692 334.435 485.987 334.053 485.186C333.348 483.796 333.329 482.099 334.168 480.651C334.835 479.508 335.902 478.746 337.064 478.422Z"};
+const LOGO = `data:image/svg+xml;charset=utf-8,${encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="770" viewBox="0 0 1000 770">${Object.values(P).map(d => `<path fill="#fff" d="${d}"/>`).join("")}</svg>`)}`;
+const KIND = "bg";
+const mark = document.getElementById("mark");
+const pieces = [...document.querySelectorAll(".piece")];
+const reveals = [...document.querySelectorAll(".reveal")];
+createRoot(document.getElementById("fx")).render(React.createElement(LightPillar, { topColor: "#2f6bff", bottomColor: "#bfdbfe", intensity: 0.72, pillarWidth: 3, pillarRotation: 20 }));
+const PLAN = [
+  { id: "center", at: 100, x: 0, y: 150 }, { id: "top-left", at: 260, x: -210, y: -90 },
+  { id: "top-right", at: 340, x: 210, y: -90 }, { id: "top", at: 500, x: 0, y: -190 },
+];
+const EASE = "cubic-bezier(.16,1,.3,1)";
+if (KIND === "logo") mark.style.display = "none";
+else for (const p of PLAN) document.querySelector(`.piece[data-id="${p.id}"]`).animate([
+  { transform: `translate(${p.x}px, ${p.y}px)`, opacity: 0 }, { opacity: 1, offset: .35 }, { transform: "translate(0,0)", opacity: 1 },
+], { duration: 950, delay: p.at, easing: EASE, fill: "both" });
+reveals.forEach(r => r.animate([{ opacity: 0, transform: "translateY(14px)" }, { opacity: 1, transform: "translateY(0)" }],
+  { duration: 900, delay: 900 + (+r.dataset.d) * 80, easing: EASE, fill: "both" }));
+</script>
+<script type="module">
+// 3D chrome logo: the real Ciridae paths extruded, lit by a blue-white "pillar" in the reflection.
+import * as THREE from 'https://esm.sh/three@0.160.0';
+import { SVGLoader } from 'https://esm.sh/three@0.160.0/examples/jsm/loaders/SVGLoader.js';
+
+const P = {"top": "M696.243 195.315C696.243 197.944 694.108 200.078 691.478 200.078C597.635 200.078 550.523 200.078 528.091 222.506C505.659 244.934 505.659 292.019 505.659 385.865C505.659 388.495 503.525 390.629 500.895 390.629C498.265 390.629 496.13 388.495 496.13 385.865C496.13 292.019 496.13 244.934 473.718 222.506C451.286 200.078 404.174 200.078 310.311 200.078C307.681 200.078 305.547 197.944 305.547 195.315C305.547 192.685 307.681 190.551 310.311 190.551C404.174 190.551 451.286 190.551 473.718 168.123C496.13 145.695 496.13 98.61 496.13 4.76377C496.13 2.13417 498.265 0 500.895 0C503.525 0 505.659 2.13417 505.659 4.76377C505.659 98.61 505.659 145.695 528.091 168.123C550.523 190.551 597.635 190.551 691.478 190.551C694.108 190.551 696.243 192.685 696.243 195.315Z", "top-left": "M343.036 481.151C342.559 481.112 342.083 481.17 341.625 481.284C340.463 481.608 339.395 482.37 338.728 483.513C337.89 484.962 337.909 486.657 338.614 488.048C337.852 488.048 337.089 487.839 336.403 487.439C336.327 487.401 336.251 487.343 336.174 487.305C336.136 487.286 336.098 487.267 336.06 487.229C255.005 440.449 210.626 414.625 180.018 422.819C149.41 431.031 125.873 471.771 79.0088 552.908C79.0088 552.908 78.9326 553.041 78.9135 553.098C78.0178 554.623 76.4169 555.48 74.7779 555.48C73.9774 555.48 73.1579 555.27 72.3956 554.832C70.8709 553.956 70.0133 552.355 70.0133 550.716C70.0133 549.897 70.2229 549.078 70.6613 548.334C70.6803 548.277 70.7184 548.201 70.7566 548.163C70.8137 548.049 70.8518 547.972 70.909 547.877C117.659 466.912 141.12 426.21 132.925 395.646C124.711 365.006 83.9259 341.454 2.64206 294.54C1.11739 293.663 0.259766 292.063 0.259766 290.424C0.259766 289.605 0.469407 288.785 0.888691 288.023C2.22277 285.755 5.1387 284.974 7.40664 286.289C7.48288 286.327 7.55911 286.384 7.63534 286.422L7.74969 286.48C88.8048 333.279 129.532 356.755 160.121 348.542C190.729 340.348 214.285 299.609 261.13 218.472C261.13 218.472 261.207 218.339 261.245 218.281C262.56 216.014 265.476 215.233 267.744 216.547C269.268 217.424 270.126 219.025 270.126 220.663C270.126 221.483 269.916 222.302 269.497 223.045C269.459 223.102 269.421 223.16 269.383 223.217C269.325 223.331 269.287 223.407 269.23 223.484C222.48 304.468 199.019 345.169 207.214 375.734C215.428 406.374 259.903 432.274 341.168 479.188C342.006 479.664 342.635 480.35 343.036 481.151Z", "top-right": "M731.76 216.459C734.028 215.145 736.943 215.926 738.258 218.213C738.296 218.27 738.335 218.327 738.373 218.384C785.218 299.539 808.774 340.26 839.382 348.473C869.989 356.666 910.755 333.152 991.943 286.296C991.944 286.277 991.982 286.277 992.02 286.258C992.039 286.239 992.078 286.22 992.097 286.201C994.365 284.887 997.28 285.668 998.614 287.954C999.034 288.697 999.243 289.517 999.243 290.336H999.224C999.224 291.975 998.366 293.576 996.842 294.452C996.804 294.471 996.784 294.49 996.746 294.509C996.727 294.528 996.708 294.528 996.689 294.547C915.52 341.403 874.754 364.955 866.559 395.558C858.364 426.141 881.825 466.844 928.575 547.809C928.632 547.885 928.67 547.98 928.708 548.056H928.728C928.766 548.113 928.803 548.17 928.822 548.228C929.261 548.99 929.471 549.809 929.471 550.609C929.471 552.248 928.613 553.849 927.088 554.744C926.326 555.163 925.506 555.373 924.706 555.373C923.067 555.373 921.466 554.516 920.57 552.991C920.532 552.934 920.513 552.876 920.475 552.819C873.629 471.683 850.092 430.944 819.466 422.75C788.858 414.537 744.684 440.038 663.495 486.895C663.476 486.914 663.457 486.914 663.438 486.933C663.4 486.952 663.381 486.971 663.343 486.971C662.523 487.447 661.608 487.657 660.731 487.6C660.733 487.598 660.734 487.596 660.735 487.595L660.443 487.574C658.989 487.428 657.634 486.589 656.848 485.231C656.409 484.469 656.199 483.65 656.199 482.85C656.218 481.956 656.446 481.101 656.92 480.34L657.077 480.101C657.461 479.555 657.961 479.086 658.578 478.72C658.616 478.701 658.654 478.7 658.673 478.682C658.673 478.663 658.711 478.663 658.73 478.644C739.919 431.787 784.075 406.266 792.289 375.664C800.484 345.081 777.022 304.379 730.272 223.414C730.215 223.319 730.177 223.243 730.12 223.167C730.12 223.167 730.044 223.034 730.006 222.977C729.568 222.214 729.377 221.395 729.377 220.595C729.377 218.937 730.235 217.336 731.76 216.459Z", "center": "M337.064 478.422C337.521 478.308 337.998 478.25 338.474 478.288C339.237 478.307 339.98 478.517 340.685 478.917L420.331 524.896C469.349 553.174 529.706 553.137 578.686 524.802L657.798 479.012C658.594 478.559 659.46 478.351 660.296 478.38C660.297 478.378 660.299 478.375 660.301 478.373C660.398 478.378 660.496 478.386 660.593 478.396C662.094 478.522 663.507 479.349 664.335 480.746C665.23 482.289 665.154 484.081 664.315 485.529C664.313 485.534 664.276 485.607 664.239 485.644C663.858 486.31 663.305 486.863 662.581 487.282L582.974 533.338C534.109 561.597 503.996 613.808 504.015 670.249V761.809C504.015 762.799 503.73 763.714 503.216 764.477C502.358 765.734 500.928 766.572 499.289 766.572C498.412 766.572 497.612 766.343 496.926 765.943C496.106 765.467 495.439 764.781 495.039 763.942C494.696 763.314 494.524 762.571 494.524 761.809L494.486 669.944C494.486 613.446 464.317 561.273 415.394 533.033L335.921 487.168C335.082 486.692 334.435 485.987 334.053 485.186C333.348 483.796 333.329 482.099 334.168 480.651C334.835 479.508 335.902 478.746 337.064 478.422Z"};
+const IDS = Object.keys(P);
+const canvas = document.getElementById("three");
+const renderer = new THREE.WebGLRenderer({ canvas, alpha: true, antialias: true });
+renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
+renderer.toneMapping = THREE.ACESFilmicToneMapping; renderer.toneMappingExposure = 1.05;
+const scene = new THREE.Scene();
+const camera = new THREE.PerspectiveCamera(30, 1, 100, 20000);
+const SPAN = 1.5, BOX = 0.6;                                   // canvas = 150% of stage, logo = 60% of stage
+camera.position.z = (1000 / (BOX / SPAN)) / (2 * Math.tan(Math.PI / 12));
+
+// What the chrome reflects: a dark room with a tall blue-white light on the right (the pillar),
+// a soft white light above and a faint blue fill on the left.
+const env = new THREE.Scene();
+const glowBox = (w, h, d, x, y, z, color, k) => { const m = new THREE.Mesh(new THREE.BoxGeometry(w, h, d),
+  new THREE.MeshBasicMaterial({ color: new THREE.Color(color).multiplyScalar(k) })); m.position.set(x, y, z); env.add(m); };
+env.add(new THREE.Mesh(new THREE.SphereGeometry(60, 32, 16), new THREE.MeshBasicMaterial({ color: 0x020308, side: THREE.BackSide })));
+glowBox(6, 60, 6, 26, 0, 8, 0x9cc4ff, 9);       // pillar
+glowBox(3, 40, 3, 20, 0, -14, 0x3b82f6, 6);
+glowBox(30, 2, 30, 0, 26, 0, 0xffffff, 3.5);    // top softbox
+glowBox(4, 30, 20, -28, -4, 4, 0x1d4ed8, 3);    // left fill
+glowBox(40, 2, 10, 0, -24, 16, 0x93c5fd, 1.2);  // floor bounce
+glowBox(34, 22, 2, -4, 6, 44, 0xffffff, 1.5);   // big soft panel behind the camera, so the front face reads silver
+glowBox(8, 30, 2, 22, 0, 40, 0xbfd7ff, 2.2);    // cooler strip, front right
+const pmrem = new THREE.PMREMGenerator(renderer);
+scene.environment = pmrem.fromScene(env, 0.03).texture;
+
+const GLASS = window.CIRIDAE_GLASS === true || new URLSearchParams(location.search).get("mat") === "glass";
+const material = GLASS
+  ? new THREE.MeshPhysicalMaterial({ color: 0xffffff, metalness: 0, roughness: 0.04, transmission: 1, thickness: 240, ior: 1.5,
+      attenuationColor: new THREE.Color(0xbcd6ff), attenuationDistance: 900, clearcoat: 1, clearcoatRoughness: 0.03,
+      iridescence: 0.35, iridescenceIOR: 1.3, specularIntensity: 1, envMapIntensity: 1.9, side: THREE.DoubleSide })
+  : new THREE.MeshStandardMaterial({ color: 0xffffff, metalness: 1, roughness: 0.2, envMapIntensity: 1.35, side: THREE.DoubleSide });
+const logo = new THREE.Group(); scene.add(logo);
+
+// Glass needs something behind it to bend. This plane shows the live pillar, pixel-aligned with the real one
+// on the page, so through the canvas it looks unchanged but the glass refracts it.
+let backdrop = null, pillarTex = null;
+if (GLASS) {
+  const dist = camera.position.z + 2600, size = 2 * dist * Math.tan(Math.PI / 12);
+  backdrop = new THREE.Mesh(new THREE.PlaneGeometry(size, size), new THREE.ShaderMaterial({
+    uniforms: { tMap: { value: null }, uOff: { value: new THREE.Vector2() }, uScale: { value: new THREE.Vector2(1, 1) }, uDim: { value: 1 } },
+    vertexShader: `varying vec2 vUv; void main(){ vUv = uv; gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.); }`,
+    fragmentShader: `uniform sampler2D tMap; uniform vec2 uOff, uScale; uniform float uDim; varying vec2 vUv;
+      void main(){
+        vec2 p = uOff + vec2(vUv.x, 1. - vUv.y) * uScale;            // position inside the pillar's own box, y down
+        vec4 c = texture2D(tMap, vec2(p.x, 1. - p.y));
+        float inside = step(0., p.x) * step(p.x, 1.) * step(0., p.y) * step(p.y, 1.);
+        gl_FragColor = vec4(c.rgb * inside * smoothstep(0., .22, p.x) * uDim, 1.);   // same left fade as the page
+        #include <colorspace_fragment>
+      }`,
+    toneMapped: false,
+  }));
+  backdrop.position.z = -2600; scene.add(backdrop);
+}
+const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 770">${IDS.map(id => `<path d="${P[id]}"/>`).join("")}</svg>`;
+const parts = {};
+new SVGLoader().parse(svg).paths.forEach((path, i) => {
+  const geo = new THREE.ExtrudeGeometry(SVGLoader.createShapes(path), { depth: 46, bevelEnabled: true, bevelThickness: 7, bevelSize: 3.2, bevelSegments: 5, curveSegments: 14 });
+  geo.translate(-500, -385, -23);
+  const mesh = new THREE.Mesh(geo, material);
+  const g = new THREE.Group(); g.scale.set(1, -1, 1); g.add(mesh);     // SVG y points down
+  const holder = new THREE.Group(); holder.add(g); logo.add(holder);
+  parts[IDS[i]] = holder;
+});
+
+// Entrance: 1) pieces slide in flat and centered, like the 2D logo  2) the logo gains depth  3) it turns to its resting pose.
+const PLAN = { center: [100, 0, -150], "top-left": [260, -210, 90], "top-right": [340, 210, 90], top: [500, 0, 190] };
+const SLIDE = 1050, LOCK = 1550, DEPTH = 650, TURN = 1500;
+const ease = k => 1 - Math.pow(1 - k, 4), smooth = k => k * k * (3 - 2 * k), clamp01 = k => Math.min(1, Math.max(0, k));
+let t0 = performance.now();
+
+// Resting pose (left star near, right side swung away, tipped back). The cursor or a drag can only swing it
+// back toward the mirrored side, never further right.
+const QA = new URLSearchParams(location.search);
+const BASE_Y = +(QA.get('ry') || 0.52), BASE_X = +(QA.get('rx') || -0.47);
+const ptr = { x: 0, y: 0 }; let drag = null, dragYaw = 0, rotY = 0, rotX = 0;
+addEventListener("pointermove", e => {
+  const r = canvas.getBoundingClientRect();
+  ptr.x = THREE.MathUtils.clamp((e.clientX - (r.left + r.width / 2)) / (innerWidth / 2), -1, 1);
+  ptr.y = THREE.MathUtils.clamp((e.clientY - (r.top + r.height / 2)) / (innerHeight / 2), -1, 1);
+  if (drag) { dragYaw = THREE.MathUtils.clamp(dragYaw + (e.clientX - drag.x) * 0.01, -2 * BASE_Y, 0); drag.x = e.clientX; }
+});
+canvas.addEventListener("pointerdown", e => { drag = { x: e.clientX }; canvas.setPointerCapture(e.pointerId); });
+const release = () => { drag = null; };
+canvas.addEventListener("pointerup", release); canvas.addEventListener("pointercancel", release);
+canvas.addEventListener("dblclick", () => { t0 = performance.now(); rotY = rotX = dragYaw = 0; });
+
+function resize() {
+  const s = canvas.clientWidth; if (!s) return;
+  renderer.setSize(s, s, false);
+}
+new ResizeObserver(resize).observe(canvas); resize();
+
+const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
+let prev = performance.now();
+function frame(now) {
+  const dt = Math.min(0.05, (now - prev) / 1000); prev = now; const t = now / 1000;
+  const el = reduce ? 1e9 : now - t0;
+  for (const id of IDS) {
+    const [at, x, y] = PLAN[id]; const k = clamp01((el - at) / SLIDE), e = ease(k);
+    parts[id].position.set(x * (1 - e), y * (1 - e), 0);
+    parts[id].visible = k > 0;
+  }
+  logo.scale.z = 0.02 + 0.98 * smooth(clamp01((el - LOCK) / DEPTH));            // flat, then real depth
+  const q = smooth(clamp01((el - LOCK - 300) / TURN));                             // then the turn
+  if (!drag) dragYaw += (0 - dragYaw) * (1 - Math.exp(-dt * 2.5));
+  const sway = reduce ? 0 : (0.5 + 0.5 * Math.sin(t * 0.5)) * 0.07;
+  const yaw = THREE.MathUtils.clamp(BASE_Y + Math.min(ptr.x, 0) * 2 * BASE_Y + dragYaw - sway, -BASE_Y, BASE_Y);
+  const pitch = BASE_X + ptr.y * 0.1 + (reduce ? 0 : Math.sin(t * 0.37) * 0.03);
+  const rate = q < 1 ? 1 : 1 - Math.exp(-dt * 5);
+  rotY += (yaw * q - rotY) * rate; rotX += (pitch * q - rotX) * rate;
+  logo.rotation.set(rotX, rotY, 0);
+  logo.position.y = reduce ? 0 : Math.sin(t * 0.8) * 10 * q;
+  if (backdrop) {
+    const src = document.querySelector("#fx canvas");
+    if (src && src.width) {
+      if (!pillarTex) { pillarTex = new THREE.CanvasTexture(src); pillarTex.colorSpace = THREE.SRGBColorSpace; backdrop.material.uniforms.tMap.value = pillarTex; }
+      pillarTex.needsUpdate = true;
+      const c = canvas.getBoundingClientRect(), f = document.getElementById("fx").getBoundingClientRect();
+      backdrop.material.uniforms.uOff.value.set((c.left - f.left) / f.width, (c.top - f.top) / f.height);
+      backdrop.material.uniforms.uScale.value.set(c.width / f.width, c.height / f.height);
+      backdrop.material.uniforms.uDim.value = +getComputedStyle(document.getElementById("fx")).opacity;
+    }
+  }
+  renderer.render(scene, camera);
+  requestAnimationFrame(frame);
+}
+requestAnimationFrame(frame);
+</script>
+<!-- HERO SCRIPT END -->
+
+<script>
+(() => {
+  "use strict";
+  const $ = id => document.getElementById(id);
+
+  // ---------- index reference data (from ai-transformation.fyi/companies) ----------
+  const MED_D = 66, MED_O = 52.5, N_INDEX = 5947;
+  const HIST = [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1,2,6,2,5,4,7,13,15,14,14,50,75,85,156,131,199,202,214,226,257,266,263,361,251,323,284,283,168,244,201,230,196,181,154,161,112,116,105,97,67,42,47,41,19,13,15,8,6,3,7,2,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0];   // companies per whole-number AI score, 0 to 100
+
+  // ---------- assessment: the nine published sub-components ----------
+  // Answer values are the index's own anchor midpoints on its 1 to 10 scale.
+  const V = [1.5, 3.5, 5.5, 7.5, 9.5];
+  const QS = [
+    { code: "D1", dim: "D", name: "Market Substitutability",
+      q: "Could a customer get most of what they pay you for by prompting an AI tool directly?",
+      a: ["Yes. What we sell is mostly digital or knowledge output.",
+          "Mostly. Some process complexity or customization remains.",
+          "Partly. Some of it needs domain, process or physical execution.",
+          "Rarely. The core outcome needs significant non-digital execution.",
+          "No. Someone has to show up, build it or deliver it, or it is safety-critical or regulated."] },
+    { code: "D2", dim: "D", name: "Profit Pool Migration",
+      q: "In five years, will your customers still pay you, or a platform that absorbed what you do?",
+      a: ["A platform. Our layer becomes a feature.",
+          "Value is shifting to adjacent layers, with some defensibility left.",
+          "Some migration, but our core economics hold.",
+          "Us. We keep most of the value and AI strengthens the position.",
+          "Us. We remain the primary point of value capture."] },
+    { code: "D3", dim: "D", name: "Barrier to Entry",
+      q: "Could a well-funded AI startup replicate your business within two years?",
+      a: ["Yes. It could enter the market tomorrow.",
+          "Probably. Some regulatory or trust friction, not enough to deter it.",
+          "It would be slowed, not blocked, by regulation or certification.",
+          "Unlikely. Significant regulatory, safety or capital requirements.",
+          "No. Regulated, safety-critical and capital-intensive, with several layers of protection."] },
+    { code: "D4", dim: "D", name: "Disintermediation Exposure",
+      q: "If an AI agent booked, arranged or coordinated on your customer's behalf, would you still be in the loop?",
+      a: ["No. We are a middle layer an agent can skip.",
+          "Barely. Our role is mostly coordination that agents could route around.",
+          "Partly. There is bypass risk, but we own meaningful control points.",
+          "Yes. We control critical workflow steps or data flows.",
+          "Yes. We are the system of record, the infrastructure or an unavoidable control point."] },
+    { code: "D5", dim: "D", name: "Switching Costs",
+      q: "If a competitor launched tomorrow with superior AI, how long before your customers switch?",
+      a: ["Almost immediately. Leaving costs them nothing.",
+          "Under six months. Some brand preference, little penalty.",
+          "A while. Workflow integration or contracts slow churn but do not stop it.",
+          "More than two years. Deep integration, data dependencies and retraining.",
+          "Nearly unthinkable. We are embedded in their records, ecosystem and compliance."] },
+    { code: "O1", dim: "O", name: "AI Applicability",
+      q: "Across a typical employee's day, what share of the work is processing information, deciding from data or producing knowledge work?",
+      a: ["Under 10%. The work is overwhelmingly physical.",
+          "10 to 25%. Mostly physical, with cognitive support functions.",
+          "25 to 50%. A real mix of cognitive and physical work.",
+          "50 to 75%. Mostly cognitive, with some physical elements.",
+          "Over 75%. Almost entirely information work."] },
+    { code: "O2", dim: "O", name: "Improvement Magnitude",
+      q: "For the work AI can touch, how large is the step-change still ahead of you?",
+      a: ["Incremental. 5 to 10% faster or cheaper.",
+          "Modest. 10 to 25% better, helpful but not a step-change.",
+          "Substantial. 25 to 50%, enough that the P&L looks different.",
+          "Major. 50 to 75%, or 3 to 5x in key workflows.",
+          "An order of magnitude. Hours become minutes."] },
+    { code: "O3", dim: "O", name: "Transformation Upside",
+      q: "Does AI let you do something you could not do before, or the same things cheaper?",
+      a: ["Just cheaper. Output stays physically constrained.",
+          "Mostly cheaper, with slight expansion into adjacent work.",
+          "One new dimension: a segment, a capability, or 2 to 3x throughput.",
+          "Several new segments or offerings, or 3 to 5x throughput.",
+          "It redefines the business: a new model and a far larger market."] },
+    { code: "O4", dim: "O", name: "Domain Intelligence",
+      q: "Could a general-purpose AI model with public data do 80% of your core analytical work?",
+      a: ["Yes. Nothing specialized differentiates performance here.",
+          "Mostly. Our domain knowledge is shallow or widely available.",
+          "No. It rests on specialized judgment that takes years to develop.",
+          "No. Deep expertise in complex, high-stakes decisions such as pricing and estimating.",
+          "No. The business is a domain intelligence engine built on decades of knowledge."] },
+  ];
+  const QUADS = {
+    Star:        "Strong moat with high AI leverage. The index describes these businesses as positioned to compound their advantages, which makes speed the variable that matters.",
+    Fortress:    "A defensible core business with more limited upside from AI adoption. The work is to find the cognitive workflows that are worth compressing and leave the rest alone.",
+    "Hail Mary": "Significant transformation potential, and a narrowing window to act. Businesses here have the most to gain from rebuilding around AI and the least time to do it.",
+    Cooked:      "By the index's definition, exposed to structural headwinds with few obvious paths to reinvention. A self-assessment this low is a reason to pressure-test the answers with someone outside the business.",
+  };
+
+  const answers = new Array(QS.length).fill(null);
+  let cur = 0, result = null;
+
+  function renderQ() {
+    const Q = QS[cur];
+    $("qCount").textContent = `Question ${cur + 1} of ${QS.length}`;
+    $("qDim").textContent = `${Q.dim === "D" ? "Durability" : "Opportunity"} / ${Q.name}`;
+    $("qBar").style.width = `${(answers.filter(a => a !== null).length / QS.length) * 100}%`;
+    $("qText").textContent = Q.q;
+    $("qBack").disabled = cur === 0;
+    const list = $("qOpts"); list.textContent = "";
+    Q.a.forEach((text, i) => {
+      const li = document.createElement("li"), b = document.createElement("button"), n = document.createElement("em"), t = document.createElement("span");
+      b.type = "button"; b.setAttribute("aria-pressed", String(answers[cur] === i));
+      n.textContent = `0${i + 1}`; t.textContent = text; b.append(n, t);
+      b.addEventListener("click", () => choose(i));
+      li.append(b); list.append(li);
+    });
+  }
+
+  function choose(i) {
+    answers[cur] = i;
+    [...$("qOpts").querySelectorAll("button")].forEach((b, k) => b.setAttribute("aria-pressed", String(k === i)));
+    $("qBar").style.width = `${(answers.filter(a => a !== null).length / QS.length) * 100}%`;
+    const at = cur;
+    setTimeout(() => {
+      if (cur !== at) return;
+      if (cur < QS.length - 1) { cur++; renderQ(); }
+      else if (answers.every(a => a !== null)) showScore(true);
+    }, 220);
+  }
+
+  $("qBack").addEventListener("click", () => { if (cur > 0) { cur--; renderQ(); } });
+  $("retake").addEventListener("click", () => {
+    answers.fill(null); cur = 0; result = null; renderQ(); $("score").hidden = true;
+    $("assess").scrollIntoView();
+  });
+
+  // ---------- scoring: same formulas as the published methodology ----------
+  function compute() {
+    const val = code => V[answers[QS.findIndex(q => q.code === code)]];
+    const d = QS.filter(q => q.dim === "D").map(q => val(q.code)), o = QS.filter(q => q.dim === "O").map(q => val(q.code));
+    const D = 0.20 * d.reduce((s, x) => s + x, 0) * 10;       // D = 0.20 x (D1..D5), each on a 100 scale
+    const O = 0.25 * o.reduce((s, x) => s + x, 0) * 10;       // O = 0.25 x (O1..O4)
+    const score = Math.sqrt(D * O);                            // AI Score = sqrt(D x O)
+    const quad = D >= MED_D ? (O >= MED_O ? "Star" : "Fortress") : (O >= MED_O ? "Hail Mary" : "Cooked");
+    const whole = Math.floor(score), below = HIST.slice(0, whole).reduce((s, x) => s + x, 0) + (HIST[whole] || 0) * (score - whole);
+    return { D, O, score, margin: D - O, quad, pct: Math.round(below / N_INDEX * 100) };
+  }
+
+  const f1 = x => x.toFixed(1);
+  function subRows(dim, el) {
+    el.textContent = "";
+    QS.forEach((q, i) => {
+      if (q.dim !== dim) return;
+      const v = V[answers[i]], li = document.createElement("li");
+      li.innerHTML = `<span></span><span class="track"><i style="width:${v * 10}%"></i></span><span class="v">${f1(v)}</span>`;
+      li.firstChild.textContent = q.name; el.append(li);
+    });
+  }
+
+  function drawQuad(r) {
+    const x0 = 34, y0 = 10, w = 296, h = 276, X = v => x0 + v / 100 * w, Y = v => y0 + h - v / 100 * h;
+    const lab = (name, x, y, anchor) => `<text class="ql${r.quad === name ? " on" : ""}" x="${x}" y="${y}" text-anchor="${anchor}">${name}</text>`;
+    $("quad").innerHTML =
+      `<rect x="${x0}" y="${y0}" width="${w}" height="${h}" fill="none" stroke="rgba(255,255,255,.14)"/>` +
+      `<line x1="${X(MED_O)}" y1="${y0}" x2="${X(MED_O)}" y2="${y0 + h}" stroke="rgba(255,255,255,.14)" stroke-dasharray="3 4"/>` +
+      `<line x1="${x0}" y1="${Y(MED_D)}" x2="${x0 + w}" y2="${Y(MED_D)}" stroke="rgba(255,255,255,.14)" stroke-dasharray="3 4"/>` +
+      lab("Fortress", x0 + 12, y0 + 22, "start") + lab("Star", x0 + w - 12, y0 + 22, "end") +
+      lab("Cooked", x0 + 12, y0 + h - 12, "start") + lab("Hail Mary", x0 + w - 12, y0 + h - 12, "end") +
+      `<text x="${x0 + w / 2}" y="${y0 + h + 28}" text-anchor="middle">Opportunity</text>` +
+      `<text transform="translate(14 ${y0 + h / 2}) rotate(-90)" text-anchor="middle">Durability</text>` +
+      `<text x="${x0}" y="${y0 + h + 14}" text-anchor="start">0</text><text x="${x0 + w}" y="${y0 + h + 14}" text-anchor="end">100</text>` +
+      `<circle cx="${X(r.O)}" cy="${Y(r.D)}" r="13" fill="rgba(77,141,255,.18)"/><circle cx="${X(r.O)}" cy="${Y(r.D)}" r="5" fill="#4d8dff"/>`;
+  }
+
+  function showScore(scroll) {
+    const r = result = compute();
+    $("sScore").textContent = f1(r.score);
+    $("sQuad").textContent = r.quad; $("sQuadText").textContent = QUADS[r.quad];
+    $("sD").textContent = f1(r.D); $("sO").textContent = f1(r.O); $("sD2").textContent = f1(r.D); $("sO2").textContent = f1(r.O);
+    $("sM").textContent = (r.margin > 0 ? "+" : "") + f1(r.margin);
+    $("sP").innerHTML = `${r.pct}<small>%</small>`;
+    $("sPText").textContent = `of ${N_INDEX.toLocaleString("en-US")} indexed companies score lower`;
+    subRows("D", $("subsD")); subRows("O", $("subsO"));
+    drawQuad(r);
+    const pick = (dim, best) => QS.map((q, i) => ({ q, v: V[answers[i]] })).filter(x => x.q.dim === dim).sort((a, b) => best ? b.v - a.v : a.v - b.v)[0];
+    const weak = pick("D", false), up = pick("O", true);
+    $("reads").innerHTML = `<p><b>Thinnest wall</b><span></span></p><p><b>Largest upside</b><span></span></p>`;
+    const spans = $("reads").querySelectorAll("span");
+    spans[0].textContent = `${weak.q.name}, ${f1(weak.v)} of 10`;
+    spans[1].textContent = `${up.q.name}, ${f1(up.v)} of 10`;
+    $("score").hidden = false;
+    prefillFromAnswers();
+    if (scroll) $("score").scrollIntoView();
+  }
+
+  $("copyBtn").addEventListener("click", async () => {
+    if (!result) return;
+    const lines = [`Ciridae AI Score (self-assessed): ${f1(result.score)} / 100, ${result.quad}`,
+      `Durability ${f1(result.D)}, Opportunity ${f1(result.O)}, Margin of safety ${f1(result.margin)}`,
+      ...QS.map((q, i) => `${q.code} ${q.name}: ${f1(V[answers[i]])}`)].join("\n");
+    let ok = false;
+    try { await navigator.clipboard.writeText(lines); ok = true; } catch (e) { ok = false; }
+    $("copyBtn").textContent = ok ? "Copied" : "Copy not available in this browser";
+    setTimeout(() => { $("copyBtn").textContent = "Copy my results"; }, 2200);
+  });
+
+  // ---------- estimator ----------
+  const IDS = ["iRev", "iMargin", "iHead", "iCost", "aApp", "aImp", "aReal", "aGrow", "aCm", "aDso", "aMult"];
+  const touched = new Set();
+  const num = (id, max) => { const v = parseFloat($(id).value); return Number.isFinite(v) ? Math.min(Math.max(v, 0), max === undefined ? Infinity : max) : 0; };
+  const money = x => { const a = Math.abs(x), s = x < 0 ? "-" : "";
+    if (a >= 1e9) return `${s}$${(a / 1e9).toFixed(a >= 1e10 ? 1 : 2)}B`;
+    if (a >= 1e6) return `${s}$${(a / 1e6).toFixed(a >= 1e8 ? 0 : 1)}M`;
+    if (a >= 1e3) return `${s}$${Math.round(a / 1e3)}K`;
+    return `${s}$${Math.round(a)}`; };
+  const pc = x => `${x.toFixed(1)}%`;
+
+  function estimate() {
+    const rev = num("iRev") * 1e6, margin = num("iMargin", 100) / 100, head = num("iHead"), cost = num("iCost") * 1e3;
+    const app = num("aApp", 100) / 100, imp = num("aImp", 100) / 100, real = num("aReal", 100) / 100;
+    const grow = num("aGrow", 100) / 100, cm = num("aCm", 100) / 100, dso = num("aDso", 365), mult = num("aMult");
+    const freedShare = app * imp * real;                 // share of labor hours freed
+    const capacity = head * cost * freedShare;           // value of that capacity
+    const addRev = rev * grow;
+    const uplift = capacity + addRev * cm;
+    const ebitda = rev * margin;
+    const newMargin = rev + addRev > 0 ? (ebitda + uplift) / (rev + addRev) : 0;
+    const cash = rev / 365 * dso;
+    $("oEbitda").textContent = money(uplift);
+    $("oEbitdaPct").textContent = ebitda > 0 ? `${(uplift / ebitda * 100).toFixed(0)}% on current EBITDA of ${money(ebitda)}` : "Enter revenue and margin";
+    $("oMargin").textContent = pc(newMargin * 100);
+    $("oMarginFrom").textContent = `from ${pc(margin * 100)} today`;
+    $("oRev").textContent = money(addRev);
+    $("oCap").textContent = money(capacity);
+    $("oCash").textContent = money(cash);
+    $("oEv").textContent = money(uplift * mult);
+    $("oFte").innerHTML = `${(head * freedShare).toFixed(head * freedShare >= 100 ? 0 : 1)}<small>FTE</small>`;
+    $("oFtePct").textContent = `${pc(freedShare * 100)} of labor hours`;
+    $("oRpe").textContent = head > 0 ? money((rev + addRev) / head) : "$0";
+    $("oRpeFrom").textContent = head > 0 ? `from ${money(rev / head)} today` : "";
+  }
+
+  // O1 and O2 answers map to the midpoint of the range each published anchor states.
+  const O1_MID = [5, 17.5, 37.5, 62.5, 85], O2_MID = [7.5, 17.5, 37.5, 62.5, 85];
+  function prefillFromAnswers() {
+    const a1 = answers[QS.findIndex(q => q.code === "O1")], a2 = answers[QS.findIndex(q => q.code === "O2")];
+    if (a1 !== null && !touched.has("aApp")) { $("aApp").value = O1_MID[a1]; $("aAppHint").textContent = "Set from your assessment answer"; }
+    if (a2 !== null && !touched.has("aImp")) { $("aImp").value = O2_MID[a2]; $("aImpHint").textContent = "Set from your assessment answer"; }
+    estimate();
+  }
+
+  IDS.forEach(id => $(id).addEventListener("input", () => {
+    touched.add(id);
+    if (id === "aApp") $("aAppHint").textContent = "Your own figure";
+    if (id === "aImp") $("aImpHint").textContent = "Your own figure";
+    estimate();
+  }));
+
+  // ---------- nav ----------
+  const nav = document.querySelector("nav");
+  const onScroll = () => nav.classList.toggle("scrolled", scrollY > 40);
+  addEventListener("scroll", onScroll, { passive: true }); onScroll();
+
+  renderQ(); estimate();
+})();
+</script>
+</body>
+</html>

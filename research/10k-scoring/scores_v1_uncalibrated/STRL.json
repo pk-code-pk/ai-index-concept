@@ -1,0 +1,53 @@
+{
+  "ticker": "STRL",
+  "subscores": {
+    "D1": {
+      "score": 8,
+      "rationale": "About 3,200 hourly field workers pour concrete, build sites and install electrical systems, which AI cannot do.",
+      "quote": "At December 31, 2025, the Company had approximately 4,400 employees, comprised of approximately 1,200 salaried employees and approximately 3,200 hourly employees."
+    },
+    "D2": {
+      "score": 7,
+      "rationale": "The growing segment builds sites and electrical systems for data centers and factories, so AI investment adds demand rather than taking profit away.",
+      "quote": "E-Infrastructure Solutions provides advanced, large-scale site development services and mission-critical electrical services for data centers, semiconductor fabrication, manufacturing, distribution centers, warehousing, power generation and more."
+    },
+    "D3": {
+      "score": 6,
+      "rationale": "Surety bonding and capital needs screen out small bidders, but Sterling sits in a middle market where local and national rivals can converge.",
+      "quote": "Our ability to obtain bonds depends upon our capitalization, working capital, aggregate contract size, past performance, management expertise and external factors"
+    },
+    "D4": {
+      "score": 8,
+      "rationale": "Sterling serves large corporate end users directly with on site construction, so AI platforms have no way to insert themselves between it and customers.",
+      "quote": "Our E-Infrastructure Solutions segment serves large, blue-chip end users in the data center, manufacturing, e-commerce distribution center, warehousing, power generation sectors and more."
+    },
+    "D5": {
+      "score": 4,
+      "rationale": "Nearly all backlog can be cancelled at the customer's election and contracts are competitively bid, so lock in is weak.",
+      "quote": "Substantially all of the contracts in our Backlog contain termination for convenience clauses which allow the customer to cancel the contract at their election"
+    },
+    "O1": {
+      "score": 3,
+      "rationale": "Technology use is described only as supporting operations, and most work is physical, so AI applies mainly to bidding, scheduling and project controls.",
+      "quote": "expanding our use of technology across the company to enhance our operations and support growth"
+    },
+    "O2": {
+      "score": 3,
+      "rationale": "Gains would come from productivity in planning and project management, but heavy field work limits how much AI can change.",
+      "quote": "our efforts to solidify the base business have been focused on driving productivity across each of our businesses, developing talent and trades people"
+    },
+    "O3": {
+      "score": 4,
+      "rationale": "Bidding and estimating on lump sum and fixed price work is an area where AI could improve win rates and margins.",
+      "quote": "If we do not accurately estimate the overall risks, requirements or costs related to a project when we bid for a contract that is ultimately awarded to us, we may achieve a lower than anticipated profit or incur a loss on the contract."
+    },
+    "O4": {
+      "score": 5,
+      "rationale": "Bid discipline and risk assessment are judgment tasks that drove margin gains and could be supported by AI on project data.",
+      "quote": "improving risk assessment and bid discipline to significantly reduce the probability of project losses"
+    }
+  },
+  "summary": "Physical construction, bonding requirements and demand from data centers and infrastructure protect Sterling, though contracts are bid and cancellable. AI could help most in estimating, bid risk assessment and project scheduling, with limited effect on field work.",
+  "confidence": "medium",
+  "confidence_reason": "Risk factors give solid evidence on contracts, competition and bonding, but the filing says almost nothing about AI or technology in operations, so Opportunity scores are thinner."
+}

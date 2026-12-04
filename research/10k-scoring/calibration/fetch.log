@@ -1,0 +1,26 @@
+Field serv Service Logic {'D1': 9.0, 'D2': 7.0, 'D3': 9.0, 'D4': 8.0, 'D5': 8.0, 'O1': 4.0, 'O2': 5.0, 'O3': 4.0, 'O4': 5.0}
+Field serv The Wrench Group {'D1': 9.0, 'D2': 7.0, 'D3': 8.0, 'D4': 7.0, 'D5': 6.0, 'O1': 4.0, 'O2': 6.0, 'O3': 4.0, 'O4': 4.0}
+Field serv Pye-Barker Fire & Safety {'D1': 9.0, 'D2': 8.0, 'D3': 9.0, 'D4': 8.0, 'D5': 7.0, 'O1': 4.0, 'O2': 4.0, 'O3': 3.0, 'O4': 4.0}
+Field serv PestCo Holdings {'D1': 9.0, 'D2': 8.0, 'D3': 8.0, 'D4': 7.0, 'D5': 6.0, 'O1': 4.0, 'O2': 4.0, 'O3': 3.0, 'O4': 3.0}
+Field serv Yellowstone Landscape {'D1': 9.0, 'D2': 8.0, 'D3': 8.0, 'D4': 8.0, 'D5': 7.0, 'O1': 3.0, 'O2': 4.0, 'O3': 3.0, 'O4': 3.0}
+Field serv ATI Restoration {'D1': 8.0, 'D2': 7.0, 'D3': 8.0, 'D4': 7.0, 'D5': 6.0, 'O1': 4.0, 'O2': 5.0, 'O3': 3.0, 'O4': 4.0}
+Field serv TK Elevator {'D1': 9.0, 'D2': 7.0, 'D3': 9.0, 'D4': 8.0, 'D5': 8.0, 'O1': 4.0, 'O2': 5.0, 'O3': 4.0, 'O4': 5.0}
+Field serv Summit Fire & Security {'D1': 8.0, 'D2': 7.0, 'D3': 9.0, 'D4': 8.0, 'D5': 7.0, 'O1': 4.0, 'O2': 5.0, 'O3': 3.0, 'O4': 4.0}
+Field serv Rumble Pest Solutions {'D1': 9.0, 'D2': 7.0, 'D3': 7.0, 'D4': 7.0, 'D5': 5.0, 'O1': 3.0, 'O2': 4.0, 'O3': 3.0, 'O4': 3.0}
+Industrial Shearer Supply {'D1': 8.0, 'D2': 5.0, 'D3': 7.0, 'D4': 4.0, 'D5': 6.0, 'O1': 4.0, 'O2': 5.0, 'O3': 3.0, 'O4': 3.0}
+Industrial Distribution International {'D1': 9.0, 'D2': 7.0, 'D3': 8.0, 'D4': 7.0, 'D5': 7.0, 'O1': 3.0, 'O2': 3.0, 'O3': 2.0, 'O4': 3.0}
+Industrial Painters Supply & Equipment {'D1': 7.0, 'D2': 5.0, 'D3': 5.0, 'D4': 3.0, 'D5': 5.0, 'O1': 5.0, 'O2': 5.0, 'O3': 2.0, 'O4': 5.0}
+Industrial Outdoor Living Supply {'D1': 9.0, 'D2': 6.0, 'D3': 7.0, 'D4': 5.0, 'D5': 6.0, 'O1': 3.0, 'O2': 4.0, 'O3': 3.0, 'O4': 3.0}
+Industrial Supply Logic {'D1': 5.0, 'D2': 4.0, 'D3': 5.0, 'D4': 3.0, 'D5': 5.0, 'O1': 6.0, 'O2': 6.0, 'O3': 5.0, 'O4': 4.0}
+Industrial Autodistribution {'D1': 8.0, 'D2': 5.0, 'D3': 7.0, 'D4': 5.0, 'D5': 6.0, 'O1': 6.0, 'O2': 6.0, 'O3': 4.0, 'O4': 4.0}
+Industrial Century Distribution Systems {'D1': 6.0, 'D2': 4.0, 'D3': 5.0, 'D4': 3.0, 'D5': 5.0, 'O1': 7.0, 'O2': 7.0, 'O3': 6.0, 'O4': 5.0}
+Industrial mSupply {'D1': 8.0, 'D2': 6.0, 'D3': 7.0, 'D4': 6.0, 'D5': 6.0, 'O1': 5.0, 'O2': 5.0, 'O3': 4.0, 'O4': 4.0}
+Constructi FirstCall Mechanical {'D1': 9.0, 'D2': 7.0, 'D3': 8.0, 'D4': 7.0, 'D5': 6.0, 'O1': 4.0, 'O2': 5.0, 'O3': 3.0, 'O4': 4.0}
+Constructi Andersen Commercial Plumbing {'D1': 9.0, 'D2': 8.0, 'D3': 9.0, 'D4': 8.0, 'D5': 6.0, 'O1': 3.0, 'O2': 4.0, 'O3': 3.0, 'O4': 3.0}
+Constructi Cross Country Infrastructure S {'D1': 9.0, 'D2': 7.0, 'D3': 8.0, 'D4': 7.0, 'D5': 6.0, 'O1': 3.0, 'O2': 4.0, 'O3': 3.0, 'O4': 3.0}
+Constructi Latite Roofing and Sheet Metal {'D1': 9.0, 'D2': 7.0, 'D3': 8.0, 'D4': 7.0, 'D5': 6.0, 'O1': 3.0, 'O2': 4.0, 'O3': 3.0, 'O4': 3.0}
+Constructi Koole Contractors {'D1': 9.0, 'D2': 8.0, 'D3': 9.0, 'D4': 8.0, 'D5': 7.0, 'O1': 3.0, 'O2': 3.0, 'O3': 2.0, 'O4': 3.0}
+Constructi Electro-Mechanical {'D1': 9.0, 'D2': 8.0, 'D3': 9.0, 'D4': 8.0, 'D5': 7.0, 'O1': 3.0, 'O2': 4.0, 'O3': 3.0, 'O4': 5.0}
+Constructi Prodigy Commercial HVAC {'D1': 9.0, 'D2': 8.0, 'D3': 8.0, 'D4': 8.0, 'D5': 6.0, 'O1': 4.0, 'O2': 4.0, 'O3': 3.0, 'O4': 4.0}
+Constructi Apple Roofing {'D1': 9.0, 'D2': 7.0, 'D3': 8.0, 'D4': 7.0, 'D5': 5.0, 'O1': 3.0, 'O2': 4.0, 'O3': 3.0, 'O4': 2.0}
+done 25

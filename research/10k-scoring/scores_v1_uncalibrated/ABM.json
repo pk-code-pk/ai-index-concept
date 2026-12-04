@@ -1,0 +1,53 @@
+{
+  "ticker": "ABM",
+  "subscores": {
+    "D1": {
+      "score": 6,
+      "rationale": "Janitorial and maintenance work is physical and labor heavy, but contracts are bid on price and AI-assisted rivals could win bids cheaper.",
+      "quote": "Direct labor costs represented 68% of our total revenue for 2025."
+    },
+    "D2": {
+      "score": 5,
+      "rationale": "Standard facility services are commodity labor, while data center electrical work is a stronger niche; profits could migrate to technology owners.",
+      "quote": "we now offer comprehensive and complementary critical infrastructure solutions for data centers and similar crucial facilities, including electrical testing, electrical switchgear maintenance, breaker testing"
+    },
+    "D3": {
+      "score": 3,
+      "rationale": "The filing says the cost of entry is low and ABM mostly competes with local owner-operated firms, so barriers are thin.",
+      "quote": "The low cost of entry in the facility services business results in a very competitive market."
+    },
+    "D4": {
+      "score": 6,
+      "rationale": "ABM serves clients directly, but most revenue comes from competitive bids where outside platforms or clients could change who wins work.",
+      "quote": "A majority of our revenue is derived from projects requiring competitive bids; however, an invitation to bid is often conditioned upon prior experience, industry expertise, and financial strength."
+    },
+    "D5": {
+      "score": 4,
+      "rationale": "Most agreements can be cancelled by either side on 30 to 90 days notice, though client retention has historically been high.",
+      "quote": "We primarily provide services pursuant to agreements that are cancelable by either party upon 30 to 90 days’ notice."
+    },
+    "O1": {
+      "score": 5,
+      "rationale": "Most work is physical, but scheduling, bidding, workforce management and ABM's modernization program give AI real tasks to improve.",
+      "quote": "In 2021, ABM launched its multiyear ELEVATE transformation and systems modernization plan to strengthen our industry leadership, enhance our core service capabilities, and modernize ABM’s systems, processes, and tools — with a goal of advancing data integrity, technology enablement, and operational consistency"
+    },
+    "O2": {
+      "score": 4,
+      "rationale": "About 92% of the roughly 113,000 employees are frontline workers doing physical tasks, so AI can only improve a small staff and management layer.",
+      "quote": "As of October 31, 2025, our frontline employees represented 92% of our total workforce, while staff and management employees represented the other 8%."
+    },
+    "O3": {
+      "score": 6,
+      "rationale": "ABM says its multiyear systems modernization is only now turning into measurable results, leaving room for AI on top.",
+      "quote": "As this work progresses, ABM is entering a phase of turning modernization efforts into measurable performance improvements across our enterprise."
+    },
+    "O4": {
+      "score": 4,
+      "rationale": "Work is mostly standardized and rules-based, run under standard operating procedures, with limited expert judgment at volume.",
+      "quote": "The sales and marketing teams acquire, nurture, and manage leads through the sales buying process, as well as train personnel on product offerings, sales tools, and proposal systems, all governed by standard operating procedures."
+    }
+  },
+  "summary": "Physical on-site labor and long client relationships give ABM some protection, but low entry costs, bid-driven contracts and cancelable agreements leave it exposed. AI could most help bidding, scheduling and workforce management across its 113,000 employees.",
+  "confidence": "medium",
+  "confidence_reason": "Risk factors confirm low entry barriers and short cancelable contracts, but say nothing about AI, so Opportunity scores rest on labor and operations descriptions."
+}

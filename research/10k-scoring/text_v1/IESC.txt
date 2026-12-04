@@ -1,0 +1,386 @@
+IES Holdings, Inc. (IESC) - Form 10-K for period 2026-09-30, filed 2026-11-20
+https://www.sec.gov/Archives/edgar/data/1048268/000104826826000175/iesc-20260930.htm
+
+=== ITEM 1. BUSINESS ===
+
+ Item 1. 
+ BUSINESS 
+ 3 
+ Item 1A. 
+ RISK FACTORS 
+ 12 
+ Item 1B. 
+ UNRESOLVED STAFF COMMENTS 
+ 22 
+ Item 1C. 
+ CYBERSECURITY 
+ 22 
+ Item 2. 
+ PROPERTIES 
+ 22 
+ Item 3. 
+ LEGAL PROCEEDINGS 
+ 23 
+ Item 4. 
+ MINE SAFETY DISCLOSURES 
+ 23 
+ PART II 
+ Item 5. 
+ MARKET FOR REGISTRANT'S COMMON EQUITY, RELATED STOCKHOLDER MATTERS AND ISSUER PURCHASES OF EQUITY SECURITIES 
+ 24 
+ Item 7. 
+ MANAGEMENT'S DISCUSSION AND ANALYSIS OF FINANCIAL CONDITION AND RESULTS OF OPERATIONS 
+ 26 
+ Item 7A. 
+ QUANTITATIVE AND QUALITATIVE DISCLOSURES ABOUT MARKET RISK 
+ 38 
+ Item 8. 
+ FINANCIAL STATEMENTS AND SUPPLEMENTARY DATA 
+ 40 
+ Item 9. 
+ CHANGES IN AND DISAGREEMENTS WITH ACCOUNTANTS ON ACCOUNTING AND FINANCIAL DISCLOSURE 
+ 72 
+ Item 9A. 
+ CONTROLS AND PROCEDURES 
+ 72 
+ Item 9B. 
+ OTHER INFORMATION 
+ 73 
+ PART III 
+ Item 10. 
+ DIRECTORS, EXECUTIVE OFFICERS AND CORPORATE GOVERNANCE 
+ 74 
+ Item 11. 
+ EXECUTIVE COMPENSATION 
+ 74 
+ Item 12. 
+ SECURITY OWNERSHIP OF CERTAIN BENEFICIAL OWNERS AND MANAGEMENT AND RELATED STOCKHOLDER MATTERS 
+ 74 
+ Item 13. 
+ CERTAIN RELATIONSHIPS AND RELATED TRANSACTIONS, AND DIRECTOR INDEPENDENCE 
+ 74 
+ Item 14. 
+ PRINCIPAL ACCOUNTANT FEES AND SERVICES 
+ 74 
+ PART IV 
+ Item 15. 
+ EXHIBITS, FINANCIAL STATEMENT SCHEDULES 
+ 75 
+ SIGNATURES 
+ 79 
+ PART I 
+ DEFINITIONS 
+ In this Annual Report on Form 10-K, the words “IES”, the “Company”, the “Registrant”, “we”, “our”, “ours” and “us” refer to IES Holdings, Inc. and, except as otherwise specified herein, to our subsidiaries. 
+ DISCLOSURE REGARDING FORWARD-LOOKING STATEMENTS 
+ This Annual Report on Form 10-K includes certain statements that may be deemed “forward-looking statements” within the meaning of Section 27A of the Securities Act of 1933, as amended, and Section 21E of the Securities Exchange Act of 1934, as amended, all of which are based upon various estimates and assumptions that the Company believes to be reasonable as of the date hereof. In some cases, you can identify forward-looking statements by terminology such as “may,” “will,” “could,” “should,” “expect,” “plan,” “project,” “intend,” “anticipate,” “believe,” “seek,” “estimate,” “predict,” “potential,” “pursue,” “target,” “continue,” the negative of such terms or other comparable terminology. These statements involve risks and uncertainties that could cause the Company’s actual future outcomes to differ materially from those set forth in such statements. Such risks and uncertainties include, but are not limited to: 
+ • a general reduction in the demand for our products or services; 
+ • changes in general economic conditions, including supply chain constraints, high rates of inflation, changes in consumer sentiment, elevated interest rates, and market disruptions resulting from a number of factors, including deterioration of global trade relationships, geo-political conflicts or political unrest; 
+ • competition in the industries in which we operate, both from third parties and former employees, which could result in the loss of one or more customers or lead to lower margins on new projects; 
+ • the use of estimates in placing bids on fixed price contracts, variations from estimated contract costs, our ability to successfully manage and execute projects, the cost and availability of qualified labor and the ability to maintain positive labor relations, and our ability to pass along increases in the cost of commodities used in our business, in particular, copper, aluminum, steel, fuel, electronic components and certain plastics; 
+ • our ability to enter into, and the terms of, future contracts; 
+ • the existence of a small number of customers from whom we derive a meaningful portion of our revenues; 
+ • reliance on third parties, including subcontractors and suppliers, to complete our projects; 
+ • the inability to carry out plans and strategies as expected, including the inability to identify and complete acquisitions that meet our investment criteria in furtherance of our corporate strategy, or the subsequent underperformance of those acquisitions; 
+ • challenges integrating new businesses into the Company or new types of work, products or processes into our segments; 
+ • backlog that may not be realized or may not result in profits; 
+ • failure to adequately recover on contract change orders or claims against customers; 
+ • closures or sales of our facilities resulting in significant future charges, including potential warranty losses or other unexpected liabilities, or a significant disruption of our operations; 
+ • the impact of future epidemics or pandemics on our business, including the potential for new or continued job site closures or work stoppages, supply chain disruptions, delays in awarding new project bids, construction delays, reduced demand for our services, delays in our ability to collect from our customers, or illness of management or other employees; 
+ • an increased cost of surety bonds affecting margins on work and the potential for our surety providers to refuse bonding or require additional collateral at their discretion; 
+ • the impact of seasonality, adverse weather conditions, and climate change; 
+ • fluctuations in operating activity due to factors such as cyclicality, downturns in levels of construction or the data center or housing markets, and differing regional economic conditions; 
+ • difficulties in managing our billings and collections; 
+ • accidents resulting from the physical hazards associated with our work and the potential for accidents; 
+ 1 
+ • the possibility that our current insurance coverage may not be adequate or that we may not be able to obtain policies at acceptable rates; 
+ • the effect of litigation, claims and contingencies, including warranty losses, damages or other latent defect claims in excess of our existing reserves and accruals; 
+ • costs and liabilities under existing or potential future laws and regulations, including those laws and regulations related to the environment and climate change, as well as the inability to transfer, renew and obtain electrical and other professional licenses; 
+ • interruptions to our information systems and cyber security or data breaches; 
+ • expenditures to conduct environmental remediation activities required by certain environmental laws and regulations; 
+ • loss of key personnel, ineffective transition of new management, or general labor constraints; 
+ • credit and capital market conditions, including changes in interest rates that affect the cost of construction financing and mortgages, and the inability of some of our customers to obtain sufficient financing at acceptable rates, which could lead to project delays or cancellations; 
+ • limitations on our ability to access capital markets and generate cash from operations to fund our working capital needs and capital expenditures, to complete acquisitions, and for debt service; 
+ • the impact on our effective tax rate or cash paid for taxes from changes in tax positions we have taken or changes in tax laws; 
+ • difficulty in fulfilling the covenant terms of our credit facility, including liquidity, and other financial requirements, which could result in a default and acceleration of any indebtedness under such credit facility; 
+ • reliance on certain estimates and assumptions that may differ from actual results in the preparation of our financial statements and the impacts of new accounting, control and operating procedures resulting from new accounting pronouncements; 
+ • uncertainties inherent in the use of percentage-of-completion accounting, which could result in the reduction or elimination of previously recorded revenues and profits; 
+ • the recognition of potential goodwill, long-lived assets and other investment impairments; 
+ • the existence of a controlling shareholder, who has the ability to take action not aligned with other shareholders or to dispose of all or a significant portion of the shares of our common stock it holds, which may trigger certain change of control provisions in a number of our material agreements, including our financing and surety arrangements and our executive severance plan; 
+ • the relatively low trading volume of our common stock, which could increase the volatility of our stock price and could make it more difficult for shareholders to sell a substantial number of shares for the same price at which shareholders could sell a smaller number of shares; 
+ • the possibility that we issue additional shares of common stock, preferred stock or convertible securities that will dilute the percentage ownership interest of existing stockholders and may dilute the value per share of our common stock; 
+ • the potential for substantial sales of our common stock, which could adversely affect our stock price; 
+ • the impact of increasing scrutiny and changing expectations from investors and customers, or new or changing regulations, with respect to risks related to climate change or environmental impacts of our operations; 
+ • the cost or effort required for our shareholders to bring certain claims or actions against us, as a result of our designation of the Court of Chancery of the State of Delaware as the sole and exclusive forum for certain types of actions and proceedings; and 
+ • the possibility that our internal controls over financial reporting and our disclosure controls and procedures may not prevent all possible errors that could occur. 
+ You should understand that the foregoing, as well as other risk factors discussed in this document, including those listed in Part I, Item 1A. “ Risk Factors ” of this Annual Report on Form 10-K could cause future outcomes to differ materially from those experienced previously or those expressed in such forward-looking statements. We undertake no obligation to publicly update or revise any information, including information concerning our controlling shareholder, borrowing availability or cash position, or any forward-looking statements to reflect events or circumstances that may arise after the date of this report. Forward-looking statements are provided in this Annual Report on Form 10-K pursuant to the safe harbor established under the Private Securities Litigation Reform Act of 1995 and should be evaluated in the context of the estimates, assumptions, uncertainties and risks described herein. 
+ 2 
+ Item 1. Business 
+ OVERVIEW 
+ IES Holdings, Inc. designs and installs integrated electrical and technology systems and provides infrastructure solutions and services to a variety of end markets, including data centers, residential housing and commercial and industrial facilities. Our operations are organized into four business segments, based upon the nature of our services: 
+ • Commercial & Industrial – Provider of electrical and mechanical design, construction, and maintenance services to the commercial and industrial markets in various regional markets and nationwide in certain areas of expertise, such as data centers and the power infrastructure market. 
+ • Communications – Nationwide provider of technology infrastructure services, including the design, build, and maintenance of the communications infrastructure within data centers for co-location and managed hosting customers, for both large corporations and independent businesses. 
+ • Infrastructure Solutions – Provider of electro-mechanical solutions for industrial operations, including apparatus repair and custom-engineered solutions, such as generator enclosures used in data centers and other industrial applications. 
+ • Residential – Regional provider of electrical installation services for single-family housing and multi-family apartment complexes, as well as heating, ventilation and air conditioning (HVAC) and plumbing installation services in certain markets. 
+ While sharing common goals and values, each of the Company’s segments manages its own day-to-day operations. Our corporate office is focused on significant capital allocation decisions, investment activities and selection of segment leadership. The corporate office also assists with strategic and operational improvement initiatives, talent development, sharing of best practices across the organization and the establishment and monitoring of risk management practices within our segments. 
+ IES Holdings, Inc. is a Delaware corporation established in 1997 and headquartered in Houston, Texas, with an executive office in Greenwich, Connecticut. 
+ CORPORATE STRATEGY 
+ We seek to create shareholder value through a focus on the following strategic priorities: 
+ • distinguishing ourselves in the marketplace as a provider of solutions to our customers with the expertise, resources and scale to handle large, complex projects in challenging locations; 
+ • improving operating margins and generating free cash flow; 
+ • hiring, training, retaining and effectively deploying a skilled workforce with a focus on safety and quality, and 
+ • growing our business through increasing our market share, geographic and market expansion and deploying capital to add to our capabilities and capacity to serve our customers. 
+ As we further these strategies by investing in our existing businesses and completing acquisitions, we primarily seek to acquire businesses that strategically complement our existing business segments. In addition, we may seek to acquire or invest in stand-alone platform companies based in North America. In evaluating potential acquisition candidates, we seek to invest in businesses with, among other characteristics: 
+ • proven management with a willingness to continue post-acquisition; 
+ • low technological and/or product obsolescence risk; 
+ • established market position and sustainable competitive advantages; and 
+ • strong cash flow characteristics. 
+ We believe that acquisitions provide an opportunity to expand into new or related services, products, end markets or geographic areas and diversify our revenue and profit streams. While we may use acquisitions to build our presence in the industries we serve, we will also consider potential acquisitions in other industries, which could result in changes in our operations from those historically conducted by us. 
+ 3 
+ OPERATING SEGMENTS 
+ The Company’s reportable segments consist of the consolidated business segments identified above, which offer different services and are managed separately. The table below describes the percentage of our total revenues attributable to each of our four segments over each of the last three years (percentage columns may not add due to rounding): 
+ Year Ended September 30, 
+ 2026 2025 2024 
+ $ % $ % $ % 
+ (Dollars in thousands, Percentage of revenues) 
+ Commercial & Industrial $ 746,697 16.7 % $ 427,735 12.7 % $ 367,948 12.8 % 
+ Communications 1,688,453 37.7 % 1,140,640 33.8 % 776,474 26.9 % 
+ Infrastructure Solutions 826,626 18.5 % 498,724 14.8 % 351,096 12.2 % 
+ Residential 1,216,139 27.2 % 1,304,369 38.7 % 1,388,840 48.2 % 
+ Total Consolidated $ 4,477,915 100.0 % $ 3,371,468 100.0 % $ 2,884,358 100.0 % 
+ For additional financial information by segment, see Note 11, “Operating Segments” in the notes to our Consolidated Financial Statements. 
+ Commercial & Industrial 
+ Business Description 
+ Our Commercial & Industrial segment provides electrical and mechanical design, service, and construction services to commercial, industrial and mission-critical markets. Our construction services range from the initial planning and procurement to installation and start-up and are offered to a variety of new and remodel construction projects, ranging from the construction of data centers, industrial facilities and office buildings to transmission and distribution projects. Our design services range from budget assistance to providing design-build and LEED (Leadership in Energy & Environmental Design) solutions to our end customers. Our maintenance and emergency services include critical plant shutdown, troubleshooting, emergency testing, preventative maintenance, and constant presence. We also provide mechanical services such as maintenance agreements, installation, or replacement of mechanical equipment for commercial and industrial facilities. 
+ This segment serves a diverse portfolio of end markets, including data centers, manufacturing and industrial facilities, commercial office buildings, educational and institutional campuses, mixed-use commercial and residential developments, municipal infrastructure projects, and healthcare facilities. The Commercial & Industrial segment consists of 23 locations, including the segment headquarters in Houston, Texas. Geographically, these locations cover Texas, Nebraska, Oregon, Wisconsin, and the Southeast and Mid-Atlantic regions, with a significant portion of our workforce traveling to projects outside these locations. 
+ Industry Overview 
+ Given the diverse end markets of our Commercial & Industrial customers, which include both commercial buildings, such as data centers, offices, healthcare facilities and schools, and industrial projects, such as power, agricultural and food processing, and heavy manufacturing facilities, we are subject to many trends within the construction industry. In general, demand for our Commercial & Industrial services is driven by construction and renovation activity levels, economic growth, and availability of bank or other financing. Due to economic, technological or other factors, there can be no assurance that construction and demand will increase. 
+ Sales and Marketing 
+ Our sales focus varies by location but is primarily based upon regional and local relationships and a demonstrated expertise in certain areas, such as data center, heavy industrial, design-build, agricultural, or transmission and distribution. Our maintenance and certain renovation and upgrade work tends to be either recurring or experience lower sensitivity to economic cycles, or both. A significant portion of our larger projects is awarded from long-term, repeat customers. From time to time, we are contracted on projects with completion times extending beyond one year or over several years, which are generally more complex and difficult to estimate. 
+ Competition 
+ The electrical and mechanical contracting services industry is generally highly competitive and includes a number of regional or small privately-held local firms. Traditionally, competitors in certain parts of this market have faced few barriers to entry. Therefore, we seek to pursue projects where our access to capital, large, mobile workforce and expertise provide a competitive advantage. 
+ Industry expertise, project size, location and past performance determine our bidding strategy, the level of involvement from competitors and our level of success in bidding for new work. Our primary advantages vary by location and market, but mostly are 
+ 4 
+ based upon local individual relationships with key customers or a demonstrated industry expertise. Additionally, due to the size of many of our projects, our financial resources help us compete effectively against local competitors. 
+ Seasonality and Quarterly Fluctuations 
+ The effects of seasonality on our Commercial & Industrial business are not significant, as most of our work generally is performed inside structures protected from the weather. However, we do perform some work outdoors, which can be affected by the weather. Most of our service and maintenance business is also generally not affected by seasonality. However, the construction industry has historically been highly cyclical. Our volume of business may be adversely affected by declines in construction projects resulting from adverse regional or national economic conditions. Quarterly results may also be materially affected by the timing of new construction projects. Accordingly, operating results for any fiscal period are not necessarily indicative of results that may be achieved for any subsequent fiscal period. 
+ Communications 
+ Business Description 
+ Originally established in 1984, our Communications segment is a leading provider of network infrastructure solutions for data centers and other mission critical environments. Our services include the design, installation and maintenance of network infrastructure for leading and recognizable global technology, social networking and e-commerce brands, including many Fortune 100 and 500 corporations. We serve a variety of industries and end markets, including data centers for co-location and managed hosting customers; corporate, educational, financial, hospitality and healthcare buildings; e-commerce distribution centers; and high-tech manufacturing facilities. We also provide the design and installation of audio/visual, telephone, fire, wireless access and intrusion alarm systems, as well as design/build, service and maintenance of data network systems. We perform services across the United States from our 44 offices, which includes the segment headquarters located in Tempe, Arizona, and also provide dedicated onsite teams at our customers’ sites. 
+ Industry Overview 
+ Our Communications segment is driven by demand for computing and storage resources as a result of technology advancements and obsolescence and changes in data consumption patterns. Demand in the data center market remains strong, and we continue to provide technology infrastructure services for applications such as data centers, distribution centers, and high-tech manufacturing facilities. As technology evolves, we are focused on expanding our capabilities as an integrator of audio-visual, distributed antenna systems and other building technology offerings, which continue to experience strong demand. At September 30, 2026, our Communications business has a record level of backlog. However, if customers in our end markets reduce their capital budgets due to economic, technological, regulatory or other factors, this could result in a decrease in activity for our Communications segment. While demand remains strong across our key end markets, the pace of growth in this business may also be slowed by the availability of labor. 
+ Sales and Marketing 
+ Our sales strategy relies on a concentrated business development effort, with centralized marketing programs and direct end-customer communications and relationships. Due to the mission critical nature of the facilities we service, our end-customers significantly rely upon our past performance record, technical expertise and specialized knowledge. A significant portion of our Communications business volume is generated from long-term, repeat customers, some of whom use IES as a preferred provider for major projects. 
+ Our long-term strategy is to improve our position as a preferred solutions and services provider to large national corporations and strategic local companies. Key elements of our long-term strategy include continued investment in our employees’ technical expertise and expansion of our ability to serve our customers by providing solutions to the challenges of increasingly larger and more complex projects, as well as opportunistic acquisitions of businesses that serve our markets, consistent with our stated corporate strategy. 
+ Competition 
+ Our competition consists of both large national or regional competitors and small, privately owned contractors who generally have limited access to capital. We compete on quality of service and/or price and seek to emphasize our ability to effectively deploy a skilled workforce to meet our customers' needs in a market facing increasing labor constraints, as well as our financial capabilities and long history of delivering high-quality solutions to our customers. 
+ Seasonality and Quarterly Fluctuations 
+ The effects of seasonality on our Communications business are not significant, as work generally is performed inside structures protected from the weather. Our service and maintenance business is also generally not affected by seasonality. However, communications infrastructure spending has historically been highly cyclical. Our volume of business may be adversely affected by declines in projects resulting from adverse regional or national economic conditions. Quarterly results may also be materially affected by the timing of new construction projects. Accordingly, operating results for any fiscal period are not necessarily indicative of results that may be achieved for any subsequent fiscal period. 
+ 5 
+ Infrastructure Solutions 
+ Business Description 
+ Our Infrastructure Solutions segment delivers electro-mechanical solutions that support the performance, reliability, and evolving needs of industrial operations across domestic and international customers. Through our custom engineered solutions business, we provide specialized engineering, manufacturing, and fabrication capabilities, including custom commercial and industrial generator enclosures, custom-engineered power distribution equipment, metal enclosed bus duct solutions used in power distribution, and structural steel fabrication and services. Our Industrial Services business provides maintenance, repair, manufacturing, and remanufacturing solutions designed to enhance equipment performance and extend the life of critical assets, including alternating current (AC) and direct current (DC) electric motors and generators, power generating and distribution equipment, industrial lifting magnets, and natural gas-powered engines, compressors, and related gas production equipment, as well as railroad main and auxiliary generators, main alternators, and traction motors. Together, our broad capabilities, technical expertise, and nationwide resources position IES Infrastructure as a trusted partner for engineered solutions, specialized manufacturing, and lifecycle service solutions across a wide range of critical industrial applications. 
+ This segment serves the data center, utility, oilfield, petrochemical, pipeline, power generation, pulp and paper, steel, railroad, marine, wind energy, mining, automotive, and scrap yards industries. Our Infrastructure Solutions segment is comprised of 18 locations in Alabama, Georgia, Illinois, Indiana, Louisiana, Ohio, Oklahoma, Pennsylvania, South Carolina, Texas, West Virginia, and Wisconsin, and is headquartered in Massillon, Ohio. 
+ Industry Overview 
+ With a diverse customer base spanning a wide range of industrial and infrastructure end markets, Infrastructure Solutions is well positioned to serve the evolving needs of industries driven by modernization, reliability, and increasing power demands. Demand for our solutions and services is supported by continued growth in high-demand industries such as data centers and other critical power applications, increased outsourcing of maintenance and repair services, equipment utilization and investment across heavy industrial facilities, and ongoing capital and maintenance requirements within the railroad and mass transit sectors. Additional opportunities are driven by continued investment in the modernization of the United States’ aging energy and industrial infrastructure, the need for dependable critical power generation and distribution solutions, and growing requirements for electrical or pipeline infrastructure improvements. Together, these market dynamics, along with current economic conditions, continue to create opportunities for Infrastructure Solutions to deliver specialized expertise, engineered solutions, and service capabilities our customers need to operate reliably and efficiently. 
+ Sales and Marketing 
+ Our sales strategy is built on strong customer relationships, local market expertise, and strategic partnerships, supported by sales professionals across our operating locations and a network of independent sales representatives. Our custom-engineered power distribution, metal-enclosed bus system and generator enclosure solutions and services are primarily delivered in partnership with an original equipment manufacturer (“OEM”) or to an engineering, procurement and construction firm on behalf of the end-user. Regarding our apparatus repair services, the majority of our customers are located within a 200-mile radius of our facilities, and we believe our strategically located service facilities enable us to rapidly address and respond to the needs of our customers. Our long-term strategy is to strengthen our leadership in custom-engineered power distribution, metal enclosed bus systems, generator enclosures and structural steel fabrication while becoming the preferred solutions provider of outsourced electro-mechanical services, repairs, and manufacturing to our target markets. 
+ Competition 
+ Infrastructure Solutions operates in a diverse and competitive marketplace ranging from specialized local service providers to large, domestic and international manufacturers and distributors. Our Custom Engineered Solutions businesses differentiate themselves through our specialized solution capabilities, strategic geographic proximity to customer operations, and our ability to develop and deliver high-quality, customized solutions that address each customer's unique operational and technical challenges. Within Industrial Services, our businesses compete on capabilities, responsiveness, service, quality, technical expertise and price. Our broad portfolio of capabilities, multi-location footprint, commitment to quality, strong technical support, customer-focused service, and financial resources provide a competitive foundation for delivering reliable, comprehensive solutions across the markets we serve. 
+ Seasonality and Quarterly Fluctuations 
+ Infrastructure Solutions’ revenues from its custom-engineered generator enclosures, fabricated structural steel and bus systems are influenced by the timing and progression of customer capital spending projects. Industrial services revenues may also vary based on scheduled customer facility outages and, for outdoor projects, weather conditions. Seasonality does not have a significant overall impact on revenues in its industrial services business. As a result of project timing and other operational factors, Infrastructure 
+ 6 
+ Solutions’ quarterly results may fluctuate, and the performance in one fiscal quarter may not be indicative of results of any other quarter or of the full fiscal year. 
+ Residential 
+ Business Description 
+ Originally established in 1973, our Residential segment is a leading provider of electrical installation services for single-family housing and multi-family apartment complexes, as well as HVAC and plumbing installation services in certain markets, and cable television installations for residential and light commercial applications. The Residential segment is made up of 88 total locations, which include the segment headquarters in Sugar Land, Texas. These locations geographically cover the Sun-Belt, Western, Mid-Atlantic, Midwest and Northeastern regions of the United States. 
+ Industry Overview 
+ Our Residential business is closely correlated to the single and multi-family housing market. Demand for both single-family and multi-family housing decreased over the last fiscal year, as consumers continued to face housing affordability difficulties as a result of elevated mortgage rates and the impacts of inflation on materials and labor costs. We expect continued demand challenges in the single-family housing market during fiscal 2027. While we still expect strong demand for new single-family housing to return over the longer-term, the timing of any improvement in this market remains uncertain. In our multi-family business, prolonged elevated interest rates and tighter lending conditions for project owners have resulted in a decline in revenue throughout fiscal 2025 and 2026. During 2026, our backlog has stabilized, which we expect will lead to a stabilization in our multi-family revenue for fiscal 2027. 
+ Sales and Marketing 
+ Demand for our Residential services is highly dependent on the number of single-family and multi-family home starts in the markets we serve. Although we operate in multiple states, the majority of our single-family revenues are derived from services provided in Texas and Florida. The majority of our multi-family revenue is earned in Texas and across the Midwest, Mid-Atlantic and Southeast regions. Our sales efforts include a variety of strategies, including a concentrated focus on national and regional homebuilders and multi-family developers and a local sales strategy for single and multi-family housing projects. A significant portion of our Residential business volume is generated from long-term, repeat customers, some of whom use IES as a preferred provider for major projects. 
+ Our long-term strategy is to continue to be a leading provider of electrical services to the residential market, and to continue to expand our offerings of plumbing and HVAC services into markets where we previously offered only electrical services, while also expanding all service offerings into new geographic markets. The key elements of our long-term strategy include a continued focus on maintaining a low and variable cost structure and cash generation, allowing us to effectively scale according to the housing cycle, and to opportunistically increase our market share. 
+ Competition 
+ Our competition primarily consists of small, privately owned contractors who generally have limited access to capital. We believe that we have a competitive advantage over these smaller competitors due to our key employees’ long-standing customer relationships, our financial capabilities, our employee training program, and our local market knowledge and competitive pricing. There are few barriers to entry for electrical contracting services in the residential markets. 
+ Seasonality and Quarterly Fluctuations 
+ Results of operations from our Residential segment can be seasonal, depending on weather trends, with typically higher revenues generated during spring and summer and lower revenues during fall and winter. In addition, the construction industry has historically been highly cyclical. Our volume of business may be adversely affected by declines in multi-family occupancy rates as well as single-family housing starts within our operational footprint. Quarterly results may also be materially affected by the timing of new construction projects. Accordingly, operating results for any fiscal period are not necessarily indicative of results that may be achieved for any subsequent fiscal period. 
+ DBM ACQUISITION 
+ Effective October 5, 2026, we completed our acquisition of 100% of the common stock of DBM Global Inc. (“DBM Global”), a vertically integrated structural steel fabrication, erection and industrial services platform, for total consideration of approximately $691 million, consisting of $545 million of cash and 430,974 shares of IES common stock valued at the transaction close on October 5, 2026. Headquartered in Phoenix, Arizona, DBM Global operates through a family of established brands, including Schuff Steel, Banker Steel, GrayWolf, DBM Vircon and Aitken, with approximately 4,000 employees and more than 2 million square feet of fabrication and operating facilities across the United States. DBM Global provides engineering, fabrication, erection and industrial construction services across commercial, industrial, data center, stadium and infrastructure end markets and has supplied structural 
+ 7 
+ steel and erection services to many of the country’s most recognizable projects. DBM Global now operates as IES’s new Structural business. 
+ SOURCES OF SUPPLY 
+ The raw materials and components we use within our segments include, but are not limited to, electrical fixtures and system components, fiber optic cable, copper, aluminum, raw steel, and certain plastics. These raw materials and components are generally available from a variety of domestic suppliers at competitive prices. Delivery times are typically short for most raw materials and standard components, but during periods of peak demand, may extend to one month or more. Orders for certain equipment such as electrical switch gear and power generators have experienced lead times of several months or more. Fluctuations in lead times in sourcing certain components may lead to project inefficiencies resulting from schedule extensions. We are also exposed to increases in the prices of certain commodities. Our strategy to reduce commodity cost exposure includes early buying of commodities for particular projects or general inventory, as well as including escalation and escape provisions in project bids, quotes and contracts wherever possible. However, such protections are not included in every contract or project, and in such cases, we may not be fully reimbursed for increases in commodity prices by our customers and may be exposed to commodity price volatility on longer-term projects where we have prepaid for commodities. 
+ RISK MANAGEMENT 
+ The primary risks in our existing operations include project bidding and management, bodily injury, property and environmental damage, and construction defects. We monitor project bidding and management practices at various levels within the Company. We maintain insurance policies for automobile, general liability including construction defects, third-party health, bodily injury and property damage, as well as pollution coverage and workers’ compensation coverage, which we consider appropriate to insure against these risks. Our third-party insurance is subject to deductibles for which we establish reserves. In light of these risks, we are also committed to a strong safety and environmental compliance culture. We have a robust safety program, and seek to maintain standardized safety and environmental policies and procedures. We are also subject to cyber security and information theft risks in our operations, which we seek to manage through a cyber and information security program, training and insurance coverage. Given the dynamic and evolving nature of cyber threats, we cannot be assured that we are protected against all such threats. 
+ In the electrical contracting industry, our ability to post surety bonds provides us with an advantage over competitors that are smaller or have fewer financial resources. We believe that the strength of our balance sheet, as well as a good relationship with our bonding providers, enhances our ability to obtain adequate financing and surety bonds, although there can be no assurance that surety bonding coverage will be available when we need it. 
+ For a further discussion of our risks, please refer to Item 1A. “ Risk Factors ” of this Annual Report on Form 10-K. 
+ CUSTOMERS 
+ We have a diverse customer base. During the year ended September 30, 2026 and 2025, no single customer accounted for more than 10% of our consolidated revenues. One customer at our Residential segment accounted for 12.0% of our consolidated revenues and no other customer accounted for more than 10% of our consolidated revenues during the year ended September 30, 2024. We emphasize developing and maintaining relationships with our customers by providing superior, high-quality service. Management at each of our segments is responsible for determining sales strategies and sales activities. 
+ CONTROLLING SHAREHOLDER 
+ A majority of our outstanding common stock is owned by Tontine Associates, L.L.C. ("Tontine Associates") and its affiliates (collectively, “Tontine”). Tontine owns approximately 52 percent of our outstanding common stock based on a Schedule 13D/A filed by Tontine with the United States Securities and Exchange Commission (the "SEC") on October 6, 2026, and the Company's shares outstanding as of November 16, 2026. As a result, Tontine can control most of our affairs, including most actions requiring the approval of shareholders, such as the approval of any potential merger or sale of all or substantially all of the Company's assets or business segments, or the Company itself. Most of Tontine’s shares are registered for resale on a resale shelf registration statement filed by the Company with the SEC. Tontine’s sale of all or a significant portion of its shares could result in a change of control of the Company, which would trigger the change of control provisions in a number of our material agreements, including our credit agreement, bonding agreements with our sureties and our executive severance plan. For more information, see Note 3, “Controlling Shareholder” in the notes to our Consolidated Financial Statements. 
+ 8 
+ REMAINING PERFORMANCE OBLIGATIONS AND BACKLOG 
+ Remaining performance obligations represent the unrecognized revenue value of our contract commitments. While backlog is not a defined term under accounting principles generally accepted in the United States of America ("GAAP"), it is a common measurement used in our industry, and we believe it improves our ability to forecast future results and identify operating trends that may not otherwise be apparent. Backlog is a measure of revenue that we expect to recognize from work that has yet to be performed on uncompleted contracts and from work that has been contracted but has not started, exclusive of short-term projects. While all of our backlog is supported by documentation from customers, backlog is not a guarantee of future revenues, as contractual commitments may change and our performance may vary. Not all of our work is performed under contracts included in backlog; for example, most of the apparatus repair work that is completed by our Infrastructure Solutions segment is performed under master service agreements on an as-needed basis. Additionally, electrical installation services for single-family housing at our Residential segment are completed on a short-term basis and are therefore excluded from backlog. In our Communications segment, we have a significant amount of shorter duration projects that can be substantially completed within a quarter. The table below summarizes our remaining performance obliga
+
+=== ITEM 1A. RISK FACTORS (first part) ===
+
+ Item 1A. 
+ RISK FACTORS 
+ 12 
+ Item 1B. 
+ UNRESOLVED STAFF COMMENTS 
+ 22 
+ Item 1C. 
+ CYBERSECURITY 
+ 22 
+ Item 2. 
+ PROPERTIES 
+ 22 
+ Item 3. 
+ LEGAL PROCEEDINGS 
+ 23 
+ Item 4. 
+ MINE SAFETY DISCLOSURES 
+ 23 
+ PART II 
+ Item 5. 
+ MARKET FOR REGISTRANT'S COMMON EQUITY, RELATED STOCKHOLDER MATTERS AND ISSUER PURCHASES OF EQUITY SECURITIES 
+ 24 
+ Item 7. 
+ MANAGEMENT'S DISCUSSION AND ANALYSIS OF FINANCIAL CONDITION AND RESULTS OF OPERATIONS 
+ 26 
+ Item 7A. 
+ QUANTITATIVE AND QUALITATIVE DISCLOSURES ABOUT MARKET RISK 
+ 38 
+ Item 8. 
+ FINANCIAL STATEMENTS AND SUPPLEMENTARY DATA 
+ 40 
+ Item 9. 
+ CHANGES IN AND DISAGREEMENTS WITH ACCOUNTANTS ON ACCOUNTING AND FINANCIAL DISCLOSURE 
+ 72 
+ Item 9A. 
+ CONTROLS AND PROCEDURES 
+ 72 
+ Item 9B. 
+ OTHER INFORMATION 
+ 73 
+ PART III 
+ Item 10. 
+ DIRECTORS, EXECUTIVE OFFICERS AND CORPORATE GOVERNANCE 
+ 74 
+ Item 11. 
+ EXECUTIVE COMPENSATION 
+ 74 
+ Item 12. 
+ SECURITY OWNERSHIP OF CERTAIN BENEFICIAL OWNERS AND MANAGEMENT AND RELATED STOCKHOLDER MATTERS 
+ 74 
+ Item 13. 
+ CERTAIN RELATIONSHIPS AND RELATED TRANSACTIONS, AND DIRECTOR INDEPENDENCE 
+ 74 
+ Item 14. 
+ PRINCIPAL ACCOUNTANT FEES AND SERVICES 
+ 74 
+ PART IV 
+ Item 15. 
+ EXHIBITS, FINANCIAL STATEMENT SCHEDULES 
+ 75 
+ SIGNATURES 
+ 79 
+ PART I 
+ DEFINITIONS 
+ In this Annual Report on Form 10-K, the words “IES”, the “Company”, the “Registrant”, “we”, “our”, “ours” and “us” refer to IES Holdings, Inc. and, except as otherwise specified herein, to our subsidiaries. 
+ DISCLOSURE REGARDING FORWARD-LOOKING STATEMENTS 
+ This Annual Report on Form 10-K includes certain statements that may be deemed “forward-looking statements” within the meaning of Section 27A of the Securities Act of 1933, as amended, and Section 21E of the Securities Exchange Act of 1934, as amended, all of which are based upon various estimates and assumptions that the Company believes to be reasonable as of the date hereof. In some cases, you can identify forward-looking statements by terminology such as “may,” “will,” “could,” “should,” “expect,” “plan,” “project,” “intend,” “anticipate,” “believe,” “seek,” “estimate,” “predict,” “potential,” “pursue,” “target,” “continue,” the negative of such terms or other comparable terminology. These statements involve risks and uncertainties that could cause the Company’s actual future outcomes to differ materially from those set forth in such statements. Such risks and uncertainties include, but are not limited to: 
+ • a general reduction in the demand for our products or services; 
+ • changes in general economic conditions, including supply chain constraints, high rates of inflation, changes in consumer sentiment, elevated interest rates, and market disruptions resulting from a number of factors, including deterioration of global trade relationships, geo-political conflicts or political unrest; 
+ • competition in the industries in which we operate, both from third parties and former employees, which could result in the loss of one or more customers or lead to lower margins on new projects; 
+ • the use of estimates in placing bids on fixed price contracts, variations from estimated contract costs, our ability to successfully manage and execute projects, the cost and availability of qualified labor and the ability to maintain positive labor relations, and our ability to pass along increases in the cost of commodities used in our business, in particular, copper, aluminum, steel, fuel, electronic components and certain plastics; 
+ • our ability to enter into, and the terms of, future contracts; 
+ • the existence of a small number of customers from whom we derive a meaningful portion of our revenues; 
+ • reliance on third parties, including subcontractors and suppliers, to complete our projects; 
+ • the inability to carry out plans and strategies as expected, including the inability to identify and complete acquisitions that meet our investment criteria in furtherance of our corporate strategy, or the subsequent underperformance of those acquisitions; 
+ • challenges integrating new businesses into the Company or new types of work, products or processes into our segments; 
+ • backlog that may not be realized or may not result in profits; 
+ • failure to adequately recover on contract change orders or claims against customers; 
+ • closures or sales of our facilities resulting in significant future charges, including potential warranty losses or other unexpected liabilities, or a significant disruption of our operations; 
+ • the impact of future epidemics or pandemics on our business, including the potential for new or continued job site closures or work stoppages, supply chain disruptions, delays in awarding new project bids, construction delays, reduced demand for our services, delays in our ability to collect from our customers, or illness of management or other employees; 
+ • an increased cost of surety bonds affecting margins on work and the potential for our surety providers to refuse bonding or require additional collateral at their discretion; 
+ • the impact of seasonality, adverse weather conditions, and climate change; 
+ • fluctuations in operating activity due to factors such as cyclicality, downturns in levels of construction or the data center or housing markets, and differing regional economic conditions; 
+ • difficulties in managing our billings and collections; 
+ • accidents resulting from the physical hazards associated with our work and the potential for accidents; 
+ 1 
+ • the possibility that our current insurance coverage may not be adequate or that we may not be able to obtain policies at acceptable rates; 
+ • the effect of litigation, claims and contingencies, including warranty losses, damages or other latent defect claims in excess of our existing reserves and accruals; 
+ • costs and liabilities under existing or potential future laws and regulations, including those laws and regulations related to the environment and climate change, as well as the inability to transfer, renew and obtain electrical and other professional licenses; 
+ • interruptions to our information systems and cyber security or data breaches; 
+ • expenditures to conduct environmental remediation activities required by certain environmental laws and regulations; 
+ • loss of key personnel, ineffective transition of new management, or general labor constraints; 
+ • credit and capital market conditions, including changes in interest rates that affect the cost of construction financing and mortgages, and the inability of some of our customers to obtain sufficient financing at acceptable rates, which could lead to project delays or cancellations; 
+ • limitations on our ability to access capital markets and generate cash from operations to fund our working capital needs and capital expenditures, to complete acquisitions, and for debt service; 
+ • the impact on our effective tax rate or cash paid for taxes from changes in tax positions we have taken or changes in tax laws; 
+ • difficulty in fulfilling the covenant terms of our credit facility, including liquidity, and other financial requirements, which could result in a default and acceleration of any indebtedness under such credit facility; 
+ • reliance on certain estimates and assumptions that may differ from actual results in the preparation of our financial statements and the impacts of new accounting, control and operating procedures resulting from new accounting pronouncements; 
+ • uncertainties inherent in the use of percentage-of-completion accounting, which could result in the reduction or elimination of previously recorded revenues and profits; 
+ • the recognition of potential goodwill, long-lived assets and other investment impairments; 
+ • the existence of a controlling shareholder, who has the ability to take action not aligned with other shareholders or to dispose of all or a significant portion of the shares of our common stock it holds, which may trigger certain change of control provisions in a number of our material agreements, including our financing and surety arrangements and our executive severance plan; 
+ • the relatively low trading volume of our common stock, which could increase the volatility of our stock price and could make it more difficult for shareholders to sell a substantial number of shares for the same price at which shareholders could sell a smaller number of shares; 
+ • the possibility that we issue additional shares of common stock, preferred stock or convertible securities that will dilute the percentage ownership interest of existing stockholders and may dilute the value per share of our common stock; 
+ • the potential for substantial sales of our common stock, which could adversely affect our stock price; 
+ • the impact of increasing scrutiny and changing expectations from investors and customers, or new or changing regulations, with respect to risks related to climate change or environmental impacts of our operations; 
+ • the cost or effort required for our shareholders to bring certain claims or actions against us, as a result of our designation of the Court of Chancery of the State of Delaware as the sole and exclusive forum for certain types of actions and proceedings; and 
+ • the possibility that our internal controls over financial reporting and our disclosure controls and procedures may not prevent all possible errors that could occur. 
+ You should understand that the foregoing, as well as other risk factors discussed in this document, including those listed in Part I, Item 1A. “ Risk Factors ” of this Annual Report on Form 10-K could cause future outcomes to differ materially from those experienced previously or those expressed in such forward-looking statements. We undertake no obligation to publicly update or revise any information, including information concerning our controlling shareholder, borrowing availability or cash position, or any forward-looking statements to reflect events or circumstances that may arise after the date of this report. Forward-looking statements are provided in this Annual Report on Form 10-K pursuant to the safe harbor established under the Private Securities Litigation Reform Act of 1995 and should be evaluated in the context of the estimates, assumptions, uncertainties and risks described herein. 
+ 2 
+ Item 1. Business 
+ OVERVIEW 
+ IES Holdings, Inc. designs and installs integrated electrical and technology systems and provides infrastructure solutions and services to a variety of end markets, including data centers, residential housing and commercial and industrial facilities. Our operations are organized into four business segments, based upon the nature of our services: 
+ • Commercial & Industrial – Provider of electrical and mechanical design, construction, and maintenance services to the commercial and industrial markets in various regional markets and nationwide in certain areas of expertise, such as data centers and the power infrastructure market. 
+ • Communications – Nationwide provider of technology infrastructure services, including the design, build, and maintenance of the communications infrastructure within data centers for co-location and managed hosting customers, for both large corporations and independent businesses. 
+ • Infrastructure Solutions – Provider of electro-mechanical solutions for industrial operations, including apparatus repair and custom-engineered solutions, such as generator enclosures used in data centers and other industrial applications. 
+ • Residential – Regional provider of electrical installation services for single-family housing and multi-family apartment complexes, as well as heating, ventilation and air conditioning (HVAC) and plumbing installation services in certain markets. 
+ While sharing common goals and values, each of the Company’s segments manages its own day-to-day operations. Our corporate office is focused on significant capital allocation decisions, investment activities and selection of segment leadership. The corporate office also assists with strategic and operational improvement initiatives, talent development, sharing of best practices across the organization and the establishment and monitoring of risk management practices within our segments. 
+ IES Holdings, Inc. is a Delaware corporation established in 1997 and headquartered in Houston, Texas, with an executive office in Greenwich, Connecticut. 
+ CORPORATE STRATEGY 
+ We seek to create shareholder value through a focus on the following strategic priorities: 
+ • distinguishing ourselves in the marketplace as a provider of solutions to our customers with the expertise, resources and scale to handle large, complex projects in challenging locations; 
+ • improving operating margins and generating free cash flow; 
+ • hiring, training, retaining and effectively deploying a skilled workforce with a focus on safety and quality, and 
+ • growing our business through increasing our market share, geographic and market expansion and deploying capital to add to our capabilities and capacity to serve our customers. 
+ As we further these strategies by investing in our existing businesses and completing acquisitions, we primarily seek to acquire businesses that strategically complement our existing business segments. In addition, we may seek to acquire or invest in stand-alone platform companies based in North America. In evaluating potential acquisition candidates, we seek to invest in businesses with, among other characteristics: 
+ • proven management with a willingness to continue post-acquisition; 
+ • low technological and/or product obsolescence risk; 
+ • established market position and sustainable competitive advantages; and 
+ • strong cash flow characteristics. 
+ We believe that acquisitions provide an opportunity to expand into new or related services, products, end markets or geographic areas and diversify our revenue and profit streams. While we may use acquisitions to build our presence in the industries we serve, we will also consider potential acquisitions in other industries, which could result in changes in our operations from those historically conducted by us. 
+ 3 
+ OPERATING SEGMENTS 
+ The Company’s reportable segments consist of the consolidated business segments identified above, which offer different services and are managed separately. The table below describes the percentage of our total revenues attributable to each of our four segments over each of the last three years (percentage columns may not add due to rounding): 
+ Year Ended September 30, 
+ 2026 2025 2024 
+ $ % $ % $ % 
+ (Dollars in thousands, Percentage of revenues) 
+ Commercial & Industrial $ 746,697 16.7 % $ 427,735 12.7 % $ 367,948 12.8 % 
+ Communications 1,688,453 37.7 % 1,140,640 33.8 % 776,474 26.9 % 
+ Infrastructure Solutions 826,626 18.5 % 498,724 14.8 % 351,096 12.2 % 
+ Residential 1,216,139 27.2 % 1,304,369 38.7 % 1,388,840 48.2 % 
+ Total Consolidated $ 4,477,915 100.0 % $ 3,371,468 100.0 % $ 2,884,358 100.0 % 
+ For additional financial information by segment, see Note 11, “Operating Segments” in the notes to our Consolidated Financial Statements. 
+ Commercial & Industrial 
+ Business Description 
+ Our Commercial & Industrial segment provides electrical and mechanical design, service, and construction services to commercial, industrial and mission-critical markets. Our construction services range from the initial planning and procurement to installation and start-up and are offered to a variety of new and remodel construction projects, ranging from the construction of data centers, industrial facilities and office buildings to transmission and distribution projects. Our design services range from budget assistance to providing design-build and LEED (Leadership in Energy & Environmental Design) solutions to our end customers. Our maintenance and emergency services include critical plant shutdown, troubleshooting, emergency testing, preventative maintenance, and constant presence. We also provide mechanical services such as maintenance agreements, installation, or replacement of mechanical equipment for commercial and industrial facilities. 
+ This segment serves a diverse portfolio of end markets, including data centers, manufacturing and industrial facilities, commercial office buildings, educational and institutional campuses, mixed-use commercial and residential developments, municipal infrastructure projects, and healthcare facilities. The Commercial & Industrial segment consists of 23 locations, including the segment headquarters in Houston, Texas. Geographically, these locations cover Texas, Nebraska, Oregon, Wisconsin, and the Southeast and Mid-Atlantic regions, with a significant portion of our workforce traveling to projects outside these locations. 
+ Industry Overview 
+ Given the diverse end markets of our Commercial & Industrial customers, which include both commercial buildings, such as data centers, offices, healthcare facilities and schools, and industrial projects, such as power, agricultural and food processing, and heavy manufacturing facilities, we are subject to many trends within the construction industry. In general, demand for our Commercial & Industrial services is driven by construction and renovation activity levels, economic growth, and availability of bank or other financing. Due to economic, technological or other factors, there can be no assurance that construction and demand will increase. 
+ Sales and Marketing 
+ Our sales focus varies by location but is primarily based upon regional and local relationships and a demonstrated expertise in certain areas, such as data center, heavy industrial, design-build, agricultural, or transmission and distribution. Our maintenance and certain renovation and upgrade work tends to be either recurring or experience lower sensitivity to economic cycles, or both. A significant portion of our larger projects is awarded from long-term, repeat customers. From time to time, we are contracted on projects with completion times extending beyond one year or over several years, which are generally more complex and difficult to estimate. 
+ Competition 
+ The electrical and mechanical contracting services industry is generally highly competitive and includes a number of regional or small privately-held local firms. Traditionally, competitors in certain parts of this market have faced few barriers to entry. Therefore, we seek to pursue projects where our access to capital, large, mobile workforce and expertise provide a competitive advantage. 
+ Industry expertise, project size, location and past performance determine our bidding strategy, the level of involvement from competitors and our level of success in bidding for new work. Our primary advantages vary by location and market, but mostly are 
+ 4 
+ based upon local individual relationships with key customers or a demonstrated industry expertise. Additionally, due to the size of many of our projects, our financial resources help us compete effectively against local competitors. 
+ Seasonality and Quarterly Fluctuations 
+ The effects of seasonality on our Commercial & Industrial business are not significant, as most of our work generally is performed inside structures protected from the weather. However, we do perform some work outdoors, which can be affected by the weather. Most of our service and maintenance business is also generally not affected by seasonality. However, the construction industry has historically been highly cyclical. Our volume of business may be adversely affected by declines in construction projects resulting from adverse regional or national economic conditions. Quarterly results may also be materially affected by the timing of new construction projects. Accordingly, operating results for any fiscal period are not necessarily indicative of results that may be achieved for any subsequent fiscal period. 
+ Communications 
+ Business Description 
+ Originally established in 1984, our Communications segment is a leading provider of network infrastructure solutions for data centers and other mission critical environments. Our services include the design, installation and maintenance of network infrastructure for leading and recognizable global technology, social networking and e-commerce brands, including many Fortune 100 and 500 corporations. We serve a variety of industries and end markets, including data centers for co-location and managed hosting customers; corporate, educational, financial, hospitality and healthcare buildings; e-commerce distribution centers; and high-tech manufacturing facilities. We also provide the design and installation of audio/visual, telephone, fire, wireless access and intrusion alarm systems, as well as design/build, service and maintenance of data network systems. We perform services across the United States from our 44 offices, which includes the segment headquarters located in Tempe, Arizona, and also provide dedicated onsite teams at our customers’ sites. 
+ Industry Overview 
+ Our Communications segment is driven by demand for computing and storage resources as a result of technology advancements and obsolescence and changes in data consumption patterns. Demand in the data center market remains strong, and we continue to provide technology infrastructure services for applications such as data centers, distribution centers, and high-tech manufacturing facilities. As technology evolves, we are focused on expanding our capabilities as an integrator of audio-visual, distributed antenna systems and other building technology offerings, which continue to experience strong demand. At September 30, 2026, our Communications business has a record level of backlog. However, if customers in our end markets reduce their capital budgets due to economic, technological, regulatory or other factors, this could result in a decrease in activity for our Communications segment. While demand remains strong across our key end markets, the pace of growth in this busi

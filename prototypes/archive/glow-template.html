@@ -1,0 +1,275 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ciridae Hero Concept</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  @property --a { syntax: "<angle>"; inherits: true; initial-value: 0deg; }
+  :root { --bg: #000000; --ink: #ffffff; --muted: #8d95a5; --line: rgba(255,255,255,.14); }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { height: 100%; }
+  body { background: var(--bg); color: var(--ink); font-family: "Inter Tight", system-ui, -apple-system, sans-serif; -webkit-font-smoothing: antialiased; overflow-x: hidden; }
+
+  nav { position: fixed; inset: 0 0 auto 0; z-index: 10; display: flex; align-items: center; justify-content: space-between; padding: 22px 40px; }
+  .brand { display: flex; align-items: center; gap: 10px; font-weight: 600; font-size: 18px; letter-spacing: -0.02em; color: var(--ink); text-decoration: none; }
+  .brand svg { width: 24px; height: auto; }
+  .links { display: flex; gap: 8px; align-items: center; }
+  .links a { color: var(--ink); text-decoration: none; font-size: 14px; font-weight: 500; padding: 8px 14px; border-radius: 999px; border: 1px solid var(--line); transition: background .2s; }
+  .links a:hover { background: var(--line); }
+  .links a.solid { background: #fff; color: var(--bg); border-color: #fff; }
+
+  .hero { position: relative; min-height: 100vh; overflow: clip; display: grid; grid-template-columns: 1fr minmax(340px, 1.15fr) 1fr; align-items: center; padding: 0 40px; }
+  .left, .right { position: relative; z-index: 2; }
+  .left h1 { font-weight: 500; font-size: clamp(42px, 4.6vw, 76px); line-height: .98; letter-spacing: -0.045em; }
+  .ctas { display: flex; gap: 12px; margin-top: 32px; flex-wrap: wrap; }
+  .ctas a { font-size: 16px; font-weight: 500; text-decoration: none; padding: 13px 22px; border-radius: 999px; border: 1px solid var(--line); color: var(--ink); transition: transform .2s; }
+  .ctas a:hover { transform: translateY(-1px); }
+  .ctas a.solid { background: #fff; color: var(--bg); border-color: #fff; }
+  .right { justify-self: end; }
+  .right p { font-size: 14px; font-weight: 600; letter-spacing: .16em; text-transform: uppercase; line-height: 2.6; }
+
+  .stage { position: relative; width: 100%; max-width: 680px; aspect-ratio: 1; justify-self: center; display: grid; place-items: center; cursor: pointer; }
+  .stage > * { grid-area: 1 / 1; }
+  .box { position: relative; width: 60%; aspect-ratio: 1000 / 770; }
+  .box > * { position: absolute; inset: 0; }
+
+  /* shader glow: canvas is 2x the stage, centered on the logo */
+  #glow { position: absolute; left: 50%; top: 50%; translate: -50% -50%; width: 200%; aspect-ratio: 1; pointer-events: none; }
+
+  body.light { --bg: #f6f7f9; --ink: #0b0c10; --muted: #5b606b; --line: rgba(11,12,16,.12); }
+  body.light .solid { background: #0b0c10 !important; color: #fff !important; border-color: #0b0c10 !important; }
+  body.light .brand svg g { fill: #0b0c10; }
+  .mark { overflow: visible; }
+  .mark .piece { fill: #fff; opacity: 0; }
+
+  .reveal { opacity: 0; transform: translateY(14px); }
+  .replay { position: fixed; right: 24px; bottom: 22px; z-index: 10; font: 500 13px "Inter Tight", system-ui, sans-serif; color: var(--muted); background: none; border: 1px solid var(--line); border-radius: 999px; padding: 7px 14px; cursor: pointer; }
+  .replay:hover { color: #fff; }
+
+  @media (max-width: 900px) {
+    nav { padding: 16px; }
+    .links a:not(.solid) { display: none; }
+    .hero { grid-template-columns: 1fr; padding: 88px 16px 48px; gap: 8px; }
+    .stage { order: -1; max-width: 440px; }
+    .right { justify-self: start; }
+    .right p { font-size: 12px; line-height: 2.2; }
+  }
+</style>
+</head>
+<body>
+
+<nav class="reveal" data-d="0">
+  <a class="brand" href="#">
+    <svg viewBox="0 0 1000 770" aria-hidden="true"><g fill="#fff">__STATIC__</g></svg>
+    Ciridae
+  </a>
+  <div class="links">
+    <a href="#">Platform</a><a href="#">Industries</a><a href="#">Company</a>
+    <a href="#" class="solid">Talk to us</a>
+  </div>
+</nav>
+
+<main class="hero">
+  <section class="left">
+    <h1 class="reveal" data-d="1">Build the business<br>AI makes possible.</h1>
+    <div class="ctas reveal" data-d="2">
+      <a href="#" class="solid">Talk to us</a>
+      <a href="#">How we work</a>
+    </div>
+  </section>
+
+  <section class="stage" id="stage" title="Click to replay">
+    <canvas id="glow"></canvas>
+    <div class="box">
+      <svg class="mark" id="mark" viewBox="0 0 1000 770" role="img" aria-label="Ciridae logo">__PIECES__</svg>
+    </div>
+  </section>
+
+  <section class="right">
+    <p class="reveal" data-d="3">Field services</p>
+    <p class="reveal" data-d="4">Industrial distribution</p>
+    <p class="reveal" data-d="5">Construction</p>
+  </section>
+</main>
+
+<button class="replay" id="replay">Replay</button>
+
+<script>
+(() => {
+  const P = __PATHJSON__;
+  const Q = new URLSearchParams(location.search);
+  const LOGO = Q.get("logo") || "white", TINT = Q.get("tint") || "mono", DITHER = +(Q.get("dither") || 0);
+  const glow = document.getElementById("glow");
+  const mark = document.getElementById("mark");
+  const box = document.querySelector(".box");
+  const pieces = [...document.querySelectorAll(".piece")];
+  const reveals = [...document.querySelectorAll(".reveal")];
+  const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+  // ---------- LED backlight (same model as Vercel's hero) ----------
+  // LEDs sit along the logo's outline, behind it. Each lights the page with a physical
+  // falloff; which LEDs are lit drifts over time and follows the cursor.
+  const NLED = 400, BOX = 0.6, SPAN = 2.0, SPANW = SPAN / BOX;   // canvas width in logo-widths
+  let glowOn = Infinity, glowStatic = false;
+  const mouse = { x: 9, y: 9, over: 0 };
+
+  function ledPositions() {
+    const lens = pieces.map(p => p.getTotalLength()), total = lens.reduce((a, b) => a + b, 0);
+    const out = [];
+    pieces.forEach((p, k) => {
+      const n = Math.max(4, Math.round(NLED * lens[k] / total));
+      for (let i = 0; i < n; i++) { const pt = p.getPointAtLength((i + .5) / n * lens[k]); out.push((pt.x - 500) / 1000, (pt.y - 385) / 1000); }
+    });
+    out.length = NLED * 2; for (let i = 0; i < out.length; i++) if (out[i] === undefined) out[i] = out[i - 2];
+    return { pos: new Float32Array(out), spacing: total / 1000 / NLED };
+  }
+
+  function startGlow(canvas) {
+    const gl = canvas.getContext("webgl2", { premultipliedAlpha: true, antialias: false });
+    if (!gl) return;
+    const floatOK = !!gl.getExtension("EXT_color_buffer_float") || !!gl.getExtension("EXT_color_buffer_half_float");
+    const sh = (type, src) => { const s = gl.createShader(type); gl.shaderSource(s, src); gl.compileShader(s);
+      if (!gl.getShaderParameter(s, gl.COMPILE_STATUS)) console.error(gl.getShaderInfoLog(s)); return s; };
+    const program = frag => { const p = gl.createProgram();
+      gl.attachShader(p, sh(gl.VERTEX_SHADER, `#version 300 es
+        in vec2 a; out vec2 vUv; void main(){ vUv = vec2(a.x, -a.y) * .5 + .5; gl_Position = vec4(a, 0., 1.); }`));
+      gl.attachShader(p, sh(gl.FRAGMENT_SHADER, frag)); gl.bindAttribLocation(p, 0, "a"); gl.linkProgram(p); return p; };
+    gl.bindBuffer(gl.ARRAY_BUFFER, gl.createBuffer());
+    gl.bufferData(gl.ARRAY_BUFFER, new Float32Array([-1,-1, 1,-1, -1,1, 1,1]), gl.STATIC_DRAW);
+    gl.enableVertexAttribArray(0); gl.vertexAttribPointer(0, 2, gl.FLOAT, false, 0, 0);
+
+    // Pass A (once): light field of every LED fully on, at three ranges: rim, body, haze.
+    // A row of point lights at height h gives h^2 / (d^2 + h^2): sharp at the edge, long soft tail.
+    const H = [.02, .07, .36];
+    const A = program(`#version 300 es
+      precision highp float;
+      uniform vec2 uP[${NLED}]; uniform float uS; in vec2 vUv; out vec4 o;
+      void main(){
+        vec2 p = (vUv - .5) * ${SPANW.toFixed(4)}; vec3 acc = vec3(0.);
+        const vec3 h2 = vec3(${H.map(h => (h * h).toFixed(6)).join(",")});
+        for (int i = 0; i < ${NLED}; i++) { vec2 v = p - uP[i]; vec3 inv = 1. / (dot(v, v) + h2); acc += inv * sqrt(inv); }
+        o = vec4(acc * uS * .5 * vec3(${H.map(h => (h * h * h).toFixed(8)).join(",")}) * ${floatOK ? "1." : ".5"}, 1.);
+      }`);
+    const FS = 1024, tex = gl.createTexture(), fbo = gl.createFramebuffer(), L = ledPositions();
+    gl.bindTexture(gl.TEXTURE_2D, tex);
+    if (floatOK) gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA16F, FS, FS, 0, gl.RGBA, gl.HALF_FLOAT, null);
+    else gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA, FS, FS, 0, gl.RGBA, gl.UNSIGNED_BYTE, null);
+    for (const [k, v] of [[gl.TEXTURE_MIN_FILTER, gl.LINEAR], [gl.TEXTURE_MAG_FILTER, gl.LINEAR], [gl.TEXTURE_WRAP_S, gl.CLAMP_TO_EDGE], [gl.TEXTURE_WRAP_T, gl.CLAMP_TO_EDGE]]) gl.texParameteri(gl.TEXTURE_2D, k, v);
+    gl.bindFramebuffer(gl.FRAMEBUFFER, fbo); gl.framebufferTexture2D(gl.FRAMEBUFFER, gl.COLOR_ATTACHMENT0, gl.TEXTURE_2D, tex, 0);
+    gl.useProgram(A); gl.viewport(0, 0, FS, FS);
+    gl.uniform2fv(gl.getUniformLocation(A, "uP"), L.pos); gl.uniform1f(gl.getUniformLocation(A, "uS"), L.spacing);
+    gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4); gl.bindFramebuffer(gl.FRAMEBUFFER, null);
+
+    // Pass B (every frame): which parts are lit (drifting hot spots + cursor), colour, grain, tonemap.
+    const B = program(`#version 300 es
+      precision highp float;
+      uniform sampler2D uF; uniform vec4 uH1, uH2; uniform vec3 uMouse; uniform float uOn, uT, uMono, uDither, uRes; in vec2 vUv; out vec4 o;
+      float bayer2(vec2 a){ a = floor(a); return fract(a.x / 2. + a.y * a.y * .75); }
+      #define bayer4(a) (bayer2(.5 * (a)) * .25 + bayer2(a))
+      #define bayer8(a) (bayer4(.5 * (a)) * .25 + bayer2(a))
+      float ign(vec2 p){ return fract(52.9829189 * fract(dot(p, vec2(.06711056, .00583715)))); }
+      float spot(vec2 p, vec4 h){ vec2 v = p - h.xy; return h.z * exp(-dot(v, v) / (h.w * h.w)); }
+      void main(){
+        vec2 uv = vUv;
+        if (uDither > 0.) { uv = (floor(gl_FragCoord.xy / uDither) + .5) * uDither / uRes; uv.y = 1. - uv.y; }   // one sample per dither cell
+        vec2 p = (uv - .5) * ${SPANW.toFixed(4)};
+        vec3 F = texture(uF, vec2(uv.x, 1. - uv.y)).rgb * ${floatOK ? "1." : "2."};
+        float w = .14 + spot(p, uH1) + spot(p, uH2) + spot(p, vec4(uMouse.xy, 1.1, .34));
+        w = mix(w, 1.3, uMouse.z) * uOn;
+        float rim = F.r * w, body = (.30 * F.g + .13 * F.b) * w;
+        vec3 tint = mix(vec3(.10, .34, 1.), vec3(.22, .74, 1.), .5 + .5 * sin(p.x * 2.4 + p.y * 1.6 + uT * .25));
+        tint = mix(tint, vec3(.96, .97, 1.), uMono);
+        vec3 Lc = tint * body * 1.5 + mix(tint, vec3(1.), .75) * rim * 4.5;
+        if (uDither == 0.) Lc *= .78 + .44 * ign(gl_FragCoord.xy);                    // floor grain
+        vec3 c = 1. - exp(-Lc * 1.35);
+        c *= smoothstep(.5, .34, length(uv - .5));
+        if (uDither > 0.) {                                          // ordered dither: light becomes 1-bit pixels
+          float l = max(c.r, max(c.g, c.b));
+          float on = step(bayer8(gl_FragCoord.xy / uDither) + .03, pow(l, .7));
+          vec3 ink = mix(vec3(.33, .58, 1.), vec3(1.), uMono);
+          o = vec4(ink * on, on); return;
+        }
+        o = vec4(c, max(c.r, max(c.g, c.b)));
+      }`);
+    gl.useProgram(B);
+    const U = n => gl.getUniformLocation(B, n);
+    gl.uniform1f(U("uMono"), TINT === "mono" ? 1 : 0);
+    let prev = 0, over = 0, mx = 9, my = 9;
+    const frame = now => {
+      const px = Math.min(2048, Math.round(canvas.clientWidth * Math.min(devicePixelRatio, 2)));
+      if (px && canvas.width !== px) { canvas.width = canvas.height = px; }
+      gl.viewport(0, 0, canvas.width, canvas.height);
+      const t = glowStatic ? 3 : now / 1000;
+      const k = glowStatic ? 1 : Math.min(1, Math.max(0, (now - glowOn) / 1800));
+      const e = 1 - Math.exp(-(now - prev) / 240); prev = now;
+      over += ((glowStatic ? .6 : mouse.over) - over) * e; mx += (mouse.x - mx) * e; my += (mouse.y - my) * e;
+      gl.uniform4f(U("uH1"), .55 * Math.cos(t * .23), .34 * Math.sin(t * .31) + .02, .95, .34);
+      gl.uniform4f(U("uH2"), .5 * Math.cos(t * .17 + 2.4), .3 * Math.sin(t * .21 + 1.1) - .05, .75, .3);
+      gl.uniform1f(U("uDither"), DITHER * canvas.width / Math.max(1, canvas.clientWidth)); gl.uniform1f(U("uRes"), canvas.width);
+      gl.uniform3f(U("uMouse"), mx, my, over); gl.uniform1f(U("uOn"), 1 - Math.pow(1 - k, 3)); gl.uniform1f(U("uT"), t);
+      gl.clearColor(0, 0, 0, 0); gl.clear(gl.COLOR_BUFFER_BIT); gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4);
+      requestAnimationFrame(frame);
+    };
+    requestAnimationFrame(frame);
+  }
+
+  addEventListener("pointermove", e => {
+    const r = box.getBoundingClientRect();
+    mouse.x = (e.clientX - (r.left + r.width / 2)) / r.width; mouse.y = (e.clientY - (r.top + r.height / 2)) / r.width;
+    mouse.over = (e.clientX > r.left && e.clientX < r.right && e.clientY > r.top && e.clientY < r.bottom) ? 1 : 0;
+  });
+  document.documentElement.addEventListener("pointerleave", () => { mouse.x = mouse.y = 9; mouse.over = 0; });
+
+  // ---------- slide-in ----------
+  // Straight slides only: each piece travels along one line into its slot.
+  const PLAN = [
+    { id: "center",    at: 100, x: 0,    y: 150 },
+    { id: "top-left",  at: 260, x: -210, y: -90 },
+    { id: "top-right", at: 340, x: 210,  y: -90 },
+    { id: "top",       at: 500, x: 0,    y: -190 },
+  ];
+  const SLIDE = 950, EASE = "cubic-bezier(.16,1,.3,1)";
+  let running = [];
+  const anim = (el, frames, opts) => { const a = el.animate(frames, { fill: "both", ...opts }); running.push(a); return a; };
+
+  function play() {
+    running.forEach(a => a.cancel()); running = []; glowOn = Infinity;
+    if (reduce) {
+      pieces.forEach(p => { p.style.opacity = 1; if (LOGO === "black") p.style.fill = "#000"; }); glowStatic = true;
+      reveals.forEach(r => { r.style.opacity = 1; r.style.transform = "none"; });
+      return;
+    }
+    let end = 0;
+    for (const p of PLAN) {
+      const el = document.querySelector(`.piece[data-id="${p.id}"]`);
+      anim(el, [
+        { transform: `translate(${p.x}px, ${p.y}px)`, opacity: 0 },
+        { opacity: 1, offset: .35 },
+        { transform: "translate(0,0)", opacity: 1 },
+      ], { duration: SLIDE, delay: p.at, easing: EASE });
+      end = Math.max(end, p.at + SLIDE);
+    }
+    const lock = end - 260;
+    anim(mark, [
+      { transform: "scale(1)" }, { transform: "scale(.985)", offset: .4 }, { transform: "scale(1)" },
+    ], { duration: 520, delay: lock, easing: "cubic-bezier(.3,.7,.3,1)" });
+    glowOn = performance.now() + lock + 60;
+    // matte version: the logo goes dark as the light behind it comes up
+    if (LOGO === "black") pieces.forEach(p => anim(p, [{ fill: "#fff" }, { fill: "#000" }], { duration: 1100, delay: lock + 100, easing: "ease-in-out" }));
+    reveals.forEach(r => anim(r, [
+      { opacity: 0, transform: "translateY(14px)" }, { opacity: 1, transform: "translateY(0)" },
+    ], { duration: 900, delay: lock + 250 + (+r.dataset.d) * 80, easing: EASE }));
+  }
+
+  document.getElementById("stage").addEventListener("click", play);
+  document.getElementById("replay").addEventListener("click", play);
+  startGlow(glow);
+  document.fonts.ready.then(play);
+})();
+</script>
+</body>
+</html>

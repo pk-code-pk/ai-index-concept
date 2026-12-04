@@ -1,0 +1,53 @@
+{
+  "ticker": "WSO",
+  "subscores": {
+    "D1": {
+      "score": 7,
+      "rationale": "Distribution of bulky HVAC equipment from stocked local warehouses is a physical service that software cannot replace, though ordering itself can move online.",
+      "quote": "We maintain large inventories at each of our warehouse locations and either deliver products to customers using our trucks or third-party logistics providers."
+    },
+    "D2": {
+      "score": 5,
+      "rationale": "Profits depend on a few equipment makers, so value could shift toward the manufacturers that control product, pricing and brand.",
+      "quote": "top ten suppliers accounted for 85% of our purchases, including 62% from Carrier and 8% from Rheem."
+    },
+    "D3": {
+      "score": 6,
+      "rationale": "695 stocked locations and heavy inventory are costly for smaller rivals to copy, though the industry still has over 2,100 distributors.",
+      "quote": "We believe these concepts provide a competitive advantage over smaller, less-capitalized competitors that are unable to commit resources to open and maintain additional locations"
+    },
+    "D4": {
+      "score": 5,
+      "rationale": "Equipment makers already run their own distribution networks in some markets, so they can bypass Watsco where they choose to.",
+      "quote": "We compete with a number of distributors and also with several air conditioning and heating equipment manufacturers that distribute a significant portion of their products through their own distribution organizations in certain markets."
+    },
+    "D5": {
+      "score": 5,
+      "rationale": "Exclusive territory rights from major suppliers protect Watsco's position, but contractors buy order by order and no single customer exceeds 2% of revenue.",
+      "quote": "We maintain trade name and distribution agreements with Carrier, Rheem, Mitsubishi, and others, that provide us with distribution rights on an exclusive basis in specified territories"
+    },
+    "O1": {
+      "score": 4,
+      "rationale": "Watsco is already deploying AI tools on its customer and vendor data, so much of the easy gain is underway, though warehouse work stays manual.",
+      "quote": "artificial intelligence tools to further enhance the customer experience, drive efficiency, and extend our competitive advantage by leveraging our industry data sets around customers, products, and vendors"
+    },
+    "O2": {
+      "score": 4,
+      "rationale": "Pricing across a huge number of product records is a clear AI use, but the company already runs pricing optimization.",
+      "quote": "pricing optimization to manage and optimize the vast number of pricing records across the Company, which enables us to react swiftly to changing market conditions"
+    },
+    "O3": {
+      "score": 5,
+      "rationale": "About 300 technology staff and digital sales platforms show Watsco could reshape how contractors order and finance equipment, beyond cost savings.",
+      "quote": "Investments include the addition of approximately 300 technology employees along with investments in our locations and infrastructure to enable these technologies."
+    },
+    "O4": {
+      "score": 5,
+      "rationale": "Roughly 1,100 experienced salespeople give point of sale technical judgment at volume that AI could amplify.",
+      "quote": "We have approximately 1,100 salespeople, averaging 11 years of experience in the HVAC/R distribution industry."
+    }
+  },
+  "summary": "Physical branches, stocked inventory and supplier exclusivity protect Watsco, though supplier concentration is a risk. AI could help most in pricing, inventory and the sales and counter work already supported by its in house technology team.",
+  "confidence": "medium",
+  "confidence_reason": "The real risk factors confirm supplier concentration and competition, but the filing says little about how AI changes demand or labor, so Opportunity scores rest mainly on the nature of the work."
+}

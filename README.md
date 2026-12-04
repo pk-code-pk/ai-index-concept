@@ -29,7 +29,8 @@ Each result page then shows a rough profit estimate (revenue per employee rises 
 |---|---|
 | `app/` | The site. Vite, React, TypeScript, Tailwind, shadcn/ui. Data is fetched at build time by `app/scripts/`; the deployed site makes no requests to any other server. |
 | `research/10k-scoring/` | The public-company estimates. 12 companies in field services, construction and industrial distribution, rated on the nine factors by an AI model from the full business, risk factor and management discussion sections of each 10-K, calibrated on Ciridae's own ratings for 25 comparable private companies. Financials come from SEC XBRL data. |
-| `video/` | The launch film, built in Remotion from frame-stepped captures of the real site. The markdown files are the research, treatment and the independent critiques each round was rebuilt from. |
+| `video/` | The launch film, built in Remotion from frame-stepped captures of the real site (`video/public/`). The markdown files are the research, treatment and the independent critiques each round was rebuilt from; `video/out/` holds their evidence frames, and `video/film-scripts/` the earlier capture scripts. |
+| `prototypes/` | The first static versions of the hero and the redesign, before the React app. |
 
 ### Run the site
 
@@ -44,4 +45,4 @@ npm run dev
 - **Public-company scores are AI estimates, not Ciridae's.** Two independent runs differed by about 5 points on average, so treat them as ranges. They are kept out of every index statistic.
 - **Lookalikes match on business model, not size.** Listed companies are far larger than a typical private company. Matching against Ciridae's own scored companies by industry would give more and closer peers.
 - **The profit estimate is illustrative.** Its inputs are placeholders except where a company's own ratings set them; it is a best case that assumes freed time is filled with paid work.
-- **Not included here:** Ciridae's written rating rationales (numbers only are kept), the scoring rubric text, the recorded footage and the film's music. To re-render the film, run `video/capture-v10.cjs` against the local site and supply your own track.
+- **Not included here:** the deployment token, installed dependencies, the film's music (a third-party track), the third-party launch films that were studied for reference, and rendered video files (too large for git). The finished film is linked separately. To re-render it, add a track at `video/public/haul_end.m4a` and run `npx remotion render src/index.js Launch` in `video/`.

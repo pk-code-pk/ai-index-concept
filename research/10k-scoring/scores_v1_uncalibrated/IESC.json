@@ -1,0 +1,53 @@
+{
+  "ticker": "IESC",
+  "subscores": {
+    "D1": {
+      "score": 8,
+      "rationale": "Wiring and installing electrical and data infrastructure on site for data centers, factories and homes is physical skilled work AI cannot replace.",
+      "quote": "Our Commercial & Industrial segment provides electrical and mechanical design, service, and construction services to commercial, industrial and mission-critical markets."
+    },
+    "D2": {
+      "score": 6,
+      "rationale": "Data center demand is strong and adds work for IES, but results lean heavily on one cyclical end market alongside housing.",
+      "quote": "Demand in the data center market remains strong, and we continue to provide technology infrastructure services for applications such as data centers, distribution centers, and high-tech manufacturing facilities."
+    },
+    "D3": {
+      "score": 4,
+      "rationale": "The filing says competitors have traditionally faced few barriers to entry, and residential electrical work has the same weakness.",
+      "quote": "Traditionally, competitors in certain parts of this market have faced few barriers to entry."
+    },
+    "D4": {
+      "score": 8,
+      "rationale": "IES builds and repairs physical systems for customers within a local service radius, so AI platforms cannot bypass it.",
+      "quote": "Regarding our apparatus repair services, the majority of our customers are located within a 200-mile radius of our facilities"
+    },
+    "D5": {
+      "score": 4,
+      "rationale": "Customers often have no obligation to release work and many contracts can end on short notice, so repeat business is not locked in.",
+      "quote": "Customers often have no obligation under our contracts to assign or release work to us, and many contracts could be terminated on short notice."
+    },
+    "O1": {
+      "score": 3,
+      "rationale": "Design and planning are a small slice of IES work, which is mostly installation and fabrication, so AI applicability is limited.",
+      "quote": "Our design services range from budget assistance to providing design-build and LEED (Leadership in Energy & Environmental Design) solutions to our end customers."
+    },
+    "O2": {
+      "score": 3,
+      "rationale": "Planning and procurement could be streamlined by AI, but the bulk of cost is crews installing and fabricating equipment.",
+      "quote": "Our construction services range from the initial planning and procurement to installation and start-up and are offered to a variety of new and remodel construction projects"
+    },
+    "O3": {
+      "score": 4,
+      "rationale": "Labor availability is slowing growth, so AI tools that raise crew productivity could unlock more capacity in booming markets.",
+      "quote": "While demand remains strong across our key end markets, the pace of growth in this business may also be slowed by the availability of labor."
+    },
+    "O4": {
+      "score": 4,
+      "rationale": "Bidding depends on industry expertise and past project experience, judgment AI could assist, but project volume per decision is modest.",
+      "quote": "Industry expertise, project size, location and past performance determine our bidding strategy, the level of involvement from competitors and our level of success in bidding for new work."
+    }
+  },
+  "summary": "Physical electrical and fabrication work, mission critical data center customers and surety bonding protect IES, though entry barriers are low in several segments. AI could help most in estimating, planning and productivity for a labor constrained workforce.",
+  "confidence": "medium",
+  "confidence_reason": "Risk factors give solid evidence on contract terms and competition, but the filing says nothing about AI use in operations, so Opportunity scores rest on the nature of the work."
+}

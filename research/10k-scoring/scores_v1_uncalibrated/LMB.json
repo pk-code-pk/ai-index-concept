@@ -1,0 +1,53 @@
+{
+  "ticker": "LMB",
+  "subscores": {
+    "D1": {
+      "score": 7,
+      "rationale": "Limbach engineers, installs and services building systems with about 1,500 technicians and staff across 21 offices, work that is largely physical.",
+      "quote": "With approximately 1,500 team members across 21 offices throughout the Eastern and Midwestern regions of the United States"
+    },
+    "D2": {
+      "score": 6,
+      "rationale": "Owner relationships pull in service and capital work, a position that holds value, though engineering design is one layer AI tools could cheapen.",
+      "quote": "The Company believes that its building owner relationships provide a distribution channel through which it can continue to deliver an expanded offering of value-added solutions direct to building owners"
+    },
+    "D3": {
+      "score": 4,
+      "rationale": "The filing calls the industry highly competitive and fragmented with many regional contractors, so entry barriers are modest.",
+      "quote": "Price is often a primary factor in contract awards, particularly for smaller or less complex projects, which may enable smaller competitors with lower cost structures to win work based on price alone."
+    },
+    "D4": {
+      "score": 6,
+      "rationale": "Customers may bring maintenance work in house and new service models could change competition, though Limbach still works directly with owners on physical systems.",
+      "quote": "We also expect competition from the in-house service organizations of our customers who have employees who perform service and maintenance work similar to the services we provide as part of our ODR segment."
+    },
+    "D5": {
+      "score": 5,
+      "rationale": "Renewals are competitive and subject to repricing, and the filing gives no assurance customers will keep outsourcing, which tempers the benefit of recurring owner relationships.",
+      "quote": "The process for obtaining new work or renewing existing arrangements is often competitive, complex, and subject to lengthy sales and selection cycles."
+    },
+    "O1": {
+      "score": 5,
+      "rationale": "Engineer led facility assessments and capital planning rely on analyzing facility data, which AI can speed up.",
+      "quote": "These services include engineer-led facility assessments, identification and support of capital planning needs for new and existing facilities through the analysis of existing facility data, as well as program management support."
+    },
+    "O2": {
+      "score": 5,
+      "rationale": "About 600 of 1,500 staff are project managers, account managers, engineers and superintendents, so a large share of cost is cognitive work AI can compress.",
+      "quote": "approximately 600 full-time salaried team members who support its customers directly and indirectly, such as project managers, account managers, engineers and superintendents"
+    },
+    "O3": {
+      "score": 5,
+      "rationale": "Data driven insights already feed owner projects, so AI driven predictive maintenance could grow high margin recurring work.",
+      "quote": "the ongoing relationship with the customer, along with the maintenance, time and materials, building automation upgrades, critical system repair work, and data driven insights often lead, drive and support the revenue associated with owner direct projects."
+    },
+    "O4": {
+      "score": 5,
+      "rationale": "The company combines engineering design with field execution, a judgment based skill set that AI could extend across many sites.",
+      "quote": "Operating on a connected platform, the Company integrates engineering expertise with field execution to provide customized MEPC infrastructure solutions"
+    }
+  },
+  "summary": "Physical building systems work, direct owner relationships and recurring maintenance protect Limbach, though the industry is fragmented. AI could help most in facility assessment, predictive maintenance, engineering design and sales pipeline management.",
+  "confidence": "medium",
+  "confidence_reason": "The full Item 1 and risk factors now give good evidence on competition, contracts and workforce mix, but the AI risk factor falls past the included text and AI use inside operations is not described."
+}

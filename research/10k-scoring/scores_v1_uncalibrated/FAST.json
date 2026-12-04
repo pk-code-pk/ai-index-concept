@@ -1,0 +1,53 @@
+{
+  "ticker": "FAST",
+  "subscores": {
+    "D1": {
+      "score": 6,
+      "rationale": "Fastenal ships physical goods that AI cannot create, but industrial supplies are standard products that AI-driven buyers could source from many sellers.",
+      "quote": "approximately 96% of our consolidated net sales were attributable to products manufactured by other companies to industry standards"
+    },
+    "D2": {
+      "score": 5,
+      "rationale": "Fastenal resells other makers' goods, so profit could shift to procurement platforms, marketplaces or manufacturers, though its vending and inventory data help.",
+      "quote": "These solutions provide a system-to-system exchange of electronic procurement documents (such as purchase orders, advanced shipping notices, and invoices for direct and indirect spend)."
+    },
+    "D3": {
+      "score": 7,
+      "rationale": "A network of 15 regional distribution centers in North America and about 124,000 vending devices in the field is costly to replicate.",
+      "quote": "We operate 15 regional distribution centers in North America: 12 in the U.S., two in Canada, and one in Mexico."
+    },
+    "D4": {
+      "score": 4,
+      "rationale": "The risk factors warn that online retailers could bring easier price discovery and aggressive pricing, so buyers have more ways around Fastenal.",
+      "quote": "Similarly, the emergence of online retailers, whether as extensions of our traditional competition or in the form of major, non-traditional competitors, could result in easier and quicker price discovery and the adoption of aggressive pricing strategies and sales methods."
+    },
+    "D5": {
+      "score": 6,
+      "rationale": "Vending, bins and software at customer sites are hard to displace, but the filing warns rivals could respond with competing platforms.",
+      "quote": "These advantages have developed over time; however, other competitors could respond to our expanding industrial vending and bin stock position with highly competitive platforms of their own."
+    },
+    "O1": {
+      "score": 5,
+      "rationale": "Fastenal already uses AI in vending apps, and says it must adopt AI and analytics in operations, customer solutions and supply chain, so applicability is clear.",
+      "quote": "Our ability to maintain and enhance our competitive position depends in part on our capacity to adopt and integrate emerging technologies, including AI and advanced analytics, into our operations, customer solutions, and supply chain management."
+    },
+    "O2": {
+      "score": 4,
+      "rationale": "Distribution centers already handle about 96% of picking with automated storage systems, so the remaining step-change is smaller.",
+      "quote": "These distribution centers operate with greater speed and efficiency, and currently handle approximately 96% of our picking activity."
+    },
+    "O3": {
+      "score": 6,
+      "rationale": "Automated replenishment rules and stocking decisions could be improved with AI forecasting across many sites and millions of items.",
+      "quote": "Our computer system monitors the inventory level for all stock items and triggers replenishment, or prompts a buyer to purchase, as necessary, based on an established minimum-maximum stocking level."
+    },
+    "O4": {
+      "score": 6,
+      "rationale": "Fastenal holds large volumes of customer usage and inventory data, and stocking and sales decisions are repeated at high volume.",
+      "quote": "We believe the data that is created through our digital capabilities enhances product visibility, traceability, and control that reduces risk in operations and creates ordering and fulfillment efficiencies for both us and our customers."
+    }
+  },
+  "summary": "Physical inventory close to customers, vending devices at their sites and integrated systems protect Fastenal from AI disruption, though products are standard and resold. AI could most improve inventory forecasting, replenishment and customer-specific stocking.",
+  "confidence": "medium",
+  "confidence_reason": "Risk factors add competition and AI detail, but D2 still rests on a short description of procurement integration and gross margin pressure."
+}

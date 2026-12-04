@@ -1,0 +1,53 @@
+{
+  "ticker": "DXPE",
+  "subscores": {
+    "D1": {
+      "score": 7,
+      "rationale": "Over 90% of sales are physical industrial products, with same day delivery and on site service that AI cannot replicate.",
+      "quote": "Over 90% of our business relates to sales of products. Service revenues are less than 10% of sales."
+    },
+    "D2": {
+      "score": 5,
+      "rationale": "Margins depend on passing along supplier price changes, and the filing gives little sign that value is moving to a different layer.",
+      "quote": "Our ability to pass along increases in our costs in a timely manner to our customers depends on execution, market conditions, and contractual limitations."
+    },
+    "D3": {
+      "score": 5,
+      "rationale": "The market is fragmented with many small local rivals and some larger ones, so entry is moderately easy even though a broad catalog takes capital.",
+      "quote": "Our business is highly competitive. We compete with a variety of industrial supply distributors, some of which may have greater financial and other resources than us."
+    },
+    "D4": {
+      "score": 4,
+      "rationale": "The filing names manufacturers selling directly to end users as a top risk, and distribution authorizations can be cancelled on little notice.",
+      "quote": "If customers were to purchase our products directly from manufacturers, or if manufacturers sought to increase their efforts to sell directly to end users, we could experience a significant decrease in sales and earnings."
+    },
+    "D5": {
+      "score": 4,
+      "rationale": "Even the long term supply chain contracts can be cancelled on little or no notice, so customer lock in is modest.",
+      "quote": "Our SCS segment enters into long-term contracts with customers that can be canceled on little or no notice under certain circumstances."
+    },
+    "O1": {
+      "score": 5,
+      "rationale": "Managing storerooms, procurement and reporting for customers involves rules based back office work that AI can speed up.",
+      "quote": "inventory optimization and management; store-room management; transaction consolidation and control; vendor oversight and procurement cost optimization; productivity improvement services; and customized reporting."
+    },
+    "O2": {
+      "score": 4,
+      "rationale": "Sales and service teams quote, answer and advise across a million items, so AI help is useful but the work is largely people driven.",
+      "quote": "Sales are directly solicited from customers by our sales force. Our SC facilities are stocked and staffed with knowledgeable sales associates and backed by a centralized customer service team of experienced industry professionals."
+    },
+    "O3": {
+      "score": 5,
+      "rationale": "DXP already builds assessment tools and templates to cut customer supply chain cost, which AI could turn into a stronger and broader offering.",
+      "quote": "We have developed assessment tools and master plan templates aimed at taking cost out of supply chain processes, streamlining operations and boosting productivity."
+    },
+    "O4": {
+      "score": 5,
+      "rationale": "Product application knowledge across many industries is the edge DXP claims over catalog sellers, and AI could spread that expertise further.",
+      "quote": "While certain catalog distributors provide product offerings as broad as ours, these competitors do not offer the product application, technical expertise and after-the-sale services that we provide."
+    }
+  },
+  "summary": "Physical distribution, same day service and pump fabrication shield DXP, but manufacturers can cancel authorizations or sell direct. AI could help most in procurement, inventory management and quoting across its supply chain and service center work.",
+  "confidence": "medium",
+  "confidence_reason": "The filing never discusses AI, so the Opportunity scores rest on the nature of the work, and the customer switching cost evidence is thin."
+}

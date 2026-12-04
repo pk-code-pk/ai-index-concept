@@ -1,0 +1,53 @@
+{
+  "ticker": "CTAS",
+  "subscores": {
+    "D1": {
+      "score": 8,
+      "rationale": "Uniform, mat and first aid services are physical goods delivered and serviced on routes, which AI cannot replicate.",
+      "quote": "The Uniform Rental and Facility Services reportable operating segment consists of the rental and servicing of uniforms and other garments, including flame resistant clothing, mats, mops and shop towels and other ancillary items."
+    },
+    "D2": {
+      "score": 7,
+      "rationale": "Value stays with the route and plant operator, since the work is local and physical and no data layer sits above it.",
+      "quote": "The primary markets served by each of the Cintas operating segments are local in nature and highly fragmented."
+    },
+    "D3": {
+      "score": 7,
+      "rationale": "About 12,500 routes, 484 facilities and 12 distribution centers form a dense physical network that a new entrant would struggle to copy.",
+      "quote": "At May 31, 2026, Cintas, in total, had approximately 12,500 local delivery routes, 484 operational facilities and 12 distribution centers."
+    },
+    "D4": {
+      "score": 8,
+      "rationale": "Cintas sells and delivers directly to over one million businesses and no customer exceeds one percent of revenue, so there is little middleman risk.",
+      "quote": "This diversity in customer base results in no individual customer accounting for greater than one percent of Cintas' total revenue."
+    },
+    "D5": {
+      "score": 6,
+      "rationale": "Customers get recurring on-route service, but the filing says little about contracts, and it notes some customers could bring services in-house.",
+      "quote": "In addition, businesses may decide to perform certain services in-house instead of outsourcing these services."
+    },
+    "O1": {
+      "score": 5,
+      "rationale": "Cintas lists AI uses across customer service, sales, route optimization, supply chain and analytics, so applicability is broad, though adoption is already under way.",
+      "quote": "We are increasingly utilizing artificial intelligence (AI), including generative AI, machine learning, automation and other emerging technologies across various aspects of our business, including customer service, sales and marketing, logistics and route optimization"
+    },
+    "O2": {
+      "score": 4,
+      "rationale": "With about 48,100 employees, mostly route drivers and plant workers, AI could trim overhead but not compress the main work.",
+      "quote": "At May 31, 2026, Cintas employed approximately 48,100 employee-partners in our global workforce, of which approximately 800 were represented by labor unions."
+    },
+    "O3": {
+      "score": 5,
+      "rationale": "Selling more products to customers on route and integrating a large acquisition give AI some room in cross-selling and operations.",
+      "quote": "In addition to these rental items, restroom cleaning services and supplies and the sale of items from our catalogs to our customers on route are included within this reportable operating segment."
+    },
+    "O4": {
+      "score": 5,
+      "rationale": "Safety and compliance products and training involve some expert knowledge, but the volume of judgment work is modest.",
+      "quote": "With products and services including uniforms, mats, mops, shop towels, restroom supplies, workplace water services, first aid and safety products, automated external defibrillators (AEDs), eye-wash stations, safety training, fire extinguishers, sprinkler systems and alarm testing"
+    }
+  },
+  "summary": "Physical rental, laundering and delivery routes across a large facility network make Cintas hard for AI to displace. AI could help most with route optimization, inventory planning and sales targeting across over one million customers.",
+  "confidence": "medium",
+  "confidence_reason": "Risk factors add AI use and competition detail, but the filing still says little about contract terms or switching costs, so D5 stays thinly supported."
+}

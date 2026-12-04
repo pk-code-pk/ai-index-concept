@@ -1,0 +1,73 @@
+{
+  "ticker": "ABM",
+  "calibrated_against": [
+    "Yellowstone Landscape",
+    "FirstCall Mechanical",
+    "Prodigy Commercial HVAC",
+    "Rumble Pest Solutions"
+  ],
+  "subscores": {
+    "D1": {
+      "score": 9,
+      "rationale": "Cleaning buildings, running parking and airport services and maintaining mechanical and electrical systems is hands-on work done by a large frontline workforce that AI cannot stand in for.",
+      "quote": "our frontline employees represented 92% of our total workforce, while staff and management employees represented the other 8%",
+      "section": "Item 1"
+    },
+    "D2": {
+      "score": 7,
+      "rationale": "Value stays with the labor provider, but gross margin near 12 percent and price concessions on rebids show a thin profit pool that clients squeeze, which is a conventional pressure and not an AI shift.",
+      "quote": "The decrease in gross margin was primarily driven by strategic pricing decisions within M&D and B&I as well as the management of contract escalation timing to maintain and expand certain customer accounts within B&I.",
+      "section": "Item 7"
+    },
+    "D3": {
+      "score": 6,
+      "rationale": "Management states plainly that entry is cheap in facility services, so protection comes only from scale, bonding capacity, union relationships and bid prequalification, weaker than the licensed trades in the calibration set.",
+      "quote": "The low cost of entry in the facility services business results in a very competitive market.",
+      "section": "Item 1"
+    },
+    "D4": {
+      "score": 7,
+      "rationale": "ABM contracts directly with building owners and operators and is itself the executor, with the main bypass risk being clients doing the work themselves.",
+      "quote": "We also compete indirectly with companies that can perform for themselves one or more of the services we provide.",
+      "section": "Item 1"
+    },
+    "D5": {
+      "score": 5,
+      "rationale": "Retention has been high in practice, but most contracts can be ended on short notice and are regularly rebid on price, so lock-in is weak.",
+      "quote": "We primarily provide services pursuant to agreements that are cancelable by either party upon 30 to 90 days’ notice.",
+      "section": "Item 1A"
+    },
+    "O1": {
+      "score": 4,
+      "rationale": "AI fits workforce scheduling, recruiting and retention for 113,000 people, bidding and pricing, and back office, but direct labor is two thirds of revenue and untouched.",
+      "quote": "the use of advanced data analytics for sales targeting, employee retention, and recruiting",
+      "section": "Item 7"
+    },
+    "O2": {
+      "score": 4,
+      "rationale": "On thin margins even modest support function savings matter, as the restructuring target shows, but the gains are overhead trims and not order of magnitude changes.",
+      "quote": "this program is expected to deliver approximately $35.0 million of annualized cost savings",
+      "section": "Item 7"
+    },
+    "O3": {
+      "score": 3,
+      "rationale": "Revenue scales with labor hours on site, so AI improves labor management and overhead but does not open a new model or throughput multiplier.",
+      "quote": "Direct labor costs represented 68% of our total revenue for 2025.",
+      "section": "Item 1"
+    },
+    "O4": {
+      "score": 3,
+      "rationale": "Operating data across 20,000 clients and some engineering and energy know-how exist, but most of the work is procedural with little expert judgment at volume to amplify.",
+      "quote": "With a widely distributed workforce serving over 20,000 clients across multiple nations and geographic regions",
+      "section": "Item 1"
+    }
+  },
+  "summary": "ABM sells physical facility labor that AI cannot substitute, but its durability is held back by low entry barriers, short-notice contracts and thin, bid-driven margins. AI can help with workforce management, sales targeting and overhead for a very large frontline workforce, which is a useful efficiency lever on slim margins but not a transformation.",
+  "confidence": "medium",
+  "confidence_reason": "The business is clearly physical and well described, but it is more commoditized than any single calibration company and the filing discusses data analytics and ERP modernization without naming AI use, so D3, D5 and the O scores rest on judgment.",
+  "read": {
+    "chars": 117620,
+    "complete": true
+  },
+  "ai_mentions": "The only explicit AI mention is a cybersecurity line that emerging AI may intensify cyber risk; separately the ELEVATE program describes technology and data investments in analytics for sales targeting, employee retention and recruiting, client-facing tools and a new ERP."
+}

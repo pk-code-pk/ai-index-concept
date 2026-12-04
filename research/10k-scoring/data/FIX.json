@@ -1,0 +1,65 @@
+{
+ "ticker": "FIX",
+ "name": "COMFORT SYSTEMS USA INC",
+ "vertical": "Construction",
+ "cik": 1035983,
+ "sic": "Electrical Work",
+ "filing": {
+  "form": "10-K",
+  "filed": "2026-02-19",
+  "period": "2025-12-31",
+  "url": "https://www.sec.gov/Archives/edgar/data/1035983/000110465926017530/fix-20251231x10k.htm"
+ },
+ "employees": {
+  "value": 22700,
+  "context": "a national sales force in our national accounts group.  Human Capital Resources   Employees \u2014As of December 31, 2025, we had approximately 22,700 employees as compared to approximately 18,300 employees as of December 31, 2024. We have"
+ },
+ "financials": {
+  "revenue": {
+   "value": 9101641000,
+   "end": "2025-12-31",
+   "tag": "Revenues",
+   "filed": "2026-02-19"
+  },
+  "operating_income": {
+   "value": 1314589000,
+   "end": "2025-12-31",
+   "tag": "OperatingIncomeLoss",
+   "filed": "2026-02-19"
+  },
+  "da": {
+   "value": 62400000,
+   "end": "2025-12-31",
+   "tag": "DepreciationAndAmortization",
+   "filed": "2026-02-19"
+  },
+  "gross_profit": {
+   "value": 2195899000,
+   "end": "2025-12-31",
+   "tag": "GrossProfit",
+   "filed": "2026-02-19"
+  },
+  "sga": {
+   "value": 883284000,
+   "end": "2025-12-31",
+   "tag": "SellingGeneralAndAdministrativeExpense",
+   "filed": "2026-02-19"
+  },
+  "net_income": {
+   "value": 1022558000,
+   "end": "2025-12-31",
+   "tag": "NetIncomeLoss",
+   "filed": "2026-02-19"
+  },
+  "receivables": {
+   "value": 382867000,
+   "end": "2017-12-31",
+   "tag": "AccountsReceivableNetCurrent",
+   "filed": "2018-02-22"
+  }
+ },
+ "chars": {
+  "business": 36685,
+  "risks": 62765
+ }
+}

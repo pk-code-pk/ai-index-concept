@@ -1,0 +1,55 @@
+{
+ "ticker": "STRL",
+ "name": "STERLING INFRASTRUCTURE, INC.",
+ "vertical": "Construction",
+ "cik": 874238,
+ "sic": "Heavy Construction Other Than Bldg Const - Contractors",
+ "filing": {
+  "form": "10-K",
+  "filed": "2026-02-26",
+  "period": "2025-12-31",
+  "url": "https://www.sec.gov/Archives/edgar/data/874238/000087423826000024/strl-20251231.htm"
+ },
+ "employees": {
+  "value": 4400,
+  "context": "s may be subject to more restrictive conditions than currently exist.   Human Capital   At December 31, 2025, the Company had approximately 4,400 employees, comprised of approximately 1,200 salaried employees and approximately 3,200 ho"
+ },
+ "financials": {
+  "revenue": {
+   "value": 2490049000,
+   "end": "2025-12-31",
+   "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+   "filed": "2026-02-26"
+  },
+  "operating_income": {
+   "value": 405916000,
+   "end": "2025-12-31",
+   "tag": "OperatingIncomeLoss",
+   "filed": "2026-02-26"
+  },
+  "da": {
+   "value": 77114000,
+   "end": "2025-12-31",
+   "tag": "DepreciationDepletionAndAmortization",
+   "filed": "2026-02-26"
+  },
+  "gross_profit": {
+   "value": 572314000,
+   "end": "2025-12-31",
+   "tag": "GrossProfit",
+   "filed": "2026-02-26"
+  },
+  "sga": null,
+  "net_income": {
+   "value": 290153000,
+   "end": "2025-12-31",
+   "tag": "NetIncomeLoss",
+   "filed": "2026-02-26"
+  },
+  "receivables": null
+ },
+ "chars": {
+  "business": 25274,
+  "risks": 68009
+ }
+}

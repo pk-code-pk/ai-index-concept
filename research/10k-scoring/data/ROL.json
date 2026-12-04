@@ -1,0 +1,60 @@
+{
+ "ticker": "ROL",
+ "name": "ROLLINS INC",
+ "vertical": "Field services",
+ "cik": 84839,
+ "sic": "Services-To Dwellings & Other Buildings",
+ "filing": {
+  "form": "10-K",
+  "filed": "2026-02-12",
+  "period": "2025-12-31",
+  "url": "https://www.sec.gov/Archives/edgar/data/84839/000008483926000008/rol-20251231.htm"
+ },
+ "employees": {
+  "value": 21946,
+  "context": "ion. We develop and engage our teammates through our training at all levels of our organization.   As of December 31, 2025, the Company had 21,946 employees. Approximately 19,700 of our employees were located in the United States, with"
+ },
+ "financials": {
+  "revenue": {
+   "value": 3761050000,
+   "end": "2025-12-31",
+   "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+   "filed": "2026-02-12"
+  },
+  "operating_income": {
+   "value": 726068000,
+   "end": "2025-12-31",
+   "tag": "OperatingIncomeLoss",
+   "filed": "2026-02-12"
+  },
+  "da": {
+   "value": 124744000,
+   "end": "2025-12-31",
+   "tag": "DepreciationAndAmortization",
+   "filed": "2026-02-12"
+  },
+  "gross_profit": null,
+  "sga": {
+   "value": 1133232000,
+   "end": "2025-12-31",
+   "tag": "SellingGeneralAndAdministrativeExpense",
+   "filed": "2026-02-12"
+  },
+  "net_income": {
+   "value": 526705000,
+   "end": "2025-12-31",
+   "tag": "NetIncomeLoss",
+   "filed": "2026-02-12"
+  },
+  "receivables": {
+   "value": 202518000,
+   "end": "2025-12-31",
+   "tag": "AccountsReceivableNetCurrent",
+   "filed": "2026-02-12"
+  }
+ },
+ "chars": {
+  "business": 35823,
+  "risks": 41063
+ }
+}

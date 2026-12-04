@@ -1,0 +1,58 @@
+{
+  "ticker": "ROL",
+  "calibrated_against": [
+    "PestCo Holdings",
+    "Rumble Pest Solutions",
+    "The Wrench Group"
+  ],
+  "subscores": {
+    "D1": {
+      "score": 9,
+      "rationale": "Treating pests at customer properties is hands-on work that AI cannot do for the customer.",
+      "quote": "Pest control generally consists of assessing a customer's property for conditions that invite pests, tackling current infestations, and stopping the life cycle to prevent future invaders."
+    },
+    "D2": {
+      "score": 7,
+      "rationale": "Value stays with the local service operator, since pest control is delivered on site and no software layer sits above it.",
+      "quote": "The majority of our business runs on our proprietary Branch Operating Support System (“BOSS”), which offers a back-end interface to facilitate service tracking and payment processing for technicians."
+    },
+    "D3": {
+      "score": 7,
+      "rationale": "Pesticide rules and route density protect Rollins, but the filing itself says barriers to entry are low and markets are fragmented.",
+      "quote": "We operate in a highly competitive environment with fragmented markets and low barriers to entry."
+    },
+    "D4": {
+      "score": 7,
+      "rationale": "Rollins serves homes and businesses directly through its own technicians and franchises, so few middlemen sit between it and its customers.",
+      "quote": "We focus on creating the best customer experience that will enable a loyal customer base and in turn reduce the amount of churn across our customer base."
+    },
+    "D5": {
+      "score": 6,
+      "rationale": "About 75% of revenue is recurring, but the filing names do-it-yourself options and rivals as constant pressure on customer retention.",
+      "quote": "Recurring services, which make up the majority of our business, include ongoing pest prevention treatment under a scheduled service agreement and relationships often extend over multi-year periods."
+    },
+    "O1": {
+      "score": 4,
+      "rationale": "Rollins says it is already adding AI to services and operations, but the core work is physical treatment, so gains are in routing and admin.",
+      "quote": "We are increasingly incorporating AI capabilities into the development of technologies and our business operations, our services, and other operational and administrative processes."
+    },
+    "O2": {
+      "score": 4,
+      "rationale": "Most of about 21,900 employees are field technicians and branch staff, so AI can trim overhead but not compress the main work.",
+      "quote": "As of December 31, 2025, the Company had 21,946 employees. Approximately 19,700 of our employees were located in the United States, with approximately 17,560 employees at U.S. branch offices. Of the U.S. employees, less than 2% are represented by a labor union or covered by a collective bargaining agreement."
+    },
+    "O3": {
+      "score": 3,
+      "rationale": "AI could help upselling and route planning, but growth still depends on adding technicians and acquiring branches, not on AI.",
+      "quote": "We approach our operations from the perspective that everything we do can be improved upon. We are constantly striving to improve our service levels by optimizing our business model and modernizing our business."
+    },
+    "O4": {
+      "score": 3,
+      "rationale": "Technician judgment follows set treatment procedures, with little expert pattern work that AI could multiply at volume.",
+      "quote": "in-depth reviews by our tenured Entomology Department to confirm they meet our strict requirements."
+    }
+  },
+  "summary": "Hands-on treatment at customer properties, pesticide rules, dense routes and mostly recurring contracts protect Rollins from AI, although the filing admits entry barriers are low. AI helps mainly in routing, scheduling, customer contact and cross-selling.",
+  "confidence": "high",
+  "confidence_reason": "Item 1 and the risk factors cover competition, labor, AI use, contracts and regulation, so only the Opportunity scores lean on inference from the labor mix."
+}

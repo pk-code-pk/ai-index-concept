@@ -1,0 +1,65 @@
+{
+ "ticker": "WSO",
+ "name": "WATSCO INC",
+ "vertical": "Industrial distribution",
+ "cik": 105016,
+ "sic": "Wholesale-Hardware & Plumbing & Heating Equipment & Supplies",
+ "filing": {
+  "form": "10-K",
+  "filed": "2026-02-27",
+  "period": "2025-12-31",
+  "url": "https://www.sec.gov/Archives/edgar/data/105016/000119312526082486/wso-20251231.htm"
+ },
+ "employees": {
+  "value": 7050,
+  "context": "As of December 31, 2025, we employed approximately 6,950 full-time and 100 part-time employees (approximately 7,050 total employees)"
+ },
+ "financials": {
+  "revenue": {
+   "value": 7239290000,
+   "end": "2025-12-31",
+   "tag": "Revenues",
+   "filed": "2026-02-27"
+  },
+  "operating_income": {
+   "value": 720347000,
+   "end": "2025-12-31",
+   "tag": "OperatingIncomeLoss",
+   "filed": "2026-02-27"
+  },
+  "da": {
+   "value": 43752000,
+   "end": "2025-12-31",
+   "tag": "DepreciationDepletionAndAmortization",
+   "filed": "2026-02-27"
+  },
+  "gross_profit": {
+   "value": 2030464000,
+   "end": "2025-12-31",
+   "tag": "GrossProfit",
+   "filed": "2026-02-27"
+  },
+  "sga": {
+   "value": 1337882000,
+   "end": "2025-12-31",
+   "tag": "SellingGeneralAndAdministrativeExpense",
+   "filed": "2026-02-27"
+  },
+  "net_income": {
+   "value": 496994000,
+   "end": "2025-12-31",
+   "tag": "NetIncomeLoss",
+   "filed": "2026-02-27"
+  },
+  "receivables": {
+   "value": 796181000,
+   "end": "2025-12-31",
+   "tag": "AccountsReceivableNetCurrent",
+   "filed": "2026-02-27"
+  }
+ },
+ "chars": {
+  "business": 45632,
+  "risks": 23033
+ }
+}

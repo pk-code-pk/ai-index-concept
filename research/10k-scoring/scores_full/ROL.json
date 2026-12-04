@@ -1,0 +1,72 @@
+{
+  "ticker": "ROL",
+  "calibrated_against": [
+    "PestCo Holdings",
+    "Rumble Pest Solutions",
+    "Pye-Barker Fire & Safety"
+  ],
+  "subscores": {
+    "D1": {
+      "score": 9,
+      "rationale": "The paid outcome is pests physically removed from a property by a licensed technician, which software cannot deliver.",
+      "quote": "Pest control generally consists of assessing a customer's property for conditions that invite pests, tackling current infestations, and stopping the life cycle to prevent future invaders.",
+      "section": "Item 1"
+    },
+    "D2": {
+      "score": 8,
+      "rationale": "Profit sits with whoever owns the recurring customer contract and the route, and Rollins owns both with gross margin holding near 53 percent.",
+      "quote": "As of December 31, 2025, approximately 75% of our business was recurring services, 10% was ancillary services, and 15% was one-time services.",
+      "section": "Item 1"
+    },
+    "D3": {
+      "score": 8,
+      "rationale": "Management itself calls entry barriers low for small operators, but pesticide licensing, 800 plus locations, route density and the Orkin brand are things an AI native entrant cannot conjure, in line with Ciridae's pest control peers.",
+      "quote": "We operate in a highly competitive environment with fragmented markets and low barriers to entry.",
+      "section": "Item 1"
+    },
+    "D4": {
+      "score": 7,
+      "rationale": "Rollins sells direct to two million customers with its own brands and sales force, so there is no middle layer to bypass, though digital lead generation is a dependency.",
+      "quote": "more than two million residential and commercial customers from more than 800 Company-owned and franchised locations",
+      "section": "Item 1"
+    },
+    "D5": {
+      "score": 6,
+      "rationale": "Recurring agreements and multi-year relationships give inertia, but residential customers can change provider easily and the company treats churn as a core issue.",
+      "quote": "reduce the amount of churn across our customer base",
+      "section": "Item 1"
+    },
+    "O1": {
+      "score": 4,
+      "rationale": "AI applies to routing, scheduling, call handling, sales and marketing and back office, while the largest cost line is field technicians doing physical work.",
+      "quote": "We have strategically invested in proprietary routing and scheduling technologies to increase our competitive advantage",
+      "section": "Item 1"
+    },
+    "O2": {
+      "score": 4,
+      "rationale": "Selling and administrative costs are about 30 percent of revenue so support layer gains are real, but margins moved only 10 basis points and the company already runs proprietary routing, limiting what is left.",
+      "quote": "As a percentage of revenue, SG&A increased 10 basis points to 30.1% in 2025 compared to 30.0% in 2024.",
+      "section": "Item 7"
+    },
+    "O3": {
+      "score": 3,
+      "rationale": "Growth still scales with technicians, routes and acquisitions, so AI improves margins at the edges without changing the business model.",
+      "quote": "Our ability to expand our operations is in part impacted by our ability to increase our labor force.",
+      "section": "Item 1A"
+    },
+    "O4": {
+      "score": 4,
+      "rationale": "An in-house entomology team and service data across two million customers offer some expertise to amplify, a notch above a small regional operator, but the know-how is mostly procedural.",
+      "quote": "coupled with in-depth reviews by our tenured Entomology Department to confirm they meet our strict requirements",
+      "section": "Item 1"
+    }
+  },
+  "summary": "Rollins is a physical, licensed, recurring pest control business that AI cannot substitute, with durability capped mainly by low entry barriers and moderate customer switching costs. AI is a support layer efficiency story in routing, sales and administration, and the company says it is already adopting it, so the remaining step-change is modest.",
+  "confidence": "high",
+  "confidence_reason": "The business maps directly onto Ciridae's two rated pest control companies and the filing gives clear cost structure and technology disclosures.",
+  "read": {
+    "chars": 132150,
+    "complete": true
+  },
+  "ai_mentions": "A dedicated risk factor says Rollins is increasingly incorporating AI into technology development, services and administrative processes and believes it improves efficiency and service quality, and Item 1 describes the proprietary BOSS routing and scheduling platform, but no specific AI use cases or spending are given."
+}

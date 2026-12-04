@@ -1,0 +1,65 @@
+{
+ "ticker": "IESC",
+ "name": "IES Holdings, Inc.",
+ "vertical": "Construction",
+ "cik": 1048268,
+ "sic": "Electrical Work",
+ "filing": {
+  "form": "10-K",
+  "filed": "2026-11-20",
+  "period": "2026-09-30",
+  "url": "https://www.sec.gov/Archives/edgar/data/1048268/000104826826000175/iesc-20260930.htm"
+ },
+ "employees": {
+  "value": 12661,
+  "context": "At September 30, 2026, we had 12,661 employees, of which 12,583 were full-time employees"
+ },
+ "financials": {
+  "revenue": {
+   "value": 4477915000,
+   "end": "2026-09-30",
+   "tag": "Revenues",
+   "filed": "2026-11-20"
+  },
+  "operating_income": {
+   "value": 605697000,
+   "end": "2026-09-30",
+   "tag": "OperatingIncomeLoss",
+   "filed": "2026-11-20"
+  },
+  "da": {
+   "value": 63281000,
+   "end": "2026-09-30",
+   "tag": "DepreciationDepletionAndAmortization",
+   "filed": "2026-11-20"
+  },
+  "gross_profit": {
+   "value": 1189334000,
+   "end": "2026-09-30",
+   "tag": "GrossProfit",
+   "filed": "2026-11-20"
+  },
+  "sga": {
+   "value": 584327000,
+   "end": "2026-09-30",
+   "tag": "SellingGeneralAndAdministrativeExpense",
+   "filed": "2026-11-20"
+  },
+  "net_income": {
+   "value": 536604000,
+   "end": "2026-09-30",
+   "tag": "NetIncomeLoss",
+   "filed": "2026-11-20"
+  },
+  "receivables": {
+   "value": 989586000,
+   "end": "2026-09-30",
+   "tag": "AccountsReceivableNetCurrent",
+   "filed": "2026-11-20"
+  }
+ },
+ "chars": {
+  "business": 47367,
+  "risks": 58313
+ }
+}

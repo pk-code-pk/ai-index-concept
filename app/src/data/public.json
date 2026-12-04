@@ -1,0 +1,1230 @@
+{
+ "generated": "2026-12-03",
+ "method": "AI-estimated from each company's latest Form 10-K, read in full for three sections (Item 1 business, Item 1A risk factors, Item 7 management's discussion), against Ciridae's published framework, calibrated against Ciridae's own published ratings for 25 comparable private companies. Financials as reported to the SEC (XBRL). Not Ciridae's published scores.",
+ "index_medians": {
+  "durability": 66,
+  "opportunity": 52.5
+ },
+ "companies": [
+  {
+   "ticker": "ABM",
+   "name": "ABM INDUSTRIES INC /DE/",
+   "vertical": "Field services",
+   "sic": "Services-To Dwellings & Other Buildings",
+   "filing": {
+    "form": "10-K",
+    "filed": "2025-12-19",
+    "period": "2025-10-31",
+    "url": "https://www.sec.gov/Archives/edgar/data/771497/000077149725000031/abm-20251031.htm"
+   },
+   "durability": 68.0,
+   "opportunity": 35.0,
+   "score": 48.8,
+   "quadrant": "Fortress",
+   "subscores": {
+    "D1": {
+     "score": 9,
+     "rationale": "Cleaning buildings, running parking and airport services and maintaining mechanical and electrical systems is hands-on work done by a large frontline workforce that AI cannot stand in for.",
+     "quote": "our frontline employees represented 92% of our total workforce, while staff and management employees represented the other 8%",
+     "section": "Business"
+    },
+    "D2": {
+     "score": 7,
+     "rationale": "Value stays with the labor provider, but gross margin near 12 percent and price concessions on rebids show a thin profit pool that clients squeeze, which is a conventional pressure and not an AI shift.",
+     "quote": "The decrease in gross margin was primarily driven by strategic pricing decisions within M&D and B&I as well as the management of contract escalation timing to maintain and expand certain customer accounts within B&I.",
+     "section": "Management discussion"
+    },
+    "D3": {
+     "score": 6,
+     "rationale": "Management states plainly that entry is cheap in facility services, so protection comes only from scale, bonding capacity, union relationships and bid prequalification, weaker than the licensed trades in the calibration set.",
+     "quote": "The low cost of entry in the facility services business results in a very competitive market.",
+     "section": "Business"
+    },
+    "D4": {
+     "score": 7,
+     "rationale": "ABM contracts directly with building owners and operators and is itself the executor, with the main bypass risk being clients doing the work themselves.",
+     "quote": "We also compete indirectly with companies that can perform for themselves one or more of the services we provide.",
+     "section": "Business"
+    },
+    "D5": {
+     "score": 5,
+     "rationale": "Retention has been high in practice, but most contracts can be ended on short notice and are regularly rebid on price, so lock-in is weak.",
+     "quote": "We primarily provide services pursuant to agreements that are cancelable by either party upon 30 to 90 days\u2019 notice.",
+     "section": "Risk factors"
+    },
+    "O1": {
+     "score": 4,
+     "rationale": "AI fits workforce scheduling, recruiting and retention for 113,000 people, bidding and pricing, and back office, but direct labor is two thirds of revenue and untouched.",
+     "quote": "the use of advanced data analytics for sales targeting, employee retention, and recruiting",
+     "section": "Management discussion"
+    },
+    "O2": {
+     "score": 4,
+     "rationale": "On thin margins even modest support function savings matter, as the restructuring target shows, but the gains are overhead trims and not order of magnitude changes.",
+     "quote": "this program is expected to deliver approximately $35.0 million of annualized cost savings",
+     "section": "Management discussion"
+    },
+    "O3": {
+     "score": 3,
+     "rationale": "Revenue scales with labor hours on site, so AI improves labor management and overhead but does not open a new model or throughput multiplier.",
+     "quote": "Direct labor costs represented 68% of our total revenue for 2025.",
+     "section": "Business"
+    },
+    "O4": {
+     "score": 3,
+     "rationale": "Operating data across 20,000 clients and some engineering and energy know-how exist, but most of the work is procedural with little expert judgment at volume to amplify.",
+     "quote": "With a widely distributed workforce serving over 20,000 clients across multiple nations and geographic regions",
+     "section": "Business"
+    }
+   },
+   "summary": "ABM sells physical facility labor that AI cannot substitute, but its durability is held back by low entry barriers, short-notice contracts and thin, bid-driven margins. AI can help with workforce management, sales targeting and overhead for a very large frontline workforce, which is a useful efficiency lever on slim margins but not a transformation.",
+   "confidence": "medium",
+   "confidence_reason": "The business is clearly physical and well described, but it is more commoditized than any single calibration company and the filing discusses data analytics and ERP modernization without naming AI use, so D3, D5 and the O scores rest on judgment.",
+   "financials": {
+    "fiscal_year_end": "2025-10-31",
+    "revenue": 8745900000,
+    "operating_income": 311700000,
+    "operating_margin": 0.0356,
+    "depreciation_amortization": 105600000,
+    "ebitda_approx": 417300000,
+    "ebitda_margin_approx": 0.0477,
+    "gross_margin": null,
+    "sga_share": 0.0797,
+    "receivable_days": 61.4,
+    "employees": 113000,
+    "revenue_per_employee": 77397,
+    "tags": {
+     "revenue": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "da": "DepreciationDepletionAndAmortization",
+     "receivables": "AccountsAndOtherReceivablesNetCurrent"
+    },
+    "employees_source": "ives described below.   Direct labor costs represented 68% of our total revenue for 2025. As of October 31, 2025, we employed approximately 113,000 employees, of whom approximately 51,000, or 45%, were subject to various local collective"
+   },
+   "calibrated_against": [
+    "Yellowstone Landscape",
+    "FirstCall Mechanical",
+    "Prodigy Commercial HVAC",
+    "Rumble Pest Solutions"
+   ],
+   "ai_mentions": "The only explicit AI mention is a cybersecurity line that emerging AI may intensify cyber risk; separately the ELEVATE program describes technology and data investments in analytics for sales targeting, employee retention and recruiting, client-facing tools and a new ERP."
+  },
+  {
+   "ticker": "CTAS",
+   "name": "CINTAS CORP",
+   "vertical": "Field services",
+   "sic": "Men's & Boys' Furnishgs, Work Clothg, & Allied Garments",
+   "filing": {
+    "form": "10-K",
+    "filed": "2026-07-29",
+    "period": "2026-05-31",
+    "url": "https://www.sec.gov/Archives/edgar/data/723254/000072325426000028/ctas-20260531.htm"
+   },
+   "durability": 82.0,
+   "opportunity": 37.5,
+   "score": 55.5,
+   "quadrant": "Fortress",
+   "subscores": {
+    "D1": {
+     "score": 9,
+     "rationale": "Customers pay for clean uniforms, mats, restroom supplies, first aid cabinets and fire equipment physically delivered and serviced on site, which no AI output can replace.",
+     "quote": "Over 95% of the Company's revenue is derived from fees for route servicing of Uniform Rental and Facility Services, First Aid and Safety Services and Fire Protection Services customers, performed by a Cintas employee-partner, at the customer's location of business.",
+     "section": "Management discussion"
+    },
+    "D2": {
+     "score": 8,
+     "rationale": "Profit stays with the owner of the plants, routes and customer contracts, and operating margin rose again to about 23 percent with no sign of value leaking to another layer.",
+     "quote": "Operating income as a percent of revenue was 24.1% compared to 23.5% in fiscal 2025.",
+     "section": "Management discussion"
+    },
+    "D3": {
+     "score": 9,
+     "rationale": "A national network of laundry plants, branches, distribution centers and thousands of routes, plus environmental permitting, is a physical and capital barrier software entrants cannot copy.",
+     "quote": "Cintas, in total, had approximately 12,500 local delivery routes, 484 operational facilities and 12 distribution centers",
+     "section": "Business"
+    },
+    "D4": {
+     "score": 8,
+     "rationale": "Cintas owns the customer relationship directly through its own route and sales people with no intermediary to bypass, the main leakage being customers bringing work in house or buying products online.",
+     "quote": "This frequent contact with our customers enables us to develop close personal relationships.",
+     "section": "Management discussion"
+    },
+    "D5": {
+     "score": 7,
+     "rationale": "Rental programs with garments in service, weekly route visits and cross-sold services make leaving a hassle, though the markets are fragmented and the filing acknowledges some lost business each year.",
+     "quote": "The combination of our distribution system and these strong customer relationships provides a platform from which we launch additional products and services.",
+     "section": "Management discussion"
+    },
+    "O1": {
+     "score": 4,
+     "rationale": "AI touches sales, customer service, routing, supply chain and back office, which management already lists, but production and delivery labor dominate the cost base.",
+     "quote": "across various aspects of our business, including customer service, sales and marketing, logistics and route optimization, supply chain management, operational processes, data analytics, software development and internal business functions",
+     "section": "Risk factors"
+    },
+    "O2": {
+     "score": 4,
+     "rationale": "Selling and administrative spend is over a quarter of revenue so there is room to gain, yet the company is already capturing efficiency through its own technology spending, which trims the unrealized part.",
+     "quote": "Selling and administrative expenses increased $271.7 million, to 27.4% as a percent of revenue, compared to 27.2% in fiscal 2025.",
+     "section": "Management discussion"
+    },
+    "O3": {
+     "score": 3,
+     "rationale": "Growth comes from more sales reps, more routes, deeper product penetration and acquisitions such as UniFirst, so AI sharpens the model without changing it.",
+     "quote": "New business growth resulted from an increase in the number and productivity of sales representatives.",
+     "section": "Management discussion"
+    },
+    "O4": {
+     "score": 4,
+     "rationale": "Service history across a million business customers supports cross-sell and route intelligence, but the know-how is operational and procedural, not expert judgment applied at volume.",
+     "quote": "helps more than one million businesses of all types and sizes",
+     "section": "Business"
+    }
+   },
+   "summary": "Cintas is a route-based physical service business with large plant and route density, direct customer relationships and rising margins, so its position is well protected from AI disruption. AI is a real but bounded efficiency lever in sales, routing and administration, and management is already deploying it internally, leaving a modest remaining step-change.",
+   "confidence": "high",
+   "confidence_reason": "The business model is clearly described and sits squarely among Ciridae's field service comparables, with an unusually explicit AI disclosure.",
+   "financials": {
+    "fiscal_year_end": "2026-05-31",
+    "revenue": 11264761000,
+    "operating_income": 2606512000,
+    "operating_margin": 0.2314,
+    "depreciation_amortization": 512846000,
+    "ebitda_approx": 3119358000,
+    "ebitda_margin_approx": 0.2769,
+    "gross_margin": 0.5067,
+    "sga_share": 0.274,
+    "receivable_days": 50.4,
+    "employees": 48100,
+    "revenue_per_employee": 234195,
+    "tags": {
+     "revenue": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "da": "DepreciationDepletionAndAmortization",
+     "receivables": "AccountsReceivableNetCurrent"
+    },
+    "employees_source": "and values our employee-partners share are the driving force behind all our accomplishments. At May 31, 2026, Cintas employed approximately 48,100 employee-partners in our global workforce, of which approximately 800 were represented by labor u"
+   },
+   "calibrated_against": [
+    "Service Logic",
+    "Pye-Barker Fire & Safety",
+    "Yellowstone Landscape",
+    "PestCo Holdings"
+   ],
+   "ai_mentions": "A full risk factor states Cintas is increasingly using AI, generative AI, machine learning and automation in customer service, sales and marketing, route optimization, supply chain, analytics and software development, and MD&A cites investment in technology and production efficiency gains, with no dollar figures."
+  },
+  {
+   "ticker": "DXPE",
+   "name": "DXP ENTERPRISES INC",
+   "vertical": "Industrial distribution",
+   "sic": "Wholesale-Industrial Machinery & Equipment",
+   "filing": {
+    "form": "10-K",
+    "filed": "2026-02-26",
+    "period": "2025-12-31",
+    "url": "https://www.sec.gov/Archives/edgar/data/1020710/000162828026012382/dxpe-20251231.htm"
+   },
+   "durability": 64.0,
+   "opportunity": 45.0,
+   "score": 53.7,
+   "quadrant": "Cooked",
+   "subscores": {
+    "D1": {
+     "score": 8,
+     "rationale": "Customers are buying pumps, bearings, safety gear and repair work for running plants, which are physical goods and hands-on services that AI cannot deliver.",
+     "quote": "providing MRO products, equipment and services, including technical expertise and logistics capabilities",
+     "section": "Business"
+    },
+    "D2": {
+     "score": 6,
+     "rationale": "Gross margin has risen three years running as the mix shifts toward engineered pump work, though the plain resale part of the business has ordinary distributor margin exposure.",
+     "quote": "The increase during the period was primarily attributable to IPS sales, going from 17.1% of consolidated sales in 2024 to 19.4% of sales in 2025",
+     "section": "Management discussion"
+    },
+    "D3": {
+     "score": 7,
+     "rationale": "A 200 plus facility network, manufacturer authorizations and pump fabrication and repair shops are real physical barriers, but the industry is fragmented and DXP is a mid-sized player in it.",
+     "quote": "With over 100 years of fabrication experience, we have acquired the technical expertise to ensure that our pumps and pump packages are built to meet the highest standards",
+     "section": "Business"
+    },
+    "D4": {
+     "score": 5,
+     "rationale": "It is a reseller whose supplier authorizations can be pulled at short notice, and its outsourced procurement segment is the kind of coordination layer software can absorb, offset by engineering and repair work that is hard to route around.",
+     "quote": "All of our distribution authorizations are subject to cancellation by the manufacturer, some upon little or no notice",
+     "section": "Business"
+    },
+    "D5": {
+     "score": 6,
+     "rationale": "On-site storerooms and vending at 89 customer sites and technical relationships create stickiness, but most sales are purchase orders and even the long contracts can be cancelled quickly.",
+     "quote": "Our SCS segment enters into long-term contracts with customers that can be canceled on little or no notice under certain circumstances",
+     "section": "Business"
+    },
+    "O1": {
+     "score": 5,
+     "rationale": "Procurement, inventory planning, quoting, inside sales and pump package design are information work AI can help with, but the bulk of the business is stocking, moving, building and repairing equipment.",
+     "quote": "inventory optimization and management; store-room management; transaction consolidation and control; vendor oversight and procurement cost optimization",
+     "section": "Business"
+    },
+    "O2": {
+     "score": 5,
+     "rationale": "Selling and admin cost is about 23 percent of sales and labor heavy, so support-side automation could lift an 8.8 percent operating margin noticeably, without touching product cost.",
+     "quote": "After the cost of the products we sell, labor costs are our largest expense",
+     "section": "Risk factors"
+    },
+    "O3": {
+     "score": 3,
+     "rationale": "Management frames technology as a productivity aid for existing functions, and nothing suggests AI would open new markets or change the model.",
+     "quote": "centralizing product distribution, customer service and inside sales functions, and using information technology to increase employee productivity",
+     "section": "Management discussion"
+    },
+    "O4": {
+     "score": 5,
+     "rationale": "Application know-how in rotating equipment and custom pump engineering is real expert judgment that AI could spread across more salespeople and quotes, more so than at a pure box-moving distributor.",
+     "quote": "these competitors do not offer the product application, technical expertise and after-the-sale services that we provide",
+     "section": "Business"
+    }
+   },
+   "summary": "DXP is a technical MRO distributor with a growing pump engineering and fabrication arm, protected by physical product, branch footprint and application expertise but exposed as a reseller with cancellable supplier rights and few long-term customer contracts. AI opportunity is moderate, concentrated in procurement, quoting, inside sales and engineering support, and the filing shows no AI effort yet.",
+   "confidence": "medium",
+   "confidence_reason": "The full filing was read and the business is clear, but it says nothing about AI plans and the mix of resale, fabrication and outsourced procurement makes the disintermediation and domain intelligence ratings a judgment call.",
+   "financials": {
+    "fiscal_year_end": "2025-12-31",
+    "revenue": 2016365000,
+    "operating_income": 176870000,
+    "operating_margin": 0.0877,
+    "depreciation_amortization": 32042000,
+    "ebitda_approx": 208912000,
+    "ebitda_margin_approx": 0.1036,
+    "gross_margin": 0.3154,
+    "sga_share": 0.2277,
+    "receivable_days": 72.0,
+    "employees": 3286,
+    "revenue_per_employee": 613623,
+    "tags": {
+     "revenue": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "da": "Depreciation + AmortizationOfIntangibleAssets",
+     "receivables": "AccountsReceivableNetCurrent"
+    },
+    "employees_source": "Total Employees 3,286 (table in Item 1, Human Capital)"
+   },
+   "calibrated_against": [
+    "Distribution International",
+    "mSupply",
+    "Painters Supply & Equipment",
+    "Supply Logic"
+   ],
+   "ai_mentions": "No mention of AI or machine learning found; the filing only refers to general IT investment, e-commerce and omni-channel initiatives, industrial vending, and using information technology to raise employee productivity."
+  },
+  {
+   "ticker": "EME",
+   "name": "EMCOR Group, Inc.",
+   "vertical": "Construction",
+   "sic": "Electrical Work",
+   "filing": {
+    "form": "10-K",
+    "filed": "2026-02-26",
+    "period": "2025-12-31",
+    "url": "https://www.sec.gov/Archives/edgar/data/105634/000010563426000025/eme-20251231.htm"
+   },
+   "durability": 78.0,
+   "opportunity": 42.5,
+   "score": 57.6,
+   "quadrant": "Fortress",
+   "subscores": {
+    "D1": {
+     "score": 9,
+     "rationale": "The product is electrical and mechanical systems physically built and maintained inside buildings by skilled trades, which AI cannot perform.",
+     "quote": "specialize principally in providing construction services relating to electrical and mechanical systems in all types of facilities",
+     "section": "Business"
+    },
+    "D2": {
+     "score": 8,
+     "rationale": "AI is pulling spending toward EMCOR rather than away from it, since data center construction is its fastest growing sector and margins are at or near record levels.",
+     "quote": "has benefited from the expansion of data centers to power AI and cloud computing",
+     "section": "Business"
+    },
+    "D3": {
+     "score": 8,
+     "rationale": "Small jobs are easy to enter, but the large projects that make up most construction revenue require bonding capacity, a track record and a 44,000 person skilled and largely union workforce that software entrants cannot assemble.",
+     "quote": "typically require significant technical and management skills and the financial strength to obtain performance bonds",
+     "section": "Business"
+    },
+    "D4": {
+     "score": 8,
+     "rationale": "EMCOR is the party that does the physical work, contracting directly with owners or under general contractors, so there is no middleman role for AI to route around.",
+     "quote": "We provide construction services and building services directly to corporations, municipalities and federal and state governmental entities, owners/developers, and tenants of buildings",
+     "section": "Business"
+    },
+    "D5": {
+     "score": 6,
+     "rationale": "Customer relationships are long-standing but most work is rebid project by project and some facilities contracts were lost on rebid, so lock-in is moderate.",
+     "quote": "A majority of our revenues are derived from projects requiring competitive bids",
+     "section": "Business"
+    },
+    "O1": {
+     "score": 4,
+     "rationale": "AI applies to estimating, design modeling, scheduling, project controls and service dispatch, which support a production function that is overwhelmingly field labor.",
+     "quote": "the use of technology such as virtual design construction (\u201cVDC\u201d), building information modeling (\u201cBIM\u201d), robotics, and automation",
+     "section": "Business"
+    },
+    "O2": {
+     "score": 5,
+     "rationale": "Management already credits digital design, prefabrication and automation with productivity gains, and small improvements in estimating accuracy and execution are worth a lot on fixed price work, but field labor and materials dominate cost.",
+     "quote": "better project execution, including enhanced productivity, due in part to investments in virtual design and construction, prefabrication, and automation",
+     "section": "Management discussion"
+    },
+    "O3": {
+     "score": 3,
+     "rationale": "Output still scales with crews on site, so AI improves margins at the edges rather than opening new business models, and the company speaks of AI tools only tentatively.",
+     "quote": "We may also utilize new information technology tools, including AI tools, in certain business functions",
+     "section": "Risk factors"
+    },
+    "O4": {
+     "score": 5,
+     "rationale": "Estimating, design and planning of complex electrical and mechanical projects across roughly 100 subsidiaries is real expert judgment at volume that AI could capture and spread.",
+     "quote": "Our services often involve professional judgments regarding the planning, design, development, construction, or operations and management of complex facilities",
+     "section": "Risk factors"
+    }
+   },
+   "summary": "EMCOR is a large specialty contractor whose physical, licensed, bonded work is highly durable against AI and is in fact benefiting from AI-driven data center construction. AI opportunity inside the business is limited to the estimating, design, planning and service coordination layer around a field labor core.",
+   "confidence": "high",
+   "confidence_reason": "The full filing was read and the business maps directly onto the mechanical and electrical contractors in the calibration set, with the data center tailwind explicitly documented.",
+   "financials": {
+    "fiscal_year_end": "2025-12-31",
+    "revenue": 16986422000,
+    "operating_income": 1713418000,
+    "operating_margin": 0.1009,
+    "depreciation_amortization": 186420000,
+    "ebitda_approx": 1899838000,
+    "ebitda_margin_approx": 0.1118,
+    "gross_margin": 0.1933,
+    "sga_share": 0.1009,
+    "receivable_days": 91.1,
+    "employees": 44000,
+    "revenue_per_employee": 386055,
+    "tags": {
+     "revenue": "Revenues",
+     "da": "Depreciation + AmortizationOfIntangibleAssets",
+     "receivables": "AccountsReceivableNetCurrent"
+    },
+    "employees_source": "ility to employ, train, and retain skilled personnel necessary to meet our requirements. We are dependent upon a workforce of approximately 44,000 employees, including our project managers and field supervisors who are responsible for m"
+   },
+   "calibrated_against": [
+    "FirstCall Mechanical",
+    "Service Logic",
+    "Andersen Commercial Plumbing",
+    "Prodigy Commercial HVAC"
+   ],
+   "ai_mentions": "AI appears mainly as a demand driver (data centers for AI and cloud are the largest source of growth and backlog), plus a note that EMCOR may use AI tools in some business functions, AI-enabled cyber threats, and productivity gains from virtual design, prefabrication, robotics and automation."
+  },
+  {
+   "ticker": "FAST",
+   "name": "FASTENAL CO",
+   "vertical": "Industrial distribution",
+   "sic": "Retail-Building Materials, Hardware, Garden Supply",
+   "filing": {
+    "form": "10-K",
+    "filed": "2026-02-05",
+    "period": "2025-12-31",
+    "url": "https://www.sec.gov/Archives/edgar/data/815556/000081555626000009/fast-20251231.htm"
+   },
+   "durability": 78.0,
+   "opportunity": 47.5,
+   "score": 60.9,
+   "quadrant": "Fortress",
+   "subscores": {
+    "D1": {
+     "score": 9,
+     "rationale": "Customers need fasteners, safety gear and supplies physically present at the point of use inside their plants, an outcome no AI system can produce.",
+     "quote": "Inventory held at our selling locations, close to customers and available on a same-day basis, accounted for approximately 54% of our total inventory at the end of 2025.",
+     "section": "Business"
+    },
+    "D2": {
+     "score": 7,
+     "rationale": "Operating margin held at about 20 percent and the company keeps the data and service layer itself, though mix toward large contract accounts steadily trims gross margin.",
+     "quote": "customer and product mix have contributed to the decline of our gross profit percentage over time",
+     "section": "Risk factors"
+    },
+    "D3": {
+     "score": 8,
+     "rationale": "Roughly 1,600 branches, a captive truck fleet, automated distribution centers, direct Asian sourcing and a large installed base of vending devices form a physical network that takes decades and heavy capital to copy.",
+     "quote": "we finished 2025 with approximately 124,000 FASTVend devices in the field",
+     "section": "Business"
+    },
+    "D4": {
+     "score": 7,
+     "rationale": "Fastenal is a distributor between makers and users, but it sources directly, sells private label and sits inside customer sites managing replenishment, so it is far less bypassable than a plain wholesaler even with web-based rivals in the market.",
+     "quote": "it also has introduced non-traditional web-based competitors into the marketplace",
+     "section": "Business"
+    },
+    "D5": {
+     "score": 8,
+     "rationale": "Vending and bin hardware installed in customer facilities, procurement system integration and contract coverage on most sales make replacing Fastenal disruptive, well above typical distributor stickiness.",
+     "quote": "Approximately 74% of our consolidated sales in 2025 were with customers whose spend was subject to a contractual agreement between ourselves and the customer.",
+     "section": "Business"
+    },
+    "O1": {
+     "score": 5,
+     "rationale": "Demand forecasting, inventory positioning, pricing, sourcing and sales support are all open to AI and seven in ten employees are in selling roles, but moving and stocking product remains physical.",
+     "quote": "Approximately 70% of our employees interface directly with customers on a daily or frequent basis",
+     "section": "Business"
+    },
+    "O2": {
+     "score": 5,
+     "rationale": "Selling and administrative cost is a quarter of sales and mostly people, so sales and replenishment productivity gains are meaningful, tempered by how much automation is already in place.",
+     "quote": "SG&A expenses, as a percentage of net sales, decreased to 24.8% in 2025 from 25.1% in 2024.",
+     "section": "Management discussion"
+    },
+    "O3": {
+     "score": 4,
+     "rationale": "Usage data from devices could deepen the managed supply chain offering and take more customer procurement work, but growth is still bounded by physical fulfillment and site by site rollout.",
+     "quote": "We estimate the market could support as many as 1.7 million vending units",
+     "section": "Business"
+    },
+    "O4": {
+     "score": 5,
+     "rationale": "Real-time consumption data at the point of use across thousands of sites plus fastener application know-how is a proprietary data asset richer than a typical distributor catalog, and the company has started applying AI to it.",
+     "quote": "Other applications are assisted by artificial intelligence (AI) to analyze customer usage data to recommend optimized parts and quantity for specific devices",
+     "section": "Business"
+    }
+   },
+   "summary": "Fastenal is a physical distributor whose branch network, on-site vending and bin technology and contract relationships make it harder to bypass and stickier than the wholesale distributors in the calibration set. It has more usable data and a larger selling workforce for AI to assist than most peers, but it is already well automated and self-sufficient in technology, so the remaining upside is moderate.",
+   "confidence": "high",
+   "confidence_reason": "The filing gives detailed, quantified disclosure of the service model, device base, headcount mix and technology use, and the distributor comparables map well with clear reasons for the upward adjustments on D4 and D5.",
+   "financials": {
+    "fiscal_year_end": "2025-12-31",
+    "revenue": 8200500000,
+    "operating_income": 1655700000,
+    "operating_margin": 0.2019,
+    "depreciation_amortization": 179200000,
+    "ebitda_approx": 1834900000,
+    "ebitda_margin_approx": 0.2238,
+    "gross_margin": 0.4501,
+    "sga_share": 0.2482,
+    "receivable_days": 55.4,
+    "employees": 24489,
+    "revenue_per_employee": 334865,
+    "tags": {
+     "revenue": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "da": "DepreciationDepletionAndAmortization",
+     "receivables": "AccountsReceivableNetCurrent"
+    },
+    "employees_source": "xisting branch and distribution structure.   10   Table of Contents   Human Capital Resources   Employees   At the end of 2025, we employed 24,489 full- and part-time employees. Of these, approximately 70% held a selling role. We characterize these personn"
+   },
+   "calibrated_against": [
+    "mSupply",
+    "Distribution International",
+    "Autodistribution",
+    "Shearer Supply"
+   ],
+   "ai_mentions": "Item 1 says some mobile apps use AI on customer usage data to recommend parts and quantities for devices, a risk factor names AI and advanced analytics as technologies it must adopt to stay competitive, and the filing details automation including automated storage and retrieval handling about 96% of picking plus sensor-based auto-replenishing bins."
+  },
+  {
+   "ticker": "FIX",
+   "name": "COMFORT SYSTEMS USA INC",
+   "vertical": "Construction",
+   "sic": "Electrical Work",
+   "filing": {
+    "form": "10-K",
+    "filed": "2026-02-19",
+    "period": "2025-12-31",
+    "url": "https://www.sec.gov/Archives/edgar/data/1035983/000110465926017530/fix-20251231x10k.htm"
+   },
+   "durability": 74.0,
+   "opportunity": 42.5,
+   "score": 56.1,
+   "quadrant": "Fortress",
+   "subscores": {
+    "D1": {
+     "score": 9,
+     "rationale": "The paid outcome is installed and working mechanical, electrical and plumbing systems in physical buildings, which no AI system can deliver.",
+     "quote": "We build, install, maintain, repair and replace mechanical, electrical and plumbing",
+     "section": "Business"
+    },
+    "D2": {
+     "score": 8,
+     "rationale": "AI spending is pulling profit toward this business rather than away from it, since data center construction is the main driver of its record demand and backlog.",
+     "quote": "The increase in demand has been especially strong in the technology sector, particularly for data centers.",
+     "section": "Management discussion"
+    },
+    "D3": {
+     "score": 8,
+     "rationale": "Trade licensing, a scarce skilled workforce of about 22,700, modular fabrication capacity and bonding strength block software-only entrants, although management admits local markets are easy for conventional contractors to enter.",
+     "quote": "the relative size and strength of our Balance Sheet and surety relationships, as compared to most companies in our industry, represent competitive advantages for us",
+     "section": "Management discussion"
+    },
+    "D4": {
+     "score": 7,
+     "rationale": "The company is the party that physically executes the work and sells directly to owners and general contractors, so there is no middle layer for AI to bypass, though some work is won through general contractors and bid processes.",
+     "quote": "Customers generally include building owners and developers and property managers, as well as general contractors, architects and consulting engineers.",
+     "section": "Business"
+    },
+    "D5": {
+     "score": 5,
+     "rationale": "Over nine tenths of revenue is bid project work where price decides most awards and only about 7 percent is recurring service, so customer lock-in is weaker than at service-heavy peers.",
+     "quote": "we believe that price for value is the most influential factor for most customers",
+     "section": "Management discussion"
+    },
+    "O1": {
+     "score": 4,
+     "rationale": "AI applies to the office layer around the field work, mainly estimating, design modeling, job cost tracking and dispatch across more than 8,000 live projects, but not to the installation labor itself.",
+     "quote": "qualifying, estimating, pricing, and executing projects effectively and efficiently",
+     "section": "Business"
+    },
+    "O2": {
+     "score": 5,
+     "rationale": "Better estimating and labor planning matter on fixed-price work at this scale, but field labor and materials dominate cost so the gain is a margin refinement rather than a compression of the cost base.",
+     "quote": "Labor, materials and overhead costs account for the majority of our cost of service.",
+     "section": "Management discussion"
+    },
+    "O3": {
+     "score": 3,
+     "rationale": "Output scales with craft workers and fabrication capacity, so AI cannot multiply throughput or change the business model.",
+     "quote": "Our business is labor intensive",
+     "section": "Risk factors"
+    },
+    "O4": {
+     "score": 5,
+     "rationale": "Design and build engineering, building information modeling and prefabrication know-how across thousands of projects is real expert judgment at volume that AI could amplify, more than at a pure service contractor.",
+     "quote": "Our investments in design and building information modeling enable us to collaborate with our customers",
+     "section": "Business"
+    }
+   },
+   "summary": "Comfort Systems is a national mechanical and electrical contractor whose physical, licensed, labor-constrained work is highly durable against AI and is in fact benefiting from data center demand. The AI opportunity is limited to estimating, design and project controls around the field labor, so it is an efficiency story and not a transformation story.",
+   "confidence": "high",
+   "confidence_reason": "The business maps directly onto Ciridae's commercial mechanical contractor comparables and the filing describes the revenue mix and competitive basis in plain terms.",
+   "financials": {
+    "fiscal_year_end": "2025-12-31",
+    "revenue": 9101641000,
+    "operating_income": 1314589000,
+    "operating_margin": 0.1444,
+    "depreciation_amortization": 141959000,
+    "ebitda_approx": 1456548000,
+    "ebitda_margin_approx": 0.16,
+    "gross_margin": 0.2413,
+    "sga_share": 0.097,
+    "receivable_days": 103.4,
+    "employees": 22700,
+    "revenue_per_employee": 400953,
+    "tags": {
+     "revenue": "Revenues",
+     "da": "Depreciation + AmortizationOfIntangibleAssets",
+     "receivables": "BilledContractReceivables"
+    },
+    "employees_source": "a national sales force in our national accounts group.  Human Capital Resources   Employees \u2014As of December 31, 2025, we had approximately 22,700 employees as compared to approximately 18,300 employees as of December 31, 2024. We have"
+   },
+   "calibrated_against": [
+    "FirstCall Mechanical",
+    "Andersen Commercial Plumbing",
+    "Service Logic",
+    "Prodigy Commercial HVAC"
+   ],
+   "ai_mentions": "AI appears only as a risk: competitors might use data analytics and artificial intelligence to gain an edge in bidding, and AI tools raise cybersecurity exposure; the stated technology investments are in building information modeling, prefabrication and modular construction, with no AI program described."
+  },
+  {
+   "ticker": "GWW",
+   "name": "W.W. GRAINGER, INC.",
+   "vertical": "Industrial distribution",
+   "sic": "Wholesale-Durable Goods",
+   "filing": {
+    "form": "10-K",
+    "filed": "2026-02-19",
+    "period": "2025-12-31",
+    "url": "https://www.sec.gov/Archives/edgar/data/277135/000027713526000011/gww-20251231.htm"
+   },
+   "durability": 68.0,
+   "opportunity": 50.0,
+   "score": 58.3,
+   "quadrant": "Fortress",
+   "subscores": {
+    "D1": {
+     "score": 8,
+     "rationale": "Customers are buying physical maintenance and repair parts they must have on hand, which software cannot replace.",
+     "quote": "the generally nondiscretionary nature of its products have provided a degree of resilience",
+     "section": "Management discussion"
+    },
+    "D2": {
+     "score": 6,
+     "rationale": "Margins near 39 percent are holding roughly steady, but a broad line reseller's margin is exposed to price transparency and customers with alternatives.",
+     "quote": "gross profit margin of 39.1% decreased 30 basis points compared to the same period in 2024",
+     "section": "Management discussion"
+    },
+    "D3": {
+     "score": 8,
+     "rationale": "A stocked network of distribution centers and branches with over a million in-stock items and thousands of suppliers is far beyond what a software entrant could assemble.",
+     "quote": "more than 1.5 million products stocked in Distribution Centers (DCs) and branches globally",
+     "section": "Business"
+    },
+    "D4": {
+     "score": 5,
+     "rationale": "It is a middleman that already competes with manufacturers selling direct and with online sellers, though it owns its own online channels (Zoro, MonotaRO) as a partial hedge.",
+     "quote": "manufacturers (including some of its own suppliers) that sell directly to certain segments of the market, wholesale distributors, retailers and internet-based businesses",
+     "section": "Business"
+    },
+    "D5": {
+     "score": 7,
+     "rationale": "Large customers are wired into Grainger through procurement system integrations and on-site inventory programs, which is stickier than a typical branch distributor relationship.",
+     "quote": "sophisticated electronic purchasing platforms that communicate directly with",
+     "section": "Business"
+    },
+    "O1": {
+     "score": 6,
+     "rationale": "Search across millions of items, pricing, catalog data, customer service centers and inventory planning are all information tasks AI can work on, sitting on top of a physical fulfilment core.",
+     "quote": "The North American Customer Service Centers manage customer interactions for the region via phone, email, eCommerce portals and online chat",
+     "section": "Business"
+    },
+    "O2": {
+     "score": 5,
+     "rationale": "Selling and admin cost is about a quarter of sales and driven by payroll, so there is real room for savings, but warehouse and delivery work caps the gain.",
+     "quote": "Adjusted SG&A of $4,318 million increased $213 million, or 5%, due to higher payroll and benefits and marketing expenses in 2025",
+     "section": "Management discussion"
+    },
+    "O3": {
+     "score": 4,
+     "rationale": "AI improves how the business sells and serves rather than changing what it is, and Grainger is already investing in it, so less of the upside is still unrealized.",
+     "quote": "Grainger is working to incorporate AI capabilities into its digital platforms, as well as across Grainger in its own internal operations",
+     "section": "Risk factors"
+    },
+    "O4": {
+     "score": 5,
+     "rationale": "Product know-how and data on millions of customers and items is a real asset to build on, though much of it is catalog and compatibility knowledge that can be written down.",
+     "quote": "value-added MRO solutions that are rooted in deep product knowledge and customer expertise",
+     "section": "Business"
+    }
+   },
+   "summary": "Grainger is a scale MRO distributor whose physical network, in-stock breadth and procurement integrations protect it better than smaller distributors, with the usual middleman exposure to direct and online selling. AI opportunity is a notch above a typical distributor because of its large digital and service layer, but it is already investing in AI itself, which trims the unrealized upside.",
+   "confidence": "high",
+   "confidence_reason": "Complete filing read, the business model is clearly described and maps closely to the distribution companies in the calibration set.",
+   "financials": {
+    "fiscal_year_end": "2025-12-31",
+    "revenue": 17942000000,
+    "operating_income": 2495000000,
+    "operating_margin": 0.1391,
+    "depreciation_amortization": 330000000,
+    "ebitda_approx": 2825000000,
+    "ebitda_margin_approx": 0.1575,
+    "gross_margin": 0.3906,
+    "sga_share": 0.2516,
+    "receivable_days": 47.4,
+    "employees": 25000,
+    "revenue_per_employee": 717680,
+    "tags": {
+     "revenue": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "da": "DepreciationDepletionAndAmortization",
+     "receivables": "AccountsReceivableNetCurrent"
+    },
+    "employees_source": "coming workplace and team member engagement.   7   Team Member and Workplace Profile   As of December 31, 2025 , Grainger had approximately 25,000 team members worldwide, of whom approximately 22,100 were full-time and 2,900 were part-time"
+   },
+   "calibrated_against": [
+    "Autodistribution",
+    "mSupply",
+    "Shearer Supply"
+   ],
+   "ai_mentions": "The filing has a dedicated AI risk factor saying Grainger is increasing investment in AI including large language models and machine learning for its digital platforms and internal operations, and cites DC automation and a 2026 capex plan that includes technology enhancements."
+  },
+  {
+   "ticker": "IESC",
+   "name": "IES Holdings, Inc.",
+   "vertical": "Construction",
+   "sic": "Electrical Work",
+   "filing": {
+    "form": "10-K",
+    "filed": "2026-11-20",
+    "period": "2026-09-30",
+    "url": "https://www.sec.gov/Archives/edgar/data/1048268/000104826826000175/iesc-20260930.htm"
+   },
+   "durability": 76.0,
+   "opportunity": 40.0,
+   "score": 55.1,
+   "quadrant": "Fortress",
+   "subscores": {
+    "D1": {
+     "score": 9,
+     "rationale": "Revenue comes from wiring buildings and data centers, installing network cabling, and fabricating and repairing power equipment, all physical outputs AI cannot deliver.",
+     "quote": "designs and installs integrated electrical and technology systems and provides infrastructure solutions and services",
+     "section": "Business"
+    },
+    "D2": {
+     "score": 8,
+     "rationale": "Three of four segments are being pulled upward by data center construction, so the AI buildout is adding to this profit pool, partly offset by a weak housing-driven residential segment.",
+     "quote": "The increase in our backlog year over year was primarily driven by strong demand in the data center end market.",
+     "section": "Business"
+    },
+    "D3": {
+     "score": 8,
+     "rationale": "Electrician licensing, a skilled mobile workforce of over 12,000, manufacturing plants and bonding capacity shut out software entrants, though the company admits small conventional contractors enter residential and commercial electrical work easily.",
+     "quote": "our ability to post surety bonds provides us with an advantage over competitors that are smaller or have fewer financial resources",
+     "section": "Business"
+    },
+    "D4": {
+     "score": 7,
+     "rationale": "IES does the physical work and mostly deals with end customers and builders directly, with some engineered products reaching users through equipment makers and engineering firms, so bypass risk is low.",
+     "quote": "Our sales strategy relies on a concentrated business development effort, with centralized marketing programs and direct end-customer communications and relationships.",
+     "section": "Business"
+    },
+    "D5": {
+     "score": 6,
+     "rationale": "Repeat and preferred-provider relationships with large technology customers and annual service agreements give some stickiness, but most work is competitively bid and homebuilders push for price concessions.",
+     "quote": "A significant portion of our Communications business volume is generated from long-term, repeat customers, some of whom use IES as a preferred provider for major projects.",
+     "section": "Business"
+    },
+    "O1": {
+     "score": 4,
+     "rationale": "AI fits estimating, bidding, design, scheduling and branch administration across 175 locations, and the company says it already uses some AI, but the bulk of the workforce is doing hands-on electrical and fabrication work.",
+     "quote": "We also incorporate artificial intelligence into certain areas of our business",
+     "section": "Risk factors"
+    },
+    "O2": {
+     "score": 5,
+     "rationale": "Overhead of about 584 million dollars, including an 18 percent overhead ratio in the residential segment, is a meaningful pool for back office and estimating gains, yet labor and materials remain the main cost drivers.",
+     "quote": "Selling, general and administrative expenses as a percentage of revenue were 13.0% for the year ended September 30, 2026",
+     "section": "Management discussion"
+    },
+    "O3": {
+     "score": 3,
+     "rationale": "Growth is capped by available skilled labor and plant capacity, which AI does not relieve, so there is no path to a different business model.",
+     "quote": "availability of labor and capacity could constrain the rate at which we are able to grow our business",
+     "section": "Management discussion"
+    },
+    "O4": {
+     "score": 4,
+     "rationale": "Custom engineered power products and design work for mission-critical network infrastructure involve real technical judgment, but much of the company is repeatable residential and commercial installation with codified know-how.",
+     "quote": "specialized engineering, manufacturing, and fabrication capabilities",
+     "section": "Business"
+    }
+   },
+   "summary": "IES is a diversified electrical, communications cabling, power equipment and residential trades contractor whose licensed, physical work is durable against AI and is benefiting from data center spending. AI can trim overhead and sharpen estimating, but skilled labor and manufacturing capacity set the pace of the business, so the upside is modest.",
+   "confidence": "medium",
+   "confidence_reason": "The four segments differ a lot in barriers and stickiness, and the filing covers the year before a large structural steel acquisition that changes the mix, so a single blended score involves judgment.",
+   "financials": {
+    "fiscal_year_end": "2026-09-30",
+    "revenue": 4477915000,
+    "operating_income": 605697000,
+    "operating_margin": 0.1353,
+    "depreciation_amortization": 63281000,
+    "ebitda_approx": 668978000,
+    "ebitda_margin_approx": 0.1494,
+    "gross_margin": 0.2656,
+    "sga_share": 0.1305,
+    "receivable_days": 80.7,
+    "employees": 12661,
+    "revenue_per_employee": 353678,
+    "tags": {
+     "revenue": "Revenues",
+     "da": "DepreciationDepletionAndAmortization",
+     "receivables": "AccountsReceivableNetCurrent"
+    },
+    "employees_source": "At September 30, 2026, we had 12,661 employees, of which 12,583 were full-time employees"
+   },
+   "calibrated_against": [
+    "Electro-Mechanical",
+    "FirstCall Mechanical",
+    "Andersen Commercial Plumbing",
+    "Apple Roofing"
+   ],
+   "ai_mentions": "The filing states the company incorporates artificial intelligence into certain areas of its business without detail, warns that competitors may use AI more effectively, cites growing demand for computing capacity as a demand driver, and mentions increased investment in technology in the residential segment."
+  },
+  {
+   "ticker": "LMB",
+   "name": "Limbach Holdings, Inc.",
+   "vertical": "Construction",
+   "sic": "Construction - Special Trade Contractors",
+   "filing": {
+    "form": "10-K",
+    "filed": "2026-03-02",
+    "period": "2025-12-31",
+    "url": "https://www.sec.gov/Archives/edgar/data/1606163/000162828026013285/lmb-20251231.htm"
+   },
+   "durability": 78.0,
+   "opportunity": 47.5,
+   "score": 60.9,
+   "quadrant": "Fortress",
+   "subscores": {
+    "D1": {
+     "score": 9,
+     "rationale": "Building owners pay for working mechanical, electrical and plumbing systems in hospitals, plants and data centers, which requires licensed people on site and cannot be replaced by AI.",
+     "quote": "designs, delivers, and maintains mechanical (heating, ventilation, and air conditioning), electrical, plumbing, and controls",
+     "section": "Business"
+    },
+    "D2": {
+     "score": 7,
+     "rationale": "Profit sits in hands-on service and small projects for owners of critical facilities and nothing in the filing suggests AI moves that value elsewhere, though there is also no strong AI demand tailwind as at data center builders.",
+     "quote": "the scope of services provided within this segment typically yields higher margins compared to its GCR segment",
+     "section": "Business"
+    },
+    "D3": {
+     "score": 8,
+     "rationale": "Contractor licensing, a union craft workforce, a century of track record and large bonding capacity keep software-only entrants out, although the company is small and the trade is fragmented.",
+     "quote": "The Company believes that its $1 billion bonding capacity provides it with a significant competitive advantage relative to many of its competitors which have limited bonding capacity.",
+     "section": "Management discussion"
+    },
+    "D4": {
+     "score": 8,
+     "rationale": "Three quarters of revenue is now contracted straight with building owners and the company has deliberately shrunk work that comes through general contractors, so it holds the customer relationship itself.",
+     "quote": "continue growing its direct relationships with building owners",
+     "section": "Business"
+    },
+    "D5": {
+     "score": 7,
+     "rationale": "Ongoing maintenance and program contracts with hundreds of owners of mission-critical buildings, plus site-specific system knowledge, make the company sticky, though owners can cancel or bring work in-house.",
+     "quote": "The Company maintains hundreds of building owner relationships through contracts for program management, maintenance and system repairs.",
+     "section": "Business"
+    },
+    "O1": {
+     "score": 5,
+     "rationale": "About 40 percent of staff are salaried engineers, project managers, account managers and estimators, so a larger share of the work is information handling than at a typical field contractor, even though craft labor is still the core.",
+     "quote": "approximately 600 full-time salaried team members who support its customers directly and indirectly, such as project managers, account managers, engineers and superintendents",
+     "section": "Business"
+    },
+    "O2": {
+     "score": 5,
+     "rationale": "Overhead runs near 17 percent of revenue, which is high for the trade, so automating estimating, sales support, assessments and administration could move margin noticeably without touching field labor.",
+     "quote": "total SG&A expense as a percentage of revenue decreased to 16.9%",
+     "section": "Management discussion"
+    },
+    "O3": {
+     "score": 4,
+     "rationale": "Using building data to steer owners toward repair and capital work could deepen share of customer spend, but delivery still depends on technicians so the model does not change.",
+     "quote": "data driven insights often lead, drive and support the revenue associated with owner direct projects",
+     "section": "Business"
+    },
+    "O4": {
+     "score": 5,
+     "rationale": "Engineer-led assessments, capital planning and energy analysis for complex facilities are genuine expert judgment that AI could scale, though the volume is modest at a company of 1,500 people.",
+     "quote": "engineer-led facility assessments, identification and support of capital planning needs for new and existing facilities through the analysis of existing facility data",
+     "section": "Business"
+    }
+   },
+   "summary": "Limbach is a small mechanical and electrical contractor that has shifted to direct, recurring service relationships with owners of critical buildings, giving it strong protection from AI disruption and better stickiness than bid contractors. Its advisory and engineering layer and heavy overhead give it somewhat more AI upside than peers, but the business remains bounded by skilled field labor.",
+   "confidence": "medium",
+   "confidence_reason": "The durability read is clear, but the opportunity scores rest on inferring how much of the salaried workforce does compressible cognitive work, which the filing does not quantify.",
+   "financials": {
+    "fiscal_year_end": "2025-12-31",
+    "revenue": 646804000,
+    "operating_income": 49454000,
+    "operating_margin": 0.0765,
+    "depreciation_amortization": 18133000,
+    "ebitda_approx": 67587000,
+    "ebitda_margin_approx": 0.1045,
+    "gross_margin": 0.2618,
+    "sga_share": 0.1693,
+    "receivable_days": 75.2,
+    "employees": 1500,
+    "revenue_per_employee": 431203,
+    "tags": {
+     "revenue": "Revenues",
+     "da": "DepreciationDepletionAndAmortization",
+     "receivables": "AccountsReceivableNetCurrent"
+    },
+    "employees_source": "re, industrial and manufacturing, data centers, life sciences, higher education, and cultural and entertainment markets. With approximately 1,500 team members across 21 offices throughout the Eastern and Midwestern regions of the United S"
+   },
+   "calibrated_against": [
+    "Service Logic",
+    "FirstCall Mechanical",
+    "Prodigy Commercial HVAC"
+   ],
+   "ai_mentions": "The filing contains one generic risk factor about AI used by the company or its vendors and a cybersecurity mention, notes broader adoption of digital and automated tools in the industry, and describes predictive maintenance and data driven insights, but discloses no specific AI investment or program."
+  },
+  {
+   "ticker": "ROL",
+   "name": "ROLLINS INC",
+   "vertical": "Field services",
+   "sic": "Services-To Dwellings & Other Buildings",
+   "filing": {
+    "form": "10-K",
+    "filed": "2026-02-12",
+    "period": "2025-12-31",
+    "url": "https://www.sec.gov/Archives/edgar/data/84839/000008483926000008/rol-20251231.htm"
+   },
+   "durability": 76.0,
+   "opportunity": 37.5,
+   "score": 53.4,
+   "quadrant": "Fortress",
+   "subscores": {
+    "D1": {
+     "score": 9,
+     "rationale": "The paid outcome is pests physically removed from a property by a licensed technician, which software cannot deliver.",
+     "quote": "Pest control generally consists of assessing a customer's property for conditions that invite pests, tackling current infestations, and stopping the life cycle to prevent future invaders.",
+     "section": "Business"
+    },
+    "D2": {
+     "score": 8,
+     "rationale": "Profit sits with whoever owns the recurring customer contract and the route, and Rollins owns both with gross margin holding near 53 percent.",
+     "quote": "As of December 31, 2025, approximately 75% of our business was recurring services, 10% was ancillary services, and 15% was one-time services.",
+     "section": "Business"
+    },
+    "D3": {
+     "score": 8,
+     "rationale": "Management itself calls entry barriers low for small operators, but pesticide licensing, 800 plus locations, route density and the Orkin brand are things an AI native entrant cannot conjure, in line with Ciridae's pest control peers.",
+     "quote": "We operate in a highly competitive environment with fragmented markets and low barriers to entry.",
+     "section": "Business"
+    },
+    "D4": {
+     "score": 7,
+     "rationale": "Rollins sells direct to two million customers with its own brands and sales force, so there is no middle layer to bypass, though digital lead generation is a dependency.",
+     "quote": "more than two million residential and commercial customers from more than 800 Company-owned and franchised locations",
+     "section": "Business"
+    },
+    "D5": {
+     "score": 6,
+     "rationale": "Recurring agreements and multi-year relationships give inertia, but residential customers can change provider easily and the company treats churn as a core issue.",
+     "quote": "reduce the amount of churn across our customer base",
+     "section": "Business"
+    },
+    "O1": {
+     "score": 4,
+     "rationale": "AI applies to routing, scheduling, call handling, sales and marketing and back office, while the largest cost line is field technicians doing physical work.",
+     "quote": "We have strategically invested in proprietary routing and scheduling technologies to increase our competitive advantage",
+     "section": "Business"
+    },
+    "O2": {
+     "score": 4,
+     "rationale": "Selling and administrative costs are about 30 percent of revenue so support layer gains are real, but margins moved only 10 basis points and the company already runs proprietary routing, limiting what is left.",
+     "quote": "As a percentage of revenue, SG&A increased 10 basis points to 30.1% in 2025 compared to 30.0% in 2024.",
+     "section": "Management discussion"
+    },
+    "O3": {
+     "score": 3,
+     "rationale": "Growth still scales with technicians, routes and acquisitions, so AI improves margins at the edges without changing the business model.",
+     "quote": "Our ability to expand our operations is in part impacted by our ability to increase our labor force.",
+     "section": "Risk factors"
+    },
+    "O4": {
+     "score": 4,
+     "rationale": "An in-house entomology team and service data across two million customers offer some expertise to amplify, a notch above a small regional operator, but the know-how is mostly procedural.",
+     "quote": "coupled with in-depth reviews by our tenured Entomology Department to confirm they meet our strict requirements",
+     "section": "Business"
+    }
+   },
+   "summary": "Rollins is a physical, licensed, recurring pest control business that AI cannot substitute, with durability capped mainly by low entry barriers and moderate customer switching costs. AI is a support layer efficiency story in routing, sales and administration, and the company says it is already adopting it, so the remaining step-change is modest.",
+   "confidence": "high",
+   "confidence_reason": "The business maps directly onto Ciridae's two rated pest control companies and the filing gives clear cost structure and technology disclosures.",
+   "financials": {
+    "fiscal_year_end": "2025-12-31",
+    "revenue": 3761050000,
+    "operating_income": 726068000,
+    "operating_margin": 0.193,
+    "depreciation_amortization": 124800000,
+    "ebitda_approx": 850868000,
+    "ebitda_margin_approx": 0.2262,
+    "gross_margin": null,
+    "sga_share": 0.3013,
+    "receivable_days": 19.7,
+    "employees": 21946,
+    "revenue_per_employee": 171377,
+    "tags": {
+     "revenue": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "da": "Depreciation + AmortizationOfIntangibleAssets",
+     "receivables": "AccountsReceivableNetCurrent"
+    },
+    "employees_source": "ion. We develop and engage our teammates through our training at all levels of our organization.   As of December 31, 2025, the Company had 21,946 employees. Approximately 19,700 of our employees were located in the United States, with"
+   },
+   "calibrated_against": [
+    "PestCo Holdings",
+    "Rumble Pest Solutions",
+    "Pye-Barker Fire & Safety"
+   ],
+   "ai_mentions": "A dedicated risk factor says Rollins is increasingly incorporating AI into technology development, services and administrative processes and believes it improves efficiency and service quality, and Item 1 describes the proprietary BOSS routing and scheduling platform, but no specific AI use cases or spending are given."
+  },
+  {
+   "ticker": "STRL",
+   "name": "STERLING INFRASTRUCTURE, INC.",
+   "vertical": "Construction",
+   "sic": "Heavy Construction Other Than Bldg Const - Contractors",
+   "filing": {
+    "form": "10-K",
+    "filed": "2026-02-26",
+    "period": "2025-12-31",
+    "url": "https://www.sec.gov/Archives/edgar/data/874238/000087423826000024/strl-20251231.htm"
+   },
+   "durability": 76.0,
+   "opportunity": 35.0,
+   "score": 51.6,
+   "quadrant": "Fortress",
+   "subscores": {
+    "D1": {
+     "score": 9,
+     "rationale": "Customers pay for graded sites, roads, bridges, concrete foundations and installed electrical systems, all of which are physical outcomes AI cannot produce.",
+     "quote": "advanced, large-scale site development services and mission-critical electrical services for data centers",
+     "section": "Business"
+    },
+    "D2": {
+     "score": 8,
+     "rationale": "Value is flowing toward this business because AI and cloud spending funds the data center sites that now make up most of its revenue and its highest margins.",
+     "quote": "increasing adoption and complexity of artificial intelligence applications",
+     "section": "Management discussion"
+    },
+    "D3": {
+     "score": 8,
+     "rationale": "An owned heavy equipment fleet, surety bonding capacity, public agency bidder qualification and a track record on large time-critical jobs are barriers no software entrant can get around.",
+     "quote": "Our ability to obtain bonds depends upon our capitalization, working capital, aggregate contract size, past performance, management expertise",
+     "section": "Business"
+    },
+    "D4": {
+     "score": 7,
+     "rationale": "Sterling contracts directly with end users, state transportation departments and home builders and performs the physical work itself, so there is little intermediary margin for AI to bypass.",
+     "quote": "serves large, blue-chip end users in the data center, manufacturing, e-commerce distribution center, warehousing, power generation sectors",
+     "section": "Business"
+    },
+    "D5": {
+     "score": 6,
+     "rationale": "Work is won project by project and customers can cancel at will, but repeat awards from large customers based on schedule reliability give moderate stickiness.",
+     "quote": "Substantially all of the contracts in our Backlog contain termination for convenience clauses",
+     "section": "Business"
+    },
+    "O1": {
+     "score": 3,
+     "rationale": "Most of the roughly 4,400 employees are hourly field crews moving dirt and pouring concrete, so AI only reaches estimating, scheduling, equipment planning and back office tasks.",
+     "quote": "We currently use third-party tools and are developing our AI strategy with external vendors.",
+     "section": "Risk factors"
+    },
+    "O2": {
+     "score": 4,
+     "rationale": "Sharper bid risk assessment and cost forecasting on fixed-price work can protect margin, but the cost base is equipment, materials and field labor that AI does not compress.",
+     "quote": "improving risk assessment and bid discipline to significantly reduce the probability of project losses",
+     "section": "Business"
+    },
+    "O3": {
+     "score": 3,
+     "rationale": "Growth is bounded by crews and capital equipment, so AI offers no throughput multiplier or new business model.",
+     "quote": "Capital equipment is acquired as needed to support changing levels of production activities",
+     "section": "Management discussion"
+    },
+    "O4": {
+     "score": 4,
+     "rationale": "Estimating and project selection judgment is a real driver of margin here, but it is applied to a modest number of large projects and is not a high-volume decision engine.",
+     "quote": "accurately estimating our costs and then successfully controlling our actual costs",
+     "section": "Risk factors"
+    }
+   },
+   "summary": "Sterling is a heavy civil, site development and concrete contractor whose physical, equipment-heavy work is well protected from AI and directly benefits from data center construction. AI can help with estimating and planning at the edges, but the business is not a cognitive labor operation and the unrealized step-change is small.",
+   "confidence": "high",
+   "confidence_reason": "The filing is clear about what the company does and it lines up closely with Ciridae's heavy equipment and physical contractor comparables.",
+   "financials": {
+    "fiscal_year_end": "2025-12-31",
+    "revenue": 2490049000,
+    "operating_income": 405916000,
+    "operating_margin": 0.163,
+    "depreciation_amortization": 77114000,
+    "ebitda_approx": 483030000,
+    "ebitda_margin_approx": 0.194,
+    "gross_margin": 0.2298,
+    "sga_share": null,
+    "receivable_days": 73.5,
+    "employees": 4400,
+    "revenue_per_employee": 565920,
+    "tags": {
+     "revenue": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "da": "DepreciationDepletionAndAmortization",
+     "receivables": "ReceivablesLongTermContractsOrPrograms"
+    },
+    "employees_source": "s may be subject to more restrictive conditions than currently exist.   Human Capital   At December 31, 2025, the Company had approximately 4,400 employees, comprised of approximately 1,200 salaried employees and approximately 3,200 ho"
+   },
+   "calibrated_against": [
+    "Cross Country Infrastructure Services",
+    "Koole Contractors",
+    "Latite Roofing and Sheet Metal",
+    "Andersen Commercial Plumbing"
+   ],
+   "ai_mentions": "A short risk factor states the company uses AI technologies through third-party tools and is developing an AI strategy with external vendors, and the MD&A cites AI adoption as a driver of data center demand; strategy text also mentions expanding use of technology across the company without specifics."
+  },
+  {
+   "ticker": "WSO",
+   "name": "WATSCO INC",
+   "vertical": "Industrial distribution",
+   "sic": "Wholesale-Hardware & Plumbing & Heating Equipment & Supplies",
+   "filing": {
+    "form": "10-K",
+    "filed": "2026-02-27",
+    "period": "2025-12-31",
+    "url": "https://www.sec.gov/Archives/edgar/data/105016/000119312526082486/wso-20251231.htm"
+   },
+   "durability": 66.0,
+   "opportunity": 45.0,
+   "score": 54.5,
+   "quadrant": "Fortress",
+   "subscores": {
+    "D1": {
+     "score": 8,
+     "rationale": "The product is heating and cooling equipment and parts that a contractor needs in hand the same day, mostly for replacement of worn-out systems, which no software can stand in for.",
+     "quote": "consumers\u2019 overall unwillingness to live without air conditioning or heating products",
+     "section": "Business"
+    },
+    "D2": {
+     "score": 6,
+     "rationale": "Watsco has been able to pass supplier price increases through and gross margin rose to 28.0 percent in 2025 even as volumes fell, which is better pricing power than a typical wholesaler.",
+     "quote": "To mitigate these effects, we have taken pricing actions, leveraging our technology platforms to efficiently adapt to changing conditions",
+     "section": "Business"
+    },
+    "D3": {
+     "score": 8,
+     "rationale": "Nearly 700 stocked locations plus exclusive, open-ended territory rights from the major equipment makers are barriers a new entrant cannot buy or code its way around.",
+     "quote": "distribution rights on an exclusive basis in specified territories and are not subject to a stated term or expiration date",
+     "section": "Business"
+    },
+    "D4": {
+     "score": 5,
+     "rationale": "Manufacturers already run their own distribution in some markets and Carrier alone is 62 percent of purchases, but exclusive territories and the Carrier joint ventures tie the main supplier to Watsco rather than around it.",
+     "quote": "several air conditioning and heating equipment manufacturers that distribute a significant portion of their products through their own distribution organizations in certain markets",
+     "section": "Business"
+    },
+    "D5": {
+     "score": 6,
+     "rationale": "Contractors stay for brand access, nearby stock and ordering apps, which is real habit and convenience but not a contractual lock.",
+     "quote": "search for desired products, verify inventory availability, obtain pricing, place orders, check order status, schedule pickup or delivery times, and make payments",
+     "section": "Business"
+    },
+    "O1": {
+     "score": 5,
+     "rationale": "Pricing, product data, ordering, demand planning and counter support are workable AI targets, but they sit around a business that is mainly warehouses, trucks and inventory.",
+     "quote": "pricing optimization to manage and optimize the vast number of pricing records across the Company",
+     "section": "Business"
+    },
+    "O2": {
+     "score": 5,
+     "rationale": "Better pricing and inventory decisions can move margin and working capital on 7 billion dollars of sales, but most operating cost is people and facilities handling physical goods.",
+     "quote": "We maintain large inventories at each of our warehouse locations and either deliver products to customers using our trucks or third-party logistics providers",
+     "section": "Business"
+    },
+    "O3": {
+     "score": 4,
+     "rationale": "AI and contractor-facing digital tools can deepen share with contractors but do not change the model, and Watsco is already building them in house so part of the gain is taken.",
+     "quote": "artificial intelligence tools to further enhance the customer experience, drive efficiency, and extend our competitive advantage",
+     "section": "Business"
+    },
+    "O4": {
+     "score": 4,
+     "rationale": "It holds a large proprietary data set on HVAC products, contractors and vendors, but that knowledge is mostly catalog and compatibility information rather than expert judgment applied at volume.",
+     "quote": "our leading repository of digitized HVAC/R product information",
+     "section": "Business"
+    }
+   },
+   "summary": "Watsco is the largest North American HVAC distributor, protected by a dense branch network, exclusive manufacturer territories and an essential replacement-driven product, with the usual wholesaler exposure to manufacturers selling through their own channels. AI opportunity is moderate and centered on pricing, product data and contractor tools, and the company already has about 300 technology staff working on it.",
+   "confidence": "high",
+   "confidence_reason": "Items 1 and 1A were read in full from the file and the missing Item 7 was read from Exhibit 13 (wso-ex13.htm) fetched from the same SEC filing folder; quotes are taken only from the local file so they can be checked against it.",
+   "financials": {
+    "fiscal_year_end": "2025-12-31",
+    "revenue": 7239290000,
+    "operating_income": 720347000,
+    "operating_margin": 0.0995,
+    "depreciation_amortization": 43752000,
+    "ebitda_approx": 764099000,
+    "ebitda_margin_approx": 0.1055,
+    "gross_margin": 0.2805,
+    "sga_share": 0.1848,
+    "receivable_days": 40.1,
+    "employees": 7050,
+    "revenue_per_employee": 1026850,
+    "tags": {
+     "revenue": "Revenues",
+     "da": "DepreciationDepletionAndAmortization",
+     "receivables": "AccountsReceivableNetCurrent"
+    },
+    "employees_source": "As of December 31, 2025, we employed approximately 6,950 full-time and 100 part-time employees (approximately 7,050 total employees)"
+   },
+   "calibrated_against": [
+    "Shearer Supply",
+    "mSupply",
+    "Autodistribution"
+   ],
+   "ai_mentions": "Item 1 lists artificial intelligence tools among its technology initiatives alongside pricing optimization, e-commerce, mobile apps and a digitized product database, backed by about 300 technology employees; the only other AI mention is attackers using it in cyberattacks."
+  }
+ ]
+}

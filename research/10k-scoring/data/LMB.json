@@ -1,0 +1,65 @@
+{
+ "ticker": "LMB",
+ "name": "Limbach Holdings, Inc.",
+ "vertical": "Construction",
+ "cik": 1606163,
+ "sic": "Construction - Special Trade Contractors",
+ "filing": {
+  "form": "10-K",
+  "filed": "2026-03-02",
+  "period": "2025-12-31",
+  "url": "https://www.sec.gov/Archives/edgar/data/1606163/000162828026013285/lmb-20251231.htm"
+ },
+ "employees": {
+  "value": 1500,
+  "context": "re, industrial and manufacturing, data centers, life sciences, higher education, and cultural and entertainment markets. With approximately 1,500 team members across 21 offices throughout the Eastern and Midwestern regions of the United S"
+ },
+ "financials": {
+  "revenue": {
+   "value": 646804000,
+   "end": "2025-12-31",
+   "tag": "Revenues",
+   "filed": "2026-03-02"
+  },
+  "operating_income": {
+   "value": 49454000,
+   "end": "2025-12-31",
+   "tag": "OperatingIncomeLoss",
+   "filed": "2026-03-02"
+  },
+  "da": {
+   "value": 18133000,
+   "end": "2025-12-31",
+   "tag": "DepreciationDepletionAndAmortization",
+   "filed": "2026-03-02"
+  },
+  "gross_profit": {
+   "value": 169314000,
+   "end": "2025-12-31",
+   "tag": "GrossProfit",
+   "filed": "2026-03-02"
+  },
+  "sga": {
+   "value": 109518000,
+   "end": "2025-12-31",
+   "tag": "SellingGeneralAndAdministrativeExpense",
+   "filed": "2026-03-02"
+  },
+  "net_income": {
+   "value": 39064000,
+   "end": "2025-12-31",
+   "tag": "NetIncomeLoss",
+   "filed": "2026-03-02"
+  },
+  "receivables": {
+   "value": 133205000,
+   "end": "2025-12-31",
+   "tag": "AccountsReceivableNetCurrent",
+   "filed": "2026-03-02"
+  }
+ },
+ "chars": {
+  "business": 49302,
+  "risks": 94379
+ }
+}

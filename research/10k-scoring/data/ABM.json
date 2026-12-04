@@ -1,0 +1,65 @@
+{
+ "ticker": "ABM",
+ "name": "ABM INDUSTRIES INC /DE/",
+ "vertical": "Field services",
+ "cik": 771497,
+ "sic": "Services-To Dwellings & Other Buildings",
+ "filing": {
+  "form": "10-K",
+  "filed": "2025-12-19",
+  "period": "2025-10-31",
+  "url": "https://www.sec.gov/Archives/edgar/data/771497/000077149725000031/abm-20251031.htm"
+ },
+ "employees": {
+  "value": 113000,
+  "context": "ives described below.   Direct labor costs represented 68% of our total revenue for 2025. As of October 31, 2025, we employed approximately 113,000 employees, of whom approximately 51,000, or 45%, were subject to various local collective"
+ },
+ "financials": {
+  "revenue": {
+   "value": 8745900000,
+   "end": "2025-10-31",
+   "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+   "filed": "2025-12-19"
+  },
+  "operating_income": {
+   "value": 311700000,
+   "end": "2025-10-31",
+   "tag": "OperatingIncomeLoss",
+   "filed": "2025-12-19"
+  },
+  "da": {
+   "value": 105600000,
+   "end": "2025-10-31",
+   "tag": "DepreciationDepletionAndAmortization",
+   "filed": "2025-12-19"
+  },
+  "gross_profit": {
+   "value": 465578000,
+   "end": "2011-10-31",
+   "tag": "GrossProfit",
+   "filed": "2011-12-23"
+  },
+  "sga": {
+   "value": 697400000,
+   "end": "2025-10-31",
+   "tag": "SellingGeneralAndAdministrativeExpense",
+   "filed": "2025-12-19"
+  },
+  "net_income": {
+   "value": 162400000,
+   "end": "2025-10-31",
+   "tag": "NetIncomeLoss",
+   "filed": "2025-12-19"
+  },
+  "receivables": {
+   "value": 1014100000,
+   "end": "2018-10-31",
+   "tag": "AccountsReceivableNetCurrent",
+   "filed": "2018-12-21"
+  }
+ },
+ "chars": {
+  "business": 29775,
+  "risks": 39731
+ }
+}

@@ -1,0 +1,58 @@
+{
+  "ticker": "ABM",
+  "calibrated_against": [
+    "Yellowstone Landscape",
+    "FirstCall Mechanical",
+    "Prodigy Commercial HVAC"
+  ],
+  "subscores": {
+    "D1": {
+      "score": 9,
+      "rationale": "Cleaning, maintenance and parking work is done by people on site, so AI cannot replace the service that clients pay for.",
+      "quote": "Direct labor costs represented 68% of our total revenue for 2025."
+    },
+    "D2": {
+      "score": 6,
+      "rationale": "Most revenue is labor sold under competitive bids, so the profit stays with the operator but gets squeezed by price rather than moving to a platform.",
+      "quote": "we now offer comprehensive and complementary critical infrastructure solutions for data centers and similar crucial facilities, including electrical testing, electrical switchgear maintenance, breaker testing"
+    },
+    "D3": {
+      "score": 4,
+      "rationale": "The filing says the cost of entry is low and ABM mostly competes with local owner-operated firms, so barriers are thin and no licensing protects it.",
+      "quote": "The low cost of entry in the facility services business results in a very competitive market."
+    },
+    "D4": {
+      "score": 6,
+      "rationale": "ABM serves clients directly, but most revenue is bid and a few clients are large: one is 32% of manufacturing and distribution revenue.",
+      "quote": "A majority of our revenue is derived from projects requiring competitive bids; however, an invitation to bid is often conditioned upon prior experience, industry expertise, and financial strength."
+    },
+    "D5": {
+      "score": 4,
+      "rationale": "Most agreements can be cancelled by either side on 30 to 90 days notice, though client retention has historically been high.",
+      "quote": "We primarily provide services pursuant to agreements that are cancelable by either party upon 30 to 90 days’ notice."
+    },
+    "O1": {
+      "score": 4,
+      "rationale": "Most work is physical, but bidding, scheduling and workforce management give AI some real tasks, and ABM already has a modernization program.",
+      "quote": "In 2021, ABM launched its multiyear ELEVATE transformation and systems modernization plan to strengthen our industry leadership, enhance our core service capabilities, and modernize ABM’s systems, processes, and tools — with a goal of advancing data integrity, technology enablement, and operational consistency"
+    },
+    "O2": {
+      "score": 4,
+      "rationale": "About 92% of roughly 113,000 employees are frontline workers doing physical tasks, so AI can only improve a small staff and management layer.",
+      "quote": "As of October 31, 2025, our frontline employees represented 92% of our total workforce, while staff and management employees represented the other 8%."
+    },
+    "O3": {
+      "score": 4,
+      "rationale": "ABM says its multiyear systems modernization is only now turning into measurable results, which leaves some room for AI on top.",
+      "quote": "As this work progresses, ABM is entering a phase of turning modernization efforts into measurable performance improvements across our enterprise."
+    },
+    "O4": {
+      "score": 3,
+      "rationale": "Work is standardized and run by set procedures, with limited expert judgment at volume for AI to multiply.",
+      "quote": "The sales and marketing teams acquire, nurture, and manage leads through the sales buying process, as well as train personnel on product offerings, sales tools, and proposal systems, all governed by standard operating procedures."
+    }
+  },
+  "summary": "Physical on-site labor and long client relationships protect ABM from AI substitution, but low entry costs, bid-driven contracts and cancelable agreements keep its durability below licensed trades. AI could help most with bidding, scheduling and workforce management.",
+  "confidence": "medium",
+  "confidence_reason": "Risk factors confirm low entry barriers and short cancelable contracts but say nothing about AI, so Opportunity scores rest on labor and operations descriptions."
+}

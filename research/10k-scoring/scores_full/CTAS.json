@@ -1,0 +1,73 @@
+{
+  "ticker": "CTAS",
+  "calibrated_against": [
+    "Service Logic",
+    "Pye-Barker Fire & Safety",
+    "Yellowstone Landscape",
+    "PestCo Holdings"
+  ],
+  "subscores": {
+    "D1": {
+      "score": 9,
+      "rationale": "Customers pay for clean uniforms, mats, restroom supplies, first aid cabinets and fire equipment physically delivered and serviced on site, which no AI output can replace.",
+      "quote": "Over 95% of the Company's revenue is derived from fees for route servicing of Uniform Rental and Facility Services, First Aid and Safety Services and Fire Protection Services customers, performed by a Cintas employee-partner, at the customer's location of business.",
+      "section": "Item 7"
+    },
+    "D2": {
+      "score": 8,
+      "rationale": "Profit stays with the owner of the plants, routes and customer contracts, and operating margin rose again to about 23 percent with no sign of value leaking to another layer.",
+      "quote": "Operating income as a percent of revenue was 24.1% compared to 23.5% in fiscal 2025.",
+      "section": "Item 7"
+    },
+    "D3": {
+      "score": 9,
+      "rationale": "A national network of laundry plants, branches, distribution centers and thousands of routes, plus environmental permitting, is a physical and capital barrier software entrants cannot copy.",
+      "quote": "Cintas, in total, had approximately 12,500 local delivery routes, 484 operational facilities and 12 distribution centers",
+      "section": "Item 1"
+    },
+    "D4": {
+      "score": 8,
+      "rationale": "Cintas owns the customer relationship directly through its own route and sales people with no intermediary to bypass, the main leakage being customers bringing work in house or buying products online.",
+      "quote": "This frequent contact with our customers enables us to develop close personal relationships.",
+      "section": "Item 7"
+    },
+    "D5": {
+      "score": 7,
+      "rationale": "Rental programs with garments in service, weekly route visits and cross-sold services make leaving a hassle, though the markets are fragmented and the filing acknowledges some lost business each year.",
+      "quote": "The combination of our distribution system and these strong customer relationships provides a platform from which we launch additional products and services.",
+      "section": "Item 7"
+    },
+    "O1": {
+      "score": 4,
+      "rationale": "AI touches sales, customer service, routing, supply chain and back office, which management already lists, but production and delivery labor dominate the cost base.",
+      "quote": "across various aspects of our business, including customer service, sales and marketing, logistics and route optimization, supply chain management, operational processes, data analytics, software development and internal business functions",
+      "section": "Item 1A"
+    },
+    "O2": {
+      "score": 4,
+      "rationale": "Selling and administrative spend is over a quarter of revenue so there is room to gain, yet the company is already capturing efficiency through its own technology spending, which trims the unrealized part.",
+      "quote": "Selling and administrative expenses increased $271.7 million, to 27.4% as a percent of revenue, compared to 27.2% in fiscal 2025.",
+      "section": "Item 7"
+    },
+    "O3": {
+      "score": 3,
+      "rationale": "Growth comes from more sales reps, more routes, deeper product penetration and acquisitions such as UniFirst, so AI sharpens the model without changing it.",
+      "quote": "New business growth resulted from an increase in the number and productivity of sales representatives.",
+      "section": "Item 7"
+    },
+    "O4": {
+      "score": 4,
+      "rationale": "Service history across a million business customers supports cross-sell and route intelligence, but the know-how is operational and procedural, not expert judgment applied at volume.",
+      "quote": "helps more than one million businesses of all types and sizes",
+      "section": "Item 1"
+    }
+  },
+  "summary": "Cintas is a route-based physical service business with large plant and route density, direct customer relationships and rising margins, so its position is well protected from AI disruption. AI is a real but bounded efficiency lever in sales, routing and administration, and management is already deploying it internally, leaving a modest remaining step-change.",
+  "confidence": "high",
+  "confidence_reason": "The business model is clearly described and sits squarely among Ciridae's field service comparables, with an unusually explicit AI disclosure.",
+  "read": {
+    "chars": 114962,
+    "complete": true
+  },
+  "ai_mentions": "A full risk factor states Cintas is increasingly using AI, generative AI, machine learning and automation in customer service, sales and marketing, route optimization, supply chain, analytics and software development, and MD&A cites investment in technology and production efficiency gains, with no dollar figures."
+}

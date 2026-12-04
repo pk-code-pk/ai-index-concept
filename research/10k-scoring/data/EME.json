@@ -1,0 +1,65 @@
+{
+ "ticker": "EME",
+ "name": "EMCOR Group, Inc.",
+ "vertical": "Construction",
+ "cik": 105634,
+ "sic": "Electrical Work",
+ "filing": {
+  "form": "10-K",
+  "filed": "2026-02-26",
+  "period": "2025-12-31",
+  "url": "https://www.sec.gov/Archives/edgar/data/105634/000010563426000025/eme-20251231.htm"
+ },
+ "employees": {
+  "value": 44000,
+  "context": "ility to employ, train, and retain skilled personnel necessary to meet our requirements. We are dependent upon a workforce of approximately 44,000 employees, including our project managers and field supervisors who are responsible for m"
+ },
+ "financials": {
+  "revenue": {
+   "value": 16986422000,
+   "end": "2025-12-31",
+   "tag": "Revenues",
+   "filed": "2026-02-26"
+  },
+  "operating_income": {
+   "value": 1713418000,
+   "end": "2025-12-31",
+   "tag": "OperatingIncomeLoss",
+   "filed": "2026-02-26"
+  },
+  "da": {
+   "value": 51822000,
+   "end": "2023-12-31",
+   "tag": "DepreciationDepletionAndAmortization",
+   "filed": "2024-02-28"
+  },
+  "gross_profit": {
+   "value": 3282988000,
+   "end": "2025-12-31",
+   "tag": "GrossProfit",
+   "filed": "2026-02-26"
+  },
+  "sga": {
+   "value": 1714446000,
+   "end": "2025-12-31",
+   "tag": "SellingGeneralAndAdministrativeExpense",
+   "filed": "2026-02-26"
+  },
+  "net_income": {
+   "value": 1272817000,
+   "end": "2025-12-31",
+   "tag": "NetIncomeLoss",
+   "filed": "2026-02-26"
+  },
+  "receivables": {
+   "value": 4241177000,
+   "end": "2025-12-31",
+   "tag": "AccountsReceivableNetCurrent",
+   "filed": "2026-02-26"
+  }
+ },
+ "chars": {
+  "business": 32407,
+  "risks": 71653
+ }
+}

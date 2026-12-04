@@ -1,0 +1,65 @@
+{
+ "ticker": "FAST",
+ "name": "FASTENAL CO",
+ "vertical": "Industrial distribution",
+ "cik": 815556,
+ "sic": "Retail-Building Materials, Hardware, Garden Supply",
+ "filing": {
+  "form": "10-K",
+  "filed": "2026-02-05",
+  "period": "2025-12-31",
+  "url": "https://www.sec.gov/Archives/edgar/data/815556/000081555626000009/fast-20251231.htm"
+ },
+ "employees": {
+  "value": 24489,
+  "context": "xisting branch and distribution structure.   10   Table of Contents   Human Capital Resources   Employees   At the end of 2025, we employed 24,489 full- and part-time employees. Of these, approximately 70% held a selling role. We characterize these personn"
+ },
+ "financials": {
+  "revenue": {
+   "value": 8200500000,
+   "end": "2025-12-31",
+   "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+   "filed": "2026-02-05"
+  },
+  "operating_income": {
+   "value": 1655700000,
+   "end": "2025-12-31",
+   "tag": "OperatingIncomeLoss",
+   "filed": "2026-02-05"
+  },
+  "da": {
+   "value": 179200000,
+   "end": "2025-12-31",
+   "tag": "DepreciationDepletionAndAmortization",
+   "filed": "2026-02-05"
+  },
+  "gross_profit": {
+   "value": 3691200000,
+   "end": "2025-12-31",
+   "tag": "GrossProfit",
+   "filed": "2026-02-05"
+  },
+  "sga": {
+   "value": 2035500000,
+   "end": "2025-12-31",
+   "tag": "SellingGeneralAndAdministrativeExpense",
+   "filed": "2026-02-05"
+  },
+  "net_income": {
+   "value": 1258400000,
+   "end": "2025-12-31",
+   "tag": "NetIncomeLoss",
+   "filed": "2026-02-05"
+  },
+  "receivables": {
+   "value": 1245300000,
+   "end": "2025-12-31",
+   "tag": "AccountsReceivableNetCurrent",
+   "filed": "2026-02-05"
+  }
+ },
+ "chars": {
+  "business": 73469,
+  "risks": 50139
+ }
+}

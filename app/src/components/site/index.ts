@@ -1,0 +1,12 @@
+// Shared pieces for the index pages. Page builders import from here and never edit these files.
+export { SiteNavProvider, useQueryState, useSiteNav, type SiteNav } from "@/components/site/context"
+export { DataTable, sortRows, type Column } from "@/components/site/DataTable"
+export { FilterBar, type FilterOption, type FilterSelect } from "@/components/site/FilterBar"
+export * from "@/components/site/format"
+export { PageHeader } from "@/components/site/PageHeader"
+export { NavMenu, PrimaryNav, SECTIONS, TALK_HREF, type SectionId } from "@/components/site/PrimaryNav"
+export { RankBar, RankLegend } from "@/components/site/RankBar"
+export { Figure, Section } from "@/components/site/Section"
+export { SiteShell } from "@/components/site/SiteShell"
+export { SourceNote } from "@/components/site/SourceNote"
+export { StatRow, type Stat } from "@/components/site/StatRow"

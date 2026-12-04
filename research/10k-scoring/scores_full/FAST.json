@@ -1,0 +1,73 @@
+{
+  "ticker": "FAST",
+  "calibrated_against": [
+    "mSupply",
+    "Distribution International",
+    "Autodistribution",
+    "Shearer Supply"
+  ],
+  "subscores": {
+    "D1": {
+      "score": 9,
+      "rationale": "Customers need fasteners, safety gear and supplies physically present at the point of use inside their plants, an outcome no AI system can produce.",
+      "quote": "Inventory held at our selling locations, close to customers and available on a same-day basis, accounted for approximately 54% of our total inventory at the end of 2025.",
+      "section": "Item 1"
+    },
+    "D2": {
+      "score": 7,
+      "rationale": "Operating margin held at about 20 percent and the company keeps the data and service layer itself, though mix toward large contract accounts steadily trims gross margin.",
+      "quote": "customer and product mix have contributed to the decline of our gross profit percentage over time",
+      "section": "Item 1A"
+    },
+    "D3": {
+      "score": 8,
+      "rationale": "Roughly 1,600 branches, a captive truck fleet, automated distribution centers, direct Asian sourcing and a large installed base of vending devices form a physical network that takes decades and heavy capital to copy.",
+      "quote": "we finished 2025 with approximately 124,000 FASTVend devices in the field",
+      "section": "Item 1"
+    },
+    "D4": {
+      "score": 7,
+      "rationale": "Fastenal is a distributor between makers and users, but it sources directly, sells private label and sits inside customer sites managing replenishment, so it is far less bypassable than a plain wholesaler even with web-based rivals in the market.",
+      "quote": "it also has introduced non-traditional web-based competitors into the marketplace",
+      "section": "Item 1"
+    },
+    "D5": {
+      "score": 8,
+      "rationale": "Vending and bin hardware installed in customer facilities, procurement system integration and contract coverage on most sales make replacing Fastenal disruptive, well above typical distributor stickiness.",
+      "quote": "Approximately 74% of our consolidated sales in 2025 were with customers whose spend was subject to a contractual agreement between ourselves and the customer.",
+      "section": "Item 1"
+    },
+    "O1": {
+      "score": 5,
+      "rationale": "Demand forecasting, inventory positioning, pricing, sourcing and sales support are all open to AI and seven in ten employees are in selling roles, but moving and stocking product remains physical.",
+      "quote": "Approximately 70% of our employees interface directly with customers on a daily or frequent basis",
+      "section": "Item 1"
+    },
+    "O2": {
+      "score": 5,
+      "rationale": "Selling and administrative cost is a quarter of sales and mostly people, so sales and replenishment productivity gains are meaningful, tempered by how much automation is already in place.",
+      "quote": "SG&A expenses, as a percentage of net sales, decreased to 24.8% in 2025 from 25.1% in 2024.",
+      "section": "Item 7"
+    },
+    "O3": {
+      "score": 4,
+      "rationale": "Usage data from devices could deepen the managed supply chain offering and take more customer procurement work, but growth is still bounded by physical fulfillment and site by site rollout.",
+      "quote": "We estimate the market could support as many as 1.7 million vending units",
+      "section": "Item 1"
+    },
+    "O4": {
+      "score": 5,
+      "rationale": "Real-time consumption data at the point of use across thousands of sites plus fastener application know-how is a proprietary data asset richer than a typical distributor catalog, and the company has started applying AI to it.",
+      "quote": "Other applications are assisted by artificial intelligence (AI) to analyze customer usage data to recommend optimized parts and quantity for specific devices",
+      "section": "Item 1"
+    }
+  },
+  "summary": "Fastenal is a physical distributor whose branch network, on-site vending and bin technology and contract relationships make it harder to bypass and stickier than the wholesale distributors in the calibration set. It has more usable data and a larger selling workforce for AI to assist than most peers, but it is already well automated and self-sufficient in technology, so the remaining upside is moderate.",
+  "confidence": "high",
+  "confidence_reason": "The filing gives detailed, quantified disclosure of the service model, device base, headcount mix and technology use, and the distributor comparables map well with clear reasons for the upward adjustments on D4 and D5.",
+  "read": {
+    "chars": 167870,
+    "complete": true
+  },
+  "ai_mentions": "Item 1 says some mobile apps use AI on customer usage data to recommend parts and quantities for devices, a risk factor names AI and advanced analytics as technologies it must adopt to stay competitive, and the filing details automation including automated storage and retrieval handling about 96% of picking plus sensor-based auto-replenishing bins."
+}

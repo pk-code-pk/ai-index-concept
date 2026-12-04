@@ -1,0 +1,65 @@
+{
+ "ticker": "CTAS",
+ "name": "CINTAS CORP",
+ "vertical": "Field services",
+ "cik": 723254,
+ "sic": "Men's & Boys' Furnishgs, Work Clothg, & Allied Garments",
+ "filing": {
+  "form": "10-K",
+  "filed": "2026-07-29",
+  "period": "2026-05-31",
+  "url": "https://www.sec.gov/Archives/edgar/data/723254/000072325426000028/ctas-20260531.htm"
+ },
+ "employees": {
+  "value": 48100,
+  "context": "and values our employee-partners share are the driving force behind all our accomplishments. At May 31, 2026, Cintas employed approximately 48,100 employee-partners in our global workforce, of which approximately 800 were represented by labor u"
+ },
+ "financials": {
+  "revenue": {
+   "value": 11264761000,
+   "end": "2026-05-31",
+   "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+   "filed": "2026-07-29"
+  },
+  "operating_income": {
+   "value": 2606512000,
+   "end": "2026-05-31",
+   "tag": "OperatingIncomeLoss",
+   "filed": "2026-07-29"
+  },
+  "da": {
+   "value": 512846000,
+   "end": "2026-05-31",
+   "tag": "DepreciationDepletionAndAmortization",
+   "filed": "2026-07-29"
+  },
+  "gross_profit": {
+   "value": 5707793000,
+   "end": "2026-05-31",
+   "tag": "GrossProfit",
+   "filed": "2026-07-29"
+  },
+  "sga": {
+   "value": 3086145000,
+   "end": "2026-05-31",
+   "tag": "SellingGeneralAndAdministrativeExpense",
+   "filed": "2026-07-29"
+  },
+  "net_income": {
+   "value": 1999968000,
+   "end": "2026-05-31",
+   "tag": "NetIncomeLoss",
+   "filed": "2026-07-29"
+  },
+  "receivables": {
+   "value": 1555190000,
+   "end": "2026-05-31",
+   "tag": "AccountsReceivableNetCurrent",
+   "filed": "2026-07-29"
+  }
+ },
+ "chars": {
+  "business": 23199,
+  "risks": 49898
+ }
+}

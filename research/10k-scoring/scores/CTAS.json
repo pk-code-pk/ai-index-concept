@@ -1,0 +1,58 @@
+{
+  "ticker": "CTAS",
+  "calibrated_against": [
+    "Pye-Barker Fire & Safety",
+    "PestCo Holdings",
+    "Yellowstone Landscape"
+  ],
+  "subscores": {
+    "D1": {
+      "score": 8,
+      "rationale": "Uniforms, mats and safety products are physical goods that Cintas delivers, cleans and services on site, which AI cannot replicate.",
+      "quote": "The Uniform Rental and Facility Services reportable operating segment consists of the rental and servicing of uniforms and other garments, including flame resistant clothing, mats, mops and shop towels and other ancillary items."
+    },
+    "D2": {
+      "score": 7,
+      "rationale": "Value stays with the plants and routes that handle the goods, and no data layer sits above them to capture the profit.",
+      "quote": "The primary markets served by each of the Cintas operating segments are local in nature and highly fragmented."
+    },
+    "D3": {
+      "score": 8,
+      "rationale": "About 12,500 routes, 484 facilities and 12 distribution centers form a network of unusual scale that a new entrant could not copy quickly.",
+      "quote": "At May 31, 2026, Cintas, in total, had approximately 12,500 local delivery routes, 484 operational facilities and 12 distribution centers."
+    },
+    "D4": {
+      "score": 8,
+      "rationale": "Cintas sells and services over one million businesses directly, and no customer is above one percent of revenue, so few middlemen exist.",
+      "quote": "This diversity in customer base results in no individual customer accounting for greater than one percent of Cintas' total revenue."
+    },
+    "D5": {
+      "score": 6,
+      "rationale": "Customers get recurring on-route service, but the filing says little about contract terms and notes some customers could bring services in-house.",
+      "quote": "In addition, businesses may decide to perform certain services in-house instead of outsourcing these services."
+    },
+    "O1": {
+      "score": 4,
+      "rationale": "Cintas already uses AI in customer service, sales and route planning, but the core work is physical delivery and laundering.",
+      "quote": "We are increasingly utilizing artificial intelligence (AI), including generative AI, machine learning, automation and other emerging technologies across various aspects of our business, including customer service, sales and marketing, logistics and route optimization"
+    },
+    "O2": {
+      "score": 4,
+      "rationale": "About 48,100 employees are mostly drivers and plant workers, so AI trims overhead and routes but does not compress the main work.",
+      "quote": "At May 31, 2026, Cintas employed approximately 48,100 employee-partners in our global workforce, of which approximately 800 were represented by labor unions."
+    },
+    "O3": {
+      "score": 3,
+      "rationale": "Selling more products on routes and integrating a large acquisition use AI at the edges, but growth is set by routes and plants.",
+      "quote": "In addition to these rental items, restroom cleaning services and supplies and the sale of items from our catalogs to our customers on route are included within this reportable operating segment."
+    },
+    "O4": {
+      "score": 3,
+      "rationale": "Route service and product programs follow standard procedures, with little expert judgment at volume for AI to multiply.",
+      "quote": "With products and services including uniforms, mats, mops, shop towels, restroom supplies, workplace water services, first aid and safety products, automated external defibrillators (AEDs), eye-wash stations, safety training, fire extinguishers, sprinkler systems and alarm testing"
+    }
+  },
+  "summary": "Physical rental, laundering and delivery over a very large route and plant network make Cintas hard for AI to displace. AI could help route planning, inventory and sales targeting, though the company already uses it in several functions.",
+  "confidence": "medium",
+  "confidence_reason": "The filing says little about contract terms or switching costs, so D5 rests on the description of recurring route service."
+}

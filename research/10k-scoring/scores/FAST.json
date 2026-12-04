@@ -1,0 +1,58 @@
+{
+  "ticker": "FAST",
+  "calibrated_against": [
+    "mSupply",
+    "Shearer Supply",
+    "Distribution International"
+  ],
+  "subscores": {
+    "D1": {
+      "score": 8,
+      "rationale": "Fastenal ships physical goods that AI cannot create, but about 96% of sales are products made by others to industry standards.",
+      "quote": "approximately 96% of our consolidated net sales were attributable to products manufactured by other companies to industry standards"
+    },
+    "D2": {
+      "score": 6,
+      "rationale": "Fastenal resells other makers' goods, so profit could shift to procurement platforms or manufacturers, though its vending and inventory data help hold it.",
+      "quote": "These solutions provide a system-to-system exchange of electronic procurement documents (such as purchase orders, advanced shipping notices, and invoices for direct and indirect spend)."
+    },
+    "D3": {
+      "score": 7,
+      "rationale": "A network of 15 regional distribution centers in North America and about 124,000 vending devices in the field is costly to replicate.",
+      "quote": "We operate 15 regional distribution centers in North America: 12 in the U.S., two in Canada, and one in Mexico."
+    },
+    "D4": {
+      "score": 5,
+      "rationale": "The risk factors warn that online retailers could bring easier price discovery and aggressive pricing, so buyers have more ways around Fastenal.",
+      "quote": "Similarly, the emergence of online retailers, whether as extensions of our traditional competition or in the form of major, non-traditional competitors, could result in easier and quicker price discovery and the adoption of aggressive pricing strategies and sales methods."
+    },
+    "D5": {
+      "score": 7,
+      "rationale": "About 124,000 vending devices, bins and software sit inside customer sites, which makes Fastenal harder to replace than a typical distributor.",
+      "quote": "we finished 2025 with approximately 124,000 FASTVend devices in the field."
+    },
+    "O1": {
+      "score": 5,
+      "rationale": "Fastenal already uses AI in vending apps and says it must adopt AI in operations, customer solutions and supply chain, so applicability is clear.",
+      "quote": "Our ability to maintain and enhance our competitive position depends in part on our capacity to adopt and integrate emerging technologies, including AI and advanced analytics, into our operations, customer solutions, and supply chain management."
+    },
+    "O2": {
+      "score": 4,
+      "rationale": "Distribution centers already handle about 96% of picking with automated storage, so the remaining step-change is smaller.",
+      "quote": "These distribution centers operate with greater speed and efficiency, and currently handle approximately 96% of our picking activity."
+    },
+    "O3": {
+      "score": 4,
+      "rationale": "Better forecasting and restocking rules could add value across many sites, but growth is still limited by inventory and trucks.",
+      "quote": "Our computer system monitors the inventory level for all stock items and triggers replenishment, or prompts a buyer to purchase, as necessary, based on an established minimum-maximum stocking level."
+    },
+    "O4": {
+      "score": 4,
+      "rationale": "Fastenal holds large volumes of customer usage and inventory data, but most of it is catalog and ordering data rather than expert judgment.",
+      "quote": "We believe the data that is created through our digital capabilities enhances product visibility, traceability, and control that reduces risk in operations and creates ordering and fulfillment efficiencies for both us and our customers."
+    }
+  },
+  "summary": "Physical inventory close to customers and vending devices at their sites protect Fastenal from AI disruption, though most products are standard goods that online sellers could undercut. AI could most improve forecasting, restocking and customer-specific stocking.",
+  "confidence": "medium",
+  "confidence_reason": "The filing has little on pricing power or contract terms, so D2 rests on short descriptions of procurement integration and margin pressure."
+}

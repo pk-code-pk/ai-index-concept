@@ -1,0 +1,65 @@
+{
+ "ticker": "GWW",
+ "name": "W.W. GRAINGER, INC.",
+ "vertical": "Industrial distribution",
+ "cik": 277135,
+ "sic": "Wholesale-Durable Goods",
+ "filing": {
+  "form": "10-K",
+  "filed": "2026-02-19",
+  "period": "2025-12-31",
+  "url": "https://www.sec.gov/Archives/edgar/data/277135/000027713526000011/gww-20251231.htm"
+ },
+ "employees": {
+  "value": 25000,
+  "context": "coming workplace and team member engagement.   7   Team Member and Workplace Profile   As of December 31, 2025 , Grainger had approximately 25,000 team members worldwide, of whom approximately 22,100 were full-time and 2,900 were part-time"
+ },
+ "financials": {
+  "revenue": {
+   "value": 17942000000,
+   "end": "2025-12-31",
+   "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+   "filed": "2026-02-19"
+  },
+  "operating_income": {
+   "value": 2495000000,
+   "end": "2025-12-31",
+   "tag": "OperatingIncomeLoss",
+   "filed": "2026-02-19"
+  },
+  "da": {
+   "value": 330000000,
+   "end": "2025-12-31",
+   "tag": "DepreciationDepletionAndAmortization",
+   "filed": "2026-02-19"
+  },
+  "gross_profit": {
+   "value": 7009000000,
+   "end": "2025-12-31",
+   "tag": "GrossProfit",
+   "filed": "2026-02-19"
+  },
+  "sga": {
+   "value": 4514000000,
+   "end": "2025-12-31",
+   "tag": "SellingGeneralAndAdministrativeExpense",
+   "filed": "2026-02-19"
+  },
+  "net_income": {
+   "value": 1706000000,
+   "end": "2025-12-31",
+   "tag": "NetIncomeLoss",
+   "filed": "2026-02-19"
+  },
+  "receivables": {
+   "value": 2329000000,
+   "end": "2025-12-31",
+   "tag": "AccountsReceivableNetCurrent",
+   "filed": "2026-02-19"
+  }
+ },
+ "chars": {
+  "business": 23921,
+  "risks": 55212
+ }
+}

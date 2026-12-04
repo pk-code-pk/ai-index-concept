@@ -1,0 +1,65 @@
+{
+ "ticker": "DXPE",
+ "name": "DXP ENTERPRISES INC",
+ "vertical": "Industrial distribution",
+ "cik": 1020710,
+ "sic": "Wholesale-Industrial Machinery & Equipment",
+ "filing": {
+  "form": "10-K",
+  "filed": "2026-02-26",
+  "period": "2025-12-31",
+  "url": "https://www.sec.gov/Archives/edgar/data/1020710/000162828026012382/dxpe-20251231.htm"
+ },
+ "employees": {
+  "value": 3286,
+  "context": "Total Employees 3,286 (table in Item 1, Human Capital)"
+ },
+ "financials": {
+  "revenue": {
+   "value": 2016365000,
+   "end": "2025-12-31",
+   "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+   "filed": "2026-02-26"
+  },
+  "operating_income": {
+   "value": 176870000,
+   "end": "2025-12-31",
+   "tag": "OperatingIncomeLoss",
+   "filed": "2026-02-26"
+  },
+  "da": {
+   "value": 29994000,
+   "end": "2016-12-31",
+   "tag": "DepreciationDepletionAndAmortization",
+   "filed": "2017-03-31"
+  },
+  "gross_profit": {
+   "value": 635928000,
+   "end": "2025-12-31",
+   "tag": "GrossProfit",
+   "filed": "2026-02-26"
+  },
+  "sga": {
+   "value": 459058000,
+   "end": "2025-12-31",
+   "tag": "SellingGeneralAndAdministrativeExpense",
+   "filed": "2026-02-26"
+  },
+  "net_income": {
+   "value": 88677000,
+   "end": "2025-12-31",
+   "tag": "NetIncomeLoss",
+   "filed": "2026-02-26"
+  },
+  "receivables": {
+   "value": 397502000,
+   "end": "2025-12-31",
+   "tag": "AccountsReceivableNetCurrent",
+   "filed": "2026-02-26"
+  }
+ },
+ "chars": {
+  "business": 40500,
+  "risks": 51502
+ }
+}

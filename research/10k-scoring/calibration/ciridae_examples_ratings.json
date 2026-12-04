@@ -1,0 +1,477 @@
+[
+ {
+  "name": "Service Logic",
+  "vertical": "Field services",
+  "firm": "Bain Capital",
+  "durability": 82.0,
+  "opportunity": 45.0,
+  "score": 60.7,
+  "subscores": {
+   "D1": 9.0,
+   "D2": 7.0,
+   "D3": 9.0,
+   "D4": 8.0,
+   "D5": 8.0,
+   "O1": 4.0,
+   "O2": 5.0,
+   "O3": 4.0,
+   "O4": 5.0
+  }
+ },
+ {
+  "name": "The Wrench Group",
+  "vertical": "Field services",
+  "firm": "Leonard Green & Partners",
+  "durability": 74.0,
+  "opportunity": 45.0,
+  "score": 57.7,
+  "subscores": {
+   "D1": 9.0,
+   "D2": 7.0,
+   "D3": 8.0,
+   "D4": 7.0,
+   "D5": 6.0,
+   "O1": 4.0,
+   "O2": 6.0,
+   "O3": 4.0,
+   "O4": 4.0
+  }
+ },
+ {
+  "name": "Pye-Barker Fire & Safety",
+  "vertical": "Field services",
+  "firm": "Leonard Green & Partners",
+  "durability": 82.0,
+  "opportunity": 37.5,
+  "score": 55.5,
+  "subscores": {
+   "D1": 9.0,
+   "D2": 8.0,
+   "D3": 9.0,
+   "D4": 8.0,
+   "D5": 7.0,
+   "O1": 4.0,
+   "O2": 4.0,
+   "O3": 3.0,
+   "O4": 4.0
+  }
+ },
+ {
+  "name": "PestCo Holdings",
+  "vertical": "Field services",
+  "firm": "Thompson Street Capital Partners",
+  "durability": 76.0,
+  "opportunity": 35.0,
+  "score": 51.6,
+  "subscores": {
+   "D1": 9.0,
+   "D2": 8.0,
+   "D3": 8.0,
+   "D4": 7.0,
+   "D5": 6.0,
+   "O1": 4.0,
+   "O2": 4.0,
+   "O3": 3.0,
+   "O4": 3.0
+  }
+ },
+ {
+  "name": "Yellowstone Landscape",
+  "vertical": "Field services",
+  "firm": "Harvest Partners",
+  "durability": 80.0,
+  "opportunity": 32.5,
+  "score": 51.0,
+  "subscores": {
+   "D1": 9.0,
+   "D2": 8.0,
+   "D3": 8.0,
+   "D4": 8.0,
+   "D5": 7.0,
+   "O1": 3.0,
+   "O2": 4.0,
+   "O3": 3.0,
+   "O4": 3.0
+  }
+ },
+ {
+  "name": "ATI Restoration",
+  "vertical": "Field services",
+  "firm": "TSG Consumer Partners",
+  "durability": 72.0,
+  "opportunity": 40.0,
+  "score": 53.7,
+  "subscores": {
+   "D1": 8.0,
+   "D2": 7.0,
+   "D3": 8.0,
+   "D4": 7.0,
+   "D5": 6.0,
+   "O1": 4.0,
+   "O2": 5.0,
+   "O3": 3.0,
+   "O4": 4.0
+  }
+ },
+ {
+  "name": "TK Elevator",
+  "vertical": "Field services",
+  "firm": "Advent International",
+  "durability": 82.0,
+  "opportunity": 45.0,
+  "score": 60.7,
+  "subscores": {
+   "D1": 9.0,
+   "D2": 7.0,
+   "D3": 9.0,
+   "D4": 8.0,
+   "D5": 8.0,
+   "O1": 4.0,
+   "O2": 5.0,
+   "O3": 4.0,
+   "O4": 5.0
+  }
+ },
+ {
+  "name": "Summit Fire & Security",
+  "vertical": "Field services",
+  "firm": "BDT & MSD Partners",
+  "durability": 78.0,
+  "opportunity": 40.0,
+  "score": 55.9,
+  "subscores": {
+   "D1": 8.0,
+   "D2": 7.0,
+   "D3": 9.0,
+   "D4": 8.0,
+   "D5": 7.0,
+   "O1": 4.0,
+   "O2": 5.0,
+   "O3": 3.0,
+   "O4": 4.0
+  }
+ },
+ {
+  "name": "Rumble Pest Solutions",
+  "vertical": "Field services",
+  "firm": "Dynamic Core Capital",
+  "durability": 70.0,
+  "opportunity": 32.5,
+  "score": 47.7,
+  "subscores": {
+   "D1": 9.0,
+   "D2": 7.0,
+   "D3": 7.0,
+   "D4": 7.0,
+   "D5": 5.0,
+   "O1": 3.0,
+   "O2": 4.0,
+   "O3": 3.0,
+   "O4": 3.0
+  }
+ },
+ {
+  "name": "Shearer Supply",
+  "vertical": "Industrial distribution",
+  "firm": "Investcorp",
+  "durability": 60.0,
+  "opportunity": 37.5,
+  "score": 47.4,
+  "subscores": {
+   "D1": 8.0,
+   "D2": 5.0,
+   "D3": 7.0,
+   "D4": 4.0,
+   "D5": 6.0,
+   "O1": 4.0,
+   "O2": 5.0,
+   "O3": 3.0,
+   "O4": 3.0
+  }
+ },
+ {
+  "name": "Distribution International",
+  "vertical": "Industrial distribution",
+  "firm": "Advent International",
+  "durability": 76.0,
+  "opportunity": 27.5,
+  "score": 45.7,
+  "subscores": {
+   "D1": 9.0,
+   "D2": 7.0,
+   "D3": 8.0,
+   "D4": 7.0,
+   "D5": 7.0,
+   "O1": 3.0,
+   "O2": 3.0,
+   "O3": 2.0,
+   "O4": 3.0
+  }
+ },
+ {
+  "name": "Painters Supply & Equipment",
+  "vertical": "Industrial distribution",
+  "firm": "Apollo Private Equity",
+  "durability": 50.0,
+  "opportunity": 42.5,
+  "score": 46.1,
+  "subscores": {
+   "D1": 7.0,
+   "D2": 5.0,
+   "D3": 5.0,
+   "D4": 3.0,
+   "D5": 5.0,
+   "O1": 5.0,
+   "O2": 5.0,
+   "O3": 2.0,
+   "O4": 5.0
+  }
+ },
+ {
+  "name": "Outdoor Living Supply",
+  "vertical": "Industrial distribution",
+  "firm": "Trilantic North America",
+  "durability": 66.0,
+  "opportunity": 32.5,
+  "score": 46.3,
+  "subscores": {
+   "D1": 9.0,
+   "D2": 6.0,
+   "D3": 7.0,
+   "D4": 5.0,
+   "D5": 6.0,
+   "O1": 3.0,
+   "O2": 4.0,
+   "O3": 3.0,
+   "O4": 3.0
+  }
+ },
+ {
+  "name": "Supply Logic",
+  "vertical": "Industrial distribution",
+  "firm": "Gallant Capital Partners",
+  "durability": 44.0,
+  "opportunity": 52.5,
+  "score": 48.1,
+  "subscores": {
+   "D1": 5.0,
+   "D2": 4.0,
+   "D3": 5.0,
+   "D4": 3.0,
+   "D5": 5.0,
+   "O1": 6.0,
+   "O2": 6.0,
+   "O3": 5.0,
+   "O4": 4.0
+  }
+ },
+ {
+  "name": "Autodistribution",
+  "vertical": "Industrial distribution",
+  "firm": "BC Partners",
+  "durability": 62.0,
+  "opportunity": 50.0,
+  "score": 55.7,
+  "subscores": {
+   "D1": 8.0,
+   "D2": 5.0,
+   "D3": 7.0,
+   "D4": 5.0,
+   "D5": 6.0,
+   "O1": 6.0,
+   "O2": 6.0,
+   "O3": 4.0,
+   "O4": 4.0
+  }
+ },
+ {
+  "name": "Century Distribution Systems",
+  "vertical": "Industrial distribution",
+  "firm": "Sun Capital Partners",
+  "durability": 46.0,
+  "opportunity": 62.5,
+  "score": 53.6,
+  "subscores": {
+   "D1": 6.0,
+   "D2": 4.0,
+   "D3": 5.0,
+   "D4": 3.0,
+   "D5": 5.0,
+   "O1": 7.0,
+   "O2": 7.0,
+   "O3": 6.0,
+   "O4": 5.0
+  }
+ },
+ {
+  "name": "mSupply",
+  "vertical": "Industrial distribution",
+  "firm": "Genstar Capital",
+  "durability": 66.0,
+  "opportunity": 45.0,
+  "score": 54.5,
+  "subscores": {
+   "D1": 8.0,
+   "D2": 6.0,
+   "D3": 7.0,
+   "D4": 6.0,
+   "D5": 6.0,
+   "O1": 5.0,
+   "O2": 5.0,
+   "O3": 4.0,
+   "O4": 4.0
+  }
+ },
+ {
+  "name": "FirstCall Mechanical",
+  "vertical": "Construction",
+  "firm": "SkyKnight Capital",
+  "durability": 74.0,
+  "opportunity": 40.0,
+  "score": 54.4,
+  "subscores": {
+   "D1": 9.0,
+   "D2": 7.0,
+   "D3": 8.0,
+   "D4": 7.0,
+   "D5": 6.0,
+   "O1": 4.0,
+   "O2": 5.0,
+   "O3": 3.0,
+   "O4": 4.0
+  }
+ },
+ {
+  "name": "Andersen Commercial Plumbing",
+  "vertical": "Construction",
+  "firm": "Sun Capital Partners",
+  "durability": 80.0,
+  "opportunity": 32.5,
+  "score": 51.0,
+  "subscores": {
+   "D1": 9.0,
+   "D2": 8.0,
+   "D3": 9.0,
+   "D4": 8.0,
+   "D5": 6.0,
+   "O1": 3.0,
+   "O2": 4.0,
+   "O3": 3.0,
+   "O4": 3.0
+  }
+ },
+ {
+  "name": "Cross Country Infrastructure Services",
+  "vertical": "Construction",
+  "firm": "Odyssey Investment Partners",
+  "durability": 74.0,
+  "opportunity": 32.5,
+  "score": 49.0,
+  "subscores": {
+   "D1": 9.0,
+   "D2": 7.0,
+   "D3": 8.0,
+   "D4": 7.0,
+   "D5": 6.0,
+   "O1": 3.0,
+   "O2": 4.0,
+   "O3": 3.0,
+   "O4": 3.0
+  }
+ },
+ {
+  "name": "Latite Roofing and Sheet Metal",
+  "vertical": "Construction",
+  "firm": "Sun Capital Partners",
+  "durability": 74.0,
+  "opportunity": 32.5,
+  "score": 49.0,
+  "subscores": {
+   "D1": 9.0,
+   "D2": 7.0,
+   "D3": 8.0,
+   "D4": 7.0,
+   "D5": 6.0,
+   "O1": 3.0,
+   "O2": 4.0,
+   "O3": 3.0,
+   "O4": 3.0
+  }
+ },
+ {
+  "name": "Koole Contractors",
+  "vertical": "Construction",
+  "firm": "Waterland Private Equity",
+  "durability": 82.0,
+  "opportunity": 27.5,
+  "score": 47.5,
+  "subscores": {
+   "D1": 9.0,
+   "D2": 8.0,
+   "D3": 9.0,
+   "D4": 8.0,
+   "D5": 7.0,
+   "O1": 3.0,
+   "O2": 3.0,
+   "O3": 2.0,
+   "O4": 3.0
+  }
+ },
+ {
+  "name": "Electro-Mechanical",
+  "vertical": "Construction",
+  "firm": "Oaktree Capital Management",
+  "durability": 82.0,
+  "opportunity": 37.5,
+  "score": 55.5,
+  "subscores": {
+   "D1": 9.0,
+   "D2": 8.0,
+   "D3": 9.0,
+   "D4": 8.0,
+   "D5": 7.0,
+   "O1": 3.0,
+   "O2": 4.0,
+   "O3": 3.0,
+   "O4": 5.0
+  }
+ },
+ {
+  "name": "Prodigy Commercial HVAC",
+  "vertical": "Construction",
+  "firm": "Audax Private Equity",
+  "durability": 78.0,
+  "opportunity": 37.5,
+  "score": 54.1,
+  "subscores": {
+   "D1": 9.0,
+   "D2": 8.0,
+   "D3": 8.0,
+   "D4": 8.0,
+   "D5": 6.0,
+   "O1": 4.0,
+   "O2": 4.0,
+   "O3": 3.0,
+   "O4": 4.0
+  }
+ },
+ {
+  "name": "Apple Roofing",
+  "vertical": "Construction",
+  "firm": "Gauge Capital",
+  "durability": 72.0,
+  "opportunity": 30.0,
+  "score": 46.5,
+  "subscores": {
+   "D1": 9.0,
+   "D2": 7.0,
+   "D3": 8.0,
+   "D4": 7.0,
+   "D5": 5.0,
+   "O1": 3.0,
+   "O2": 4.0,
+   "O3": 3.0,
+   "O4": 2.0
+  }
+ }
+]
